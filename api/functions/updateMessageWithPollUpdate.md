@@ -4,7 +4,7 @@
 
 > **updateMessageWithPollUpdate**(`msg`, `update`): `void`
 
-Defined in: [src/Utils/messages.ts:901](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L901)
+Defined in: [baileys/src/Utils/messages.ts:901](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L901)
 
 Update the message with a new poll update
 
@@ -12,11 +12,11 @@ Update the message with a new poll update
 
 ### msg
 
-`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"pollUpdates"`>
+`Pick`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage), `"pollUpdates"`>
 
 ### update
 
-[`IPollUpdate`](/proto-reference/interfaces/IPollUpdate)
+`IPollUpdate`
 
 ## Returns
 

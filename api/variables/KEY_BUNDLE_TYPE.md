@@ -4,4 +4,4 @@
 
 > `const` **KEY\_BUNDLE\_TYPE**: `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Defaults/index.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L33)
+Defined in: [baileys/src/Defaults/index.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L35)

@@ -4,7 +4,7 @@
 
 > **CatalogStatus**: `object`
 
-Defined in: [src/Types/Product.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L15)
+Defined in: [baileys/src/Types/Product.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L15)
 
 ## Type declaration
 

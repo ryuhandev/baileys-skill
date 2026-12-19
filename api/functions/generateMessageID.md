@@ -4,7 +4,7 @@
 
 > **generateMessageID**(): `string`
 
-Defined in: [src/Utils/generics.ts:203](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L203)
+Defined in: [baileys/src/Utils/generics.ts:203](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L203)
 
 ## Returns
 

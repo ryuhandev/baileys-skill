@@ -4,7 +4,7 @@
 
 > **BaileysEventMap**: `object`
 
-Defined in: [src/Types/Events.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L20)
+Defined in: [baileys/src/Types/Events.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L20)
 
 ## Type declaration
 
@@ -30,7 +30,7 @@ Defined in: [src/Types/Events.ts:20](https://github.com/WhiskeySockets/Baileys/b
 
 ### call
 
-> **call**: [`WACallEvent`](/api-reference/type-aliases/WACallEvent)\[]
+> **call**: [`WACallEvent`](https://baileys.wiki/api-reference/type-aliases/WACallEvent)\[]
 
 Receive an update on a call, including when the call was received, rejected, accepted
 
@@ -56,33 +56,33 @@ Settings and actions sync events
 
 #### chats.update
 
-> **update**: [`ChatUpdate`](/api-reference/type-aliases/ChatUpdate)\[]
+> **update**: [`ChatUpdate`](https://baileys.wiki/api-reference/type-aliases/ChatUpdate)\[]
 
 update the given chats
 
 #### chats.upsert
 
-> **upsert**: [`Chat`](/api-reference/type-aliases/Chat)\[]
+> **upsert**: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)\[]
 
 upsert chats
 
 #### connection.update
 
-> **update**: `Partial`\<[`ConnectionState`](/api-reference/type-aliases/ConnectionState)>
+> **update**: `Partial`\<[`ConnectionState`](https://baileys.wiki/api-reference/type-aliases/ConnectionState)>
 
 connection state has been updated -- WS closed, opened, connecting etc.
 
 #### contacts.update
 
-> **update**: `Partial`\<[`Contact`](/api-reference/interfaces/Contact)>\[]
+> **update**: `Partial`\<[`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)>\[]
 
 #### contacts.upsert
 
-> **upsert**: [`Contact`](/api-reference/interfaces/Contact)\[]
+> **upsert**: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)\[]
 
 #### creds.update
 
-> **update**: `Partial`\<[`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)>
+> **update**: `Partial`\<[`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)>
 
 credentials updated -- some metadata, keys or something
 
@@ -94,7 +94,7 @@ apply an action to participants in a group
 
 #### group-participants.update.action
 
-> **action**: [`ParticipantAction`](/api-reference/type-aliases/ParticipantAction)
+> **action**: [`ParticipantAction`](https://baileys.wiki/api-reference/type-aliases/ParticipantAction)
 
 #### group-participants.update.author
 
@@ -114,7 +114,7 @@ apply an action to participants in a group
 
 #### group-participants.update.participants
 
-> **participants**: [`GroupParticipant`](/api-reference/type-aliases/GroupParticipant)\[]
+> **participants**: [`GroupParticipant`](https://baileys.wiki/api-reference/type-aliases/GroupParticipant)\[]
 
 #### group.join-request
 
@@ -122,7 +122,7 @@ apply an action to participants in a group
 
 #### group.join-request.action
 
-> **action**: [`RequestJoinAction`](/api-reference/type-aliases/RequestJoinAction)
+> **action**: [`RequestJoinAction`](https://baileys.wiki/api-reference/type-aliases/RequestJoinAction)
 
 #### group.join-request.author
 
@@ -142,7 +142,7 @@ apply an action to participants in a group
 
 #### group.join-request.method
 
-> **method**: [`RequestJoinMethod`](/api-reference/type-aliases/RequestJoinMethod)
+> **method**: [`RequestJoinMethod`](https://baileys.wiki/api-reference/type-aliases/RequestJoinMethod)
 
 #### group.join-request.participant
 
@@ -178,11 +178,11 @@ apply an action to participants in a group
 
 #### groups.update
 
-> **update**: `Partial`\<[`GroupMetadata`](/api-reference/interfaces/GroupMetadata)>\[]
+> **update**: `Partial`\<[`GroupMetadata`](https://baileys.wiki/api-reference/interfaces/GroupMetadata)>\[]
 
 #### groups.upsert
 
-> **upsert**: [`GroupMetadata`](/api-reference/interfaces/GroupMetadata)\[]
+> **upsert**: [`GroupMetadata`](https://baileys.wiki/api-reference/interfaces/GroupMetadata)\[]
 
 #### labels.association
 
@@ -202,19 +202,19 @@ apply an action to participants in a group
 
 #### lid-mapping.update
 
-> **update**: [`LIDMapping`](/api-reference/type-aliases/LIDMapping)
+> **update**: [`LIDMapping`](https://baileys.wiki/api-reference/type-aliases/LIDMapping)
 
 #### message-capping.update
 
-> **update**: [`NewChatMessageCapInfo`](/api-reference/type-aliases/NewChatMessageCapInfo)
+> **update**: [`NewChatMessageCapInfo`](https://baileys.wiki/api-reference/type-aliases/NewChatMessageCapInfo)
 
 #### message-receipt.update
 
-> **update**: [`MessageUserReceiptUpdate`](/api-reference/type-aliases/MessageUserReceiptUpdate)\[]
+> **update**: [`MessageUserReceiptUpdate`](https://baileys.wiki/api-reference/type-aliases/MessageUserReceiptUpdate)\[]
 
 #### messages.delete
 
-> **delete**: \{ `keys`: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)\[]; } | \{ `all`: `true`; `jid`: `string`; }
+> **delete**: \{ `keys`: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)\[]; } | \{ `all`: `true`; `jid`: `string`; }
 
 #### messages.media-update
 
@@ -228,7 +228,7 @@ message was reacted to. If reaction was removed -- then "reaction.text" will be 
 
 #### messages.update
 
-> **update**: [`WAMessageUpdate`](/api-reference/type-aliases/WAMessageUpdate)\[]
+> **update**: [`WAMessageUpdate`](https://baileys.wiki/api-reference/type-aliases/WAMessageUpdate)\[]
 
 #### messages.upsert
 
@@ -240,7 +240,7 @@ if requestId is provided, then the messages was received from the phone due to i
 
 #### messages.upsert.messages
 
-> **messages**: [`WAMessage`](/api-reference/type-aliases/WAMessage)\[]
+> **messages**: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)\[]
 
 #### messages.upsert.requestId?
 
@@ -248,7 +248,7 @@ if requestId is provided, then the messages was received from the phone due to i
 
 #### messages.upsert.type
 
-> **type**: [`MessageUpsertType`](/api-reference/type-aliases/MessageUpsertType)
+> **type**: [`MessageUpsertType`](https://baileys.wiki/api-reference/type-aliases/MessageUpsertType)
 
 #### messaging-history.set
 
@@ -258,7 +258,7 @@ set chats (history sync), everything is reverse chronologically sorted
 
 #### messaging-history.set.chats
 
-> **chats**: [`Chat`](/api-reference/type-aliases/Chat)\[]
+> **chats**: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)\[]
 
 #### messaging-history.set.chunkOrder?
 
@@ -266,7 +266,7 @@ set chats (history sync), everything is reverse chronologically sorted
 
 #### messaging-history.set.contacts
 
-> **contacts**: [`Contact`](/api-reference/interfaces/Contact)\[]
+> **contacts**: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)\[]
 
 #### messaging-history.set.isLatest?
 
@@ -274,15 +274,15 @@ set chats (history sync), everything is reverse chronologically sorted
 
 #### messaging-history.set.lidPnMappings?
 
-> `optional` **lidPnMappings**: [`LIDMapping`](/api-reference/type-aliases/LIDMapping)\[]
+> `optional` **lidPnMappings**: [`LIDMapping`](https://baileys.wiki/api-reference/type-aliases/LIDMapping)\[]
 
 #### messaging-history.set.messages
 
-> **messages**: [`WAMessage`](/api-reference/type-aliases/WAMessage)\[]
+> **messages**: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)\[]
 
 #### messaging-history.set.pastParticipants?
 
-> `optional` **pastParticipants**: [`IPastParticipants`](/proto-reference/interfaces/IPastParticipants)\[] | `null`
+> `optional` **pastParticipants**: `proto.IPastParticipants`\[] | `null`
 
 #### messaging-history.set.peerDataRequestSessionId?
 
@@ -294,7 +294,7 @@ set chats (history sync), everything is reverse chronologically sorted
 
 #### messaging-history.set.syncType?
 
-> `optional` **syncType**: [`HistorySyncType`](/proto-reference/HistorySync/enumerations/HistorySyncType) | `null`
+> `optional` **syncType**: `proto.HistorySync.HistorySyncType` | `null`
 
 #### messaging-history.status
 
@@ -317,7 +317,7 @@ the status of this sync phase
 
 #### messaging-history.status.syncType
 
-> **syncType**: [`HistorySyncType`](/proto-reference/HistorySync/enumerations/HistorySyncType)
+> **syncType**: `proto.HistorySync.HistorySyncType`
 
 which sync phase this status refers to
 
@@ -419,8 +419,8 @@ presence of contact in a chat updated
 
 ##### Index Signature
 
-\[`participant`: `string`]: [`PresenceData`](/api-reference/interfaces/PresenceData)
+\[`participant`: `string`]: [`PresenceData`](https://baileys.wiki/api-reference/interfaces/PresenceData)
 
 #### settings.update
 
-> **update**: \{ `setting`: `"unarchiveChats"`; `value`: `boolean`; } | \{ `setting`: `"locale"`; `value`: `string`; } | \{ `setting`: `"disableLinkPreviews"`; `value`: [`IPrivacySettingDisableLinkPreviewsAction`](/proto-reference/SyncActionValue/interfaces/IPrivacySettingDisableLinkPreviewsAction); } | \{ `setting`: `"timeFormat"`; `value`: [`ITimeFormatAction`](/proto-reference/SyncActionValue/interfaces/ITimeFormatAction); } | \{ `setting`: `"privacySettingRelayAllCalls"`; `value`: [`IPrivacySettingRelayAllCalls`](/proto-reference/SyncActionValue/interfaces/IPrivacySettingRelayAllCalls); } | \{ `setting`: `"statusPrivacy"`; `value`: [`IStatusPrivacyAction`](/proto-reference/SyncActionValue/interfaces/IStatusPrivacyAction); } | \{ `setting`: `"notificationActivitySetting"`; `value`: [`NotificationActivitySetting`](/proto-reference/SyncActionValue/NotificationActivitySettingAction/enumerations/NotificationActivitySetting); } | \{ `setting`: `"channelsPersonalisedRecommendation"`; `value`: [`IPrivacySettingChannelsPersonalisedRecommendationAction`](/proto-reference/SyncActionValue/interfaces/IPrivacySettingChannelsPersonalisedRecommendationAction); }
+> **update**: \{ `setting`: `"unarchiveChats"`; `value`: `boolean`; } | \{ `setting`: `"locale"`; `value`: `string`; } | \{ `setting`: `"disableLinkPreviews"`; `value`: `proto.SyncActionValue.IPrivacySettingDisableLinkPreviewsAction`; } | \{ `setting`: `"timeFormat"`; `value`: `proto.SyncActionValue.ITimeFormatAction`; } | \{ `setting`: `"privacySettingRelayAllCalls"`; `value`: `proto.SyncActionValue.IPrivacySettingRelayAllCalls`; } | \{ `setting`: `"statusPrivacy"`; `value`: `proto.SyncActionValue.IStatusPrivacyAction`; } | \{ `setting`: `"notificationActivitySetting"`; `value`: `proto.SyncActionValue.NotificationActivitySettingAction.NotificationActivitySetting`; } | \{ `setting`: `"channelsPersonalisedRecommendation"`; `value`: `proto.SyncActionValue.IPrivacySettingChannelsPersonalisedRecommendationAction`; }

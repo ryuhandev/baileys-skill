@@ -4,7 +4,7 @@
 
 > **isLidUser**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:95](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L95)
+Defined in: [baileys/src/WABinary/jid-utils.ts:95](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L95)
 
 is the jid a LID
 

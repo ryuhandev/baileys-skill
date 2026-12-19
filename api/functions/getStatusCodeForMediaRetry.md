@@ -4,7 +4,7 @@
 
 > **getStatusCodeForMediaRetry**(`code`): `200` | `404` | `412` | `418`
 
-Defined in: [src/Utils/messages-media.ts:993](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L993)
+Defined in: [baileys/src/Utils/messages-media.ts:1134](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L1134)
 
 ## Parameters
 

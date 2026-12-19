@@ -2,7 +2,7 @@
 
 > Enumeration NewChatMessageCappingOTEStatusType in the Baileys API.
 
-Defined in: [src/Types/State.ts:92](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L92)
+Defined in: [baileys/src/Types/State.ts:109](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L109)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/State.ts:92](https://github.com/WhiskeySockets/Baileys/bl
 
 > **ACTIVE\_IN\_CURRENT\_CYCLE**: `"ACTIVE_IN_CURRENT_CYCLE"`
 
-Defined in: [src/Types/State.ts:95](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L95)
+Defined in: [baileys/src/Types/State.ts:112](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L112)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/State.ts:95](https://github.com/WhiskeySockets/Baileys/bl
 
 > **ELIGIBLE**: `"ELIGIBLE"`
 
-Defined in: [src/Types/State.ts:94](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L94)
+Defined in: [baileys/src/Types/State.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L111)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/State.ts:94](https://github.com/WhiskeySockets/Baileys/bl
 
 > **EXHAUSTED**: `"EXHAUSTED"`
 
-Defined in: [src/Types/State.ts:96](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L96)
+Defined in: [baileys/src/Types/State.ts:113](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L113)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/Types/State.ts:96](https://github.com/WhiskeySockets/Baileys/bl
 
 > **NOT\_ELIGIBLE**: `"NOT_ELIGIBLE"`
 
-Defined in: [src/Types/State.ts:93](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L93)
+Defined in: [baileys/src/Types/State.ts:110](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L110)

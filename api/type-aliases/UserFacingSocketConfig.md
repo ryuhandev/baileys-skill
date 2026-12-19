@@ -2,12 +2,12 @@
 
 > Type Alias UserFacingSocketConfig in the Baileys API.
 
-> **UserFacingSocketConfig**: `Partial`\<[`SocketConfig`](/api-reference/type-aliases/SocketConfig)> & `object`
+> **UserFacingSocketConfig**: `Partial`\<[`SocketConfig`](https://baileys.wiki/api-reference/type-aliases/SocketConfig)> & `object`
 
-Defined in: [src/Types/index.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/index.ts#L17)
+Defined in: [baileys/src/Types/index.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L17)
 
 ## Type declaration
 
 ### auth
 
-> **auth**: [`AuthenticationState`](/api-reference/type-aliases/AuthenticationState)
+> **auth**: [`AuthenticationState`](https://baileys.wiki/api-reference/type-aliases/AuthenticationState)

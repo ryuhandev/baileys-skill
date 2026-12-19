@@ -4,4 +4,4 @@
 
 > `const` **CALL\_VIDEO\_PREFIX**: `"https://call.whatsapp.com/video/"` = `'https://call.whatsapp.com/video/'`
 
-Defined in: [src/Defaults/index.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L12)
+Defined in: [baileys/src/Defaults/index.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L13)

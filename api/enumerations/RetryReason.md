@@ -2,7 +2,7 @@
 
 > Enumeration RetryReason in the Baileys API.
 
-Defined in: [src/Utils/message-retry-manager.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L43)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L43)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Utils/message-retry-manager.ts:43](https://github.com/WhiskeySo
 
 > **AdvFailure**: `12`
 
-Defined in: [src/Utils/message-retry-manager.ts:58](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L58)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:58](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L58)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Utils/message-retry-manager.ts:58](https://github.com/WhiskeySo
 
 > **BadBroadcastEphemeralSetting**: `10`
 
-Defined in: [src/Utils/message-retry-manager.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L56)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L56)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Utils/message-retry-manager.ts:56](https://github.com/WhiskeySo
 
 > **SignalErrorBadMac**: `7`
 
-Defined in: [src/Utils/message-retry-manager.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L53)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L53)
 
 Explicit MAC failure - session is definitely out of sync
 
@@ -36,7 +36,7 @@ Explicit MAC failure - session is definitely out of sync
 
 > **SignalErrorFutureMessage**: `6`
 
-Defined in: [src/Utils/message-retry-manager.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L51)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L51)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/Utils/message-retry-manager.ts:51](https://github.com/WhiskeySo
 
 > **SignalErrorInvalidKey**: `2`
 
-Defined in: [src/Utils/message-retry-manager.ts:46](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L46)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:46](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L46)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/Utils/message-retry-manager.ts:46](https://github.com/WhiskeySo
 
 > **SignalErrorInvalidKeyId**: `3`
 
-Defined in: [src/Utils/message-retry-manager.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L47)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L47)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/Utils/message-retry-manager.ts:47](https://github.com/WhiskeySo
 
 > **SignalErrorInvalidMessage**: `4`
 
-Defined in: [src/Utils/message-retry-manager.ts:49](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L49)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:49](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L49)
 
 MAC verification failed - most common cause of decryption failures
 
@@ -70,7 +70,7 @@ MAC verification failed - most common cause of decryption failures
 
 > **SignalErrorInvalidMsgKey**: `9`
 
-Defined in: [src/Utils/message-retry-manager.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L55)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L55)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/Utils/message-retry-manager.ts:55](https://github.com/WhiskeySo
 
 > **SignalErrorInvalidSession**: `8`
 
-Defined in: [src/Utils/message-retry-manager.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L54)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L54)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [src/Utils/message-retry-manager.ts:54](https://github.com/WhiskeySo
 
 > **SignalErrorInvalidSignature**: `5`
 
-Defined in: [src/Utils/message-retry-manager.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L50)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L50)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [src/Utils/message-retry-manager.ts:50](https://github.com/WhiskeySo
 
 > **SignalErrorNoSession**: `1`
 
-Defined in: [src/Utils/message-retry-manager.ts:45](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L45)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:45](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L45)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/Utils/message-retry-manager.ts:45](https://github.com/WhiskeySo
 
 > **StatusRevokeDelay**: `13`
 
-Defined in: [src/Utils/message-retry-manager.ts:59](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L59)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:59](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L59)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [src/Utils/message-retry-manager.ts:59](https://github.com/WhiskeySo
 
 > **UnknownCompanionNoPrekey**: `11`
 
-Defined in: [src/Utils/message-retry-manager.ts:57](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L57)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:57](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L57)
 
 ***
 
@@ -118,4 +118,4 @@ Defined in: [src/Utils/message-retry-manager.ts:57](https://github.com/WhiskeySo
 
 > **UnknownError**: `0`
 
-Defined in: [src/Utils/message-retry-manager.ts:44](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L44)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:44](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L44)

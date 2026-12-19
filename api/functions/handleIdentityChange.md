@@ -2,20 +2,20 @@
 
 > Function handleIdentityChange in the Baileys API.
 
-> **handleIdentityChange**(`node`, `ctx`): `Promise`\<[`IdentityChangeResult`](/api-reference/type-aliases/IdentityChangeResult)>
+> **handleIdentityChange**(`node`, `ctx`): `Promise`\<[`IdentityChangeResult`](https://baileys.wiki/api-reference/type-aliases/IdentityChangeResult)>
 
-Defined in: [src/Utils/identity-change-handler.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/identity-change-handler.ts#L33)
+Defined in: [baileys/src/Utils/identity-change-handler.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L56)
 
 ## Parameters
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### ctx
 
-[`IdentityChangeContext`](/api-reference/type-aliases/IdentityChangeContext)
+[`IdentityChangeContext`](https://baileys.wiki/api-reference/type-aliases/IdentityChangeContext)
 
 ## Returns
 
-`Promise`\<[`IdentityChangeResult`](/api-reference/type-aliases/IdentityChangeResult)>
+`Promise`\<[`IdentityChangeResult`](https://baileys.wiki/api-reference/type-aliases/IdentityChangeResult)>

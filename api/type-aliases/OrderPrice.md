@@ -4,7 +4,7 @@
 
 > **OrderPrice**: `object`
 
-Defined in: [src/Types/Product.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L56)
+Defined in: [baileys/src/Types/Product.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L56)
 
 ## Type declaration
 

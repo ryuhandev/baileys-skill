@@ -2,7 +2,7 @@
 
 > Enumeration CompanionWebClientType in the Baileys API.
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L3)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L3)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:3](https://github.com/Whisk
 
 > **CHROME**: `1`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L5)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L5)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:5](https://github.com/Whisk
 
 > **EDGE**: `2`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L6)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L6)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:6](https://github.com/Whisk
 
 > **ELECTRON**: `7`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L11)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L11)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:11](https://github.com/Whis
 
 > **FIREFOX**: `3`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L7)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L7)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:7](https://github.com/Whisk
 
 > **IE**: `4`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L8)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L8)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:8](https://github.com/Whisk
 
 > **OPERA**: `5`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L9)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L9)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:9](https://github.com/Whisk
 
 > **OTHER\_WEB\_CLIENT**: `9`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L13)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L13)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:13](https://github.com/Whis
 
 > **SAFARI**: `6`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L10)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L10)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:10](https://github.com/Whis
 
 > **UNKNOWN**: `0`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L4)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L4)
 
 ***
 
@@ -82,4 +82,4 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:4](https://github.com/Whisk
 
 > **UWP**: `8`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L12)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L12)

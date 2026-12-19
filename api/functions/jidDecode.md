@@ -2,9 +2,9 @@
 
 > Function jidDecode in the Baileys API.
 
-> **jidDecode**(`jid`): `undefined` | [`FullJid`](/api-reference/type-aliases/FullJid)
+> **jidDecode**(`jid`): `undefined` | [`FullJid`](https://baileys.wiki/api-reference/type-aliases/FullJid)
 
-Defined in: [src/WABinary/jid-utils.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L55)
+Defined in: [baileys/src/WABinary/jid-utils.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L55)
 
 ## Parameters
 
@@ -14,4 +14,4 @@ Defined in: [src/WABinary/jid-utils.ts:55](https://github.com/WhiskeySockets/Bai
 
 ## Returns
 
-`undefined` | [`FullJid`](/api-reference/type-aliases/FullJid)
+`undefined` | [`FullJid`](https://baileys.wiki/api-reference/type-aliases/FullJid)

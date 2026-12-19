@@ -2,9 +2,9 @@
 
 > Builds an ACK stanza for a received node.
 
-> **buildAckStanza**(`node`, `errorCode`?, `meId`?): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **buildAckStanza**(`node`, `errorCode`?, `meId`?): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/Utils/stanza-ack.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/stanza-ack.ts#L11)
+Defined in: [baileys/src/Utils/stanza-ack.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/stanza-ack.ts#L11)
 
 Builds an ACK stanza for a received node.
 Pure function -- no I/O, no side effects.
@@ -18,7 +18,7 @@ Mirrors WhatsApp Web's ACK construction:
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### errorCode?
 
@@ -30,4 +30,4 @@ Mirrors WhatsApp Web's ACK construction:
 
 ## Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)

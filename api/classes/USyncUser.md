@@ -2,17 +2,17 @@
 
 > Class USyncUser in the Baileys API.
 
-Defined in: [src/WAUSync/USyncUser.ts:1](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L1)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:1](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L1)
 
 ## Constructors
 
 ### new USyncUser()
 
-> **new USyncUser**(): [`USyncUser`](/api-reference/classes/USyncUser)
+> **new USyncUser**(): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/WAUSync/USyncUser.ts:1](https://github.com/WhiskeySockets/Baile
 
 > `optional` **id**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:2](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L2)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:2](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L2)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/WAUSync/USyncUser.ts:2](https://github.com/WhiskeySockets/Baile
 
 > `optional` **lid**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L3)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L3)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/WAUSync/USyncUser.ts:3](https://github.com/WhiskeySockets/Baile
 
 > `optional` **personaId**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L8)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L8)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/WAUSync/USyncUser.ts:8](https://github.com/WhiskeySockets/Baile
 
 > `optional` **phone**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L4)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L4)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/WAUSync/USyncUser.ts:4](https://github.com/WhiskeySockets/Baile
 
 > `optional` **type**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L7)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L7)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/WAUSync/USyncUser.ts:7](https://github.com/WhiskeySockets/Baile
 
 > `optional` **username**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L5)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L5)
 
 ***
 
@@ -68,15 +68,15 @@ Defined in: [src/WAUSync/USyncUser.ts:5](https://github.com/WhiskeySockets/Baile
 
 > `optional` **usernameKey**: `string`
 
-Defined in: [src/WAUSync/USyncUser.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L6)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L6)
 
 ## Methods
 
 ### withId()
 
-> **withId**(`id`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withId**(`id`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L10)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L10)
 
 #### Parameters
 
@@ -86,15 +86,15 @@ Defined in: [src/WAUSync/USyncUser.ts:10](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ***
 
 ### withLid()
 
-> **withLid**(`lid`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withLid**(`lid`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L15)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L15)
 
 #### Parameters
 
@@ -104,15 +104,15 @@ Defined in: [src/WAUSync/USyncUser.ts:15](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ***
 
 ### withPersonaId()
 
-> **withPersonaId**(`personaId`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withPersonaId**(`personaId`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:40](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L40)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:40](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L40)
 
 #### Parameters
 
@@ -122,15 +122,15 @@ Defined in: [src/WAUSync/USyncUser.ts:40](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ***
 
 ### withPhone()
 
-> **withPhone**(`phone`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withPhone**(`phone`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L20)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L20)
 
 #### Parameters
 
@@ -140,15 +140,15 @@ Defined in: [src/WAUSync/USyncUser.ts:20](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ***
 
 ### withType()
 
-> **withType**(`type`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withType**(`type`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L35)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L35)
 
 #### Parameters
 
@@ -158,15 +158,15 @@ Defined in: [src/WAUSync/USyncUser.ts:35](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ***
 
 ### withUsername()
 
-> **withUsername**(`username`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withUsername**(`username`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L25)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L25)
 
 #### Parameters
 
@@ -176,15 +176,15 @@ Defined in: [src/WAUSync/USyncUser.ts:25](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 ***
 
 ### withUsernameKey()
 
-> **withUsernameKey**(`usernameKey`): [`USyncUser`](/api-reference/classes/USyncUser)
+> **withUsernameKey**(`usernameKey`): [`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
-Defined in: [src/WAUSync/USyncUser.ts:30](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncUser.ts#L30)
+Defined in: [baileys/src/WAUSync/USyncUser.ts:30](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L30)
 
 #### Parameters
 
@@ -194,4 +194,4 @@ Defined in: [src/WAUSync/USyncUser.ts:30](https://github.com/WhiskeySockets/Bail
 
 #### Returns
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)

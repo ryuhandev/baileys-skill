@@ -4,4 +4,4 @@
 
 > **PendingPhoneRequest**: `Record`\<`string`, `ReturnType`\<*typeof* `setTimeout`>>
 
-Defined in: [src/Utils/message-retry-manager.ts:31](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L31)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:31](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L31)

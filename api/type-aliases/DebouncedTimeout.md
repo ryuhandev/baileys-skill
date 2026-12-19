@@ -2,6 +2,6 @@
 
 > Type Alias DebouncedTimeout in the Baileys API.
 
-> **DebouncedTimeout**: `ReturnType`\<*typeof* [`debouncedTimeout`](/api-reference/functions/debouncedTimeout)>
+> **DebouncedTimeout**: `ReturnType`\<*typeof* [`debouncedTimeout`](https://baileys.wiki/api-reference/functions/debouncedTimeout)>
 
-Defined in: [src/Utils/generics.ts:106](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L106)
+Defined in: [baileys/src/Utils/generics.ts:106](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L106)

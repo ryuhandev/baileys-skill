@@ -4,7 +4,7 @@
 
 > **WABusinessHoursConfig**: `object`
 
-Defined in: [src/Types/index.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/index.ts#L47)
+Defined in: [baileys/src/Types/index.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L47)
 
 ## Type declaration
 

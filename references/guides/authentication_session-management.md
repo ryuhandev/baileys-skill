@@ -6,9 +6,9 @@ By default, Baileys holds your authentication credentials only in memory. When y
 
 ## useMultiFileAuthState
 
-<Card title="Not for production use" type="warning">
-  The useMultiFileAuthState function is not recommended for deployment in production. It uses the file state and there is no guarantee that its good at session management, and will cause auth errors.  Learn more at the end of this page on creating your own auth state.
-</Card>
+> [card] Not for production use
+>
+> The useMultiFileAuthState function is not recommended for deployment in production. It uses the file state and there is no guarantee that its good at session management, and will cause auth errors.  Learn more at the end of this page on creating your own auth state.
 
 `useMultiFileAuthState` is the built-in utility for file-based session persistence. It stores credentials and Signal session keys as JSON files inside a folder you specify. Calling the returned `saveCreds` function whenever credentials change keeps the files up to date.
 
@@ -47,9 +47,9 @@ Both parts must be saved and restored together. Losing either one breaks the ses
 
 ## Saving Signal keys
 
-<Warning>
-  Every time a message is sent or received, Baileys may update the Signal session keys stored in `authState.keys`. If you do not save these updates, messages will fail to send or decrypt for recipients whose sessions have been rekeyed. Always listen for `creds.update` and call your save function promptly.
-</Warning>
+> [!WARNING]
+>
+> Every time a message is sent or received, Baileys may update the Signal session keys stored in `authState.keys`. If you do not save these updates, messages will fail to send or decrypt for recipients whose sessions have been rekeyed. Always listen for `creds.update` and call your save function promptly.
 
 `useMultiFileAuthState` handles this automatically — its internal `keys.set` implementation writes key files to disk. If you implement a custom auth store (see below), you must ensure your `keys.set` method persists data before returning.
 
@@ -107,12 +107,16 @@ async function connectToWhatsApp() {
   sock.ev.on('connection.update', ({ connection, lastDisconnect }) => {
     if (connection === 'close') {
       const statusCode = (lastDisconnect?.error as Boom)?.output?.statusCode
-      const shouldReconnect = statusCode !== DisconnectReason.loggedOut
 
-      if (shouldReconnect) {
-        connectToWhatsApp()
-      } else {
+      if (statusCode === DisconnectReason.loggedOut) {
         console.log('Logged out. Delete the auth folder and re-scan to reconnect.')
+      } else if (statusCode === DisconnectReason.connectionReplaced) {
+        console.log('Another client took over the session. Not reconnecting.')
+      } else {
+        // 515 (restartRequired) after pairing is expected: reconnect at once.
+        // Wait a little after anything else, so a server error does not cause a reconnect loop.
+        const delay = statusCode === DisconnectReason.restartRequired ? 0 : 3_000
+        setTimeout(connectToWhatsApp, delay)
       }
     } else if (connection === 'open') {
       console.log('Connected to WhatsApp')
@@ -124,6 +128,22 @@ async function connectToWhatsApp() {
 
 connectToWhatsApp()
 ```
+
+### Stream error status codes
+
+When WhatsApp ends the connection with a `<stream:error>`, Baileys reports a status code that follows what WhatsApp Web does with the same error. Like WhatsApp Web, Baileys checks for a `<conflict>` child first (in any position), then the `code` attribute. The raw child node (or the whole stream error if it has no child) is in `lastDisconnect.error.data`.
+
+| Stream error | Status code | What to do |
+| - | - | - |
+| `<conflict type="replaced">`, with or without a `code` | `440` (`connectionReplaced`) | Another client took over the session. Do not reconnect automatically. |
+| `<conflict>` of any other type, such as `device_removed`, with or without a `code` | `401` (`loggedOut`) | The device was removed. Delete the auth state and pair again. |
+| `code="516"` | `401` (`loggedOut`) | WhatsApp Web logs out on this code. Pair again. |
+| `code="515"` | `515` (`restartRequired`) | Reconnect right away. This is normal after pairing. |
+| `code` of `401`, `403`, `411` or `440` without a `<conflict>` child | The same code | Do not reconnect. `defaultReconnectPolicy` stops on these codes. After `401` (`loggedOut`), delete the auth state and pair again. |
+| Any other `code` without a `<conflict>` child, such as `500` or `503` | The same code | `500` (`badSession`) is a server-side error, not a broken session. Reconnect with backoff. |
+| No `code` and no `<conflict>` child, with another child such as `<ack>` or `<xml-not-well-formed>`, or with no child at all | `408` (`connectionLost`) | The credentials are fine. Reconnect. |
+
+Before 7.2.0, stream errors without a `code` and without a `<conflict>` child were reported as `500` (`badSession`), a `<conflict type="device_removed">` without a `code` was reported as `440`, a `<conflict>` with a `code` was reported with that code, and `code="516"` was passed through as `516`.
 
 ## Reliable JSON serialization with BufferJSON
 
@@ -151,15 +171,18 @@ type SignalKeyStore = {
   ): Promise<{ [id: string]: SignalDataTypeMap[T] }>
   set(data: SignalDataSet): Promise<void>
   clear?(): Promise<void>
+  listIds?<T extends keyof SignalDataTypeMap>(type: T): AsyncIterable<string>
 }
 ```
 
 The `get` method must return a map of the requested key IDs, and `set` must durably persist each entry (or delete it if the value is `null`) before resolving.
 
-<Tip>
-  A good starting point is studying how `useMultiFileAuthState` works. The file-based implementation directly mirrors the interface your database store needs to satisfy.
-</Tip>
+The store must accept every key type in `SignalDataTypeMap`. Since 7.2.0 that includes `message-secret`, where Baileys keeps the secrets of messages so that poll votes, edits and other addons decrypt (see [Message secrets](https://baileys.wiki/concepts/socket-config.md#message-secrets)). If your store maps each type to its own table or collection, add one for it. Also implement the optional `listIds(type)` method, which yields every stored id of that type as an `AsyncIterable<string>` (an async generator works). Baileys uses it to find a chat's message secrets when the chat is cleared or deleted.
 
-<Warning>
-  Never commit your auth folder or database credentials to version control. The files inside `auth_info_baileys/` contain long-lived Signal private keys equivalent to an SSH private key — treat them with the same care.
-</Warning>
+> [!TIP]
+>
+> A good starting point is studying how `useMultiFileAuthState` works. The file-based implementation directly mirrors the interface your database store needs to satisfy.
+
+> [!WARNING]
+>
+> Never commit your auth folder or database credentials to version control. The files inside `auth_info_baileys/` contain long-lived Signal private keys equivalent to an SSH private key — treat them with the same care.

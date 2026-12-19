@@ -4,7 +4,7 @@
 
 > **delayCancellable**(`ms`): `object`
 
-Defined in: [src/Utils/generics.ts:128](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L128)
+Defined in: [baileys/src/Utils/generics.ts:128](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L128)
 
 ## Parameters
 

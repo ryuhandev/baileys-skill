@@ -55,11 +55,11 @@ Each frame printed here is a **binary node** — the fundamental unit of communi
 
 Every message WhatsApp sends arrives as a binary node with three components:
 
-| Field     | Description                                                                                               |
-| --------- | --------------------------------------------------------------------------------------------------------- |
-| `tag`     | What the frame is about. For example, `'message'` for a chat message, `'ib'` for an inbound notification. |
-| `attrs`   | A string key-value map with metadata. Usually includes the message ID and sender JID.                     |
-| `content` | The actual payload — often an array of nested child nodes, or a raw `Buffer` for binary data.             |
+| Field | Description |
+| - | - |
+| `tag` | What the frame is about. For example, `'message'` for a chat message, `'ib'` for an inbound notification. |
+| `attrs` | A string key-value map with metadata. Usually includes the message ID and sender JID. |
+| `content` | The actual payload — often an array of nested child nodes, or a raw `Buffer` for binary data. |
 
 The `BinaryNode` type gives you full TypeScript coverage when working with these frames:
 
@@ -67,9 +67,9 @@ The `BinaryNode` type gives you full TypeScript coverage when working with these
 import type { BinaryNode } from '@whiskeysockets/baileys'
 ```
 
-<Tip>
-  For the underlying cryptographic layer, study the **Libsignal Protocol** and the **Noise Protocol** — both of which Baileys implements to secure the WebSocket connection.
-</Tip>
+> [!TIP]
+>
+> For the underlying cryptographic layer, study the **Libsignal Protocol** and the **Noise Protocol** — both of which Baileys implements to secure the WebSocket connection.
 
 ## Register WebSocket callbacks
 
@@ -124,16 +124,42 @@ sock.ws.on('CB:edge_routing', (node: BinaryNode) => {
 
 ## Understanding the event flow
 
-<Tip>
-  Baileys routes incoming frames through internal handlers that convert raw binary nodes into typed `sock.ev` events like `messages.upsert` and `connection.update`. Your `CB:` callbacks run before those handlers, giving you access to protocol messages that Baileys does not yet surface as high-level events.
-</Tip>
+> [!TIP]
+>
+> Baileys routes incoming frames through internal handlers that convert raw binary nodes into typed `sock.ev` events like `messages.upsert` and `connection.update`. Your `CB:` callbacks run before those handlers, giving you access to protocol messages that Baileys does not yet surface as high-level events.
 
 When a frame arrives, Baileys decodes the binary payload, runs it through the registered `CB:` callbacks, and then — for frames it recognizes — emits the corresponding high-level event on `sock.ev`. Your custom callbacks run at the raw frame layer, before the high-level event is emitted, which means you can handle protocol messages that Baileys does not yet surface as events.
+
+## Low-level socket methods
+
+The socket also exposes the pieces the high-level methods are built on. Most apps never need them. They are listed here so you know what they are; the [API reference](https://baileys.wiki/api-reference/overview.md) has the signatures.
+
+| Member | What it does |
+| - | - |
+| `query(node, timeoutMs?)` | Sends a binary node and waits for the reply with the same `id`. Throws on timeout or an error reply. |
+| `sendNode(node)` | Sends a binary node without waiting for a reply. |
+| `sendRawMessage(data)` | Sends raw bytes over the Noise channel. |
+| `waitForMessage(id, timeoutMs?)` | Waits for an incoming node with the given `id`. |
+| `generateMessageTag()` | Returns a new `id` for an outgoing node. |
+| `ws` | The underlying WebSocket client. Register `CB:` callbacks on it, as shown above. |
+| `ev` | The event emitter. See [Events](https://baileys.wiki/concepts/events.md). |
+| `authState`, `signalRepository` | The credentials and key store, and the Signal session layer built on them. |
+| `relayMessage(jid, message, options)` | Encrypts and sends a `proto.IMessage` you built yourself. `sendMessage` calls it after building the content. Returns the message ID. |
+| `assertSessions(jids, force?)` | Makes sure Signal sessions exist for these JIDs, fetching their key bundles if needed. |
+| `getUSyncDevices(jids, useCache, ignoreZeroDevices)` | Lists the devices of these users. |
+| `executeUSyncQuery(query)` | Runs a USync query. See [USync](https://baileys.wiki/advanced/usync.md). |
+| `uploadPreKeys`, `uploadPreKeysToServerIfRequired`, `digestKeyBundle` | Pre-key maintenance. Baileys runs `uploadPreKeysToServerIfRequired` and `digestKeyBundle` on its own when it logs in. |
+| `rotateSignedPreKey` | Generates and uploads a new signed pre-key. Baileys never calls it on its own; call it yourself if you want to rotate. |
+| `refreshMediaConn(force?)`, `getMediaHost()`, `waUploadToServer` | Media server credentials, the assigned media host, and the upload function. |
+| `sendMessageAck(node, errorCode?)`, `sendRetryRequest(...)` | Acknowledge a stanza, or ask the sender to resend a message that did not decrypt. |
+| `resetGroupSenderKeyMemory(jid)` | Forgets which members already have your sender key for a group, so the next message sends it to all of them again. |
+| `setCallStanzaHandler(handler)` | Lets a calling plugin such as `baileys-voip` answer call stanzas. |
+| `sendWAMBuffer(buffer)`, `wamBuffer` | Sends WhatsApp analytics (WAM) events. |
 
 ## Advanced protocol work
 
 If you need to go beyond registering callbacks — for example, implementing a new stanza handler from scratch — you will need to understand the full Noise Protocol handshake and the Signal Protocol session management that Baileys uses to encrypt and decrypt frames.
 
-<Warning>
-  Modifying cryptographic flows (Signal session state, prekey derivation, sender-key handling) can silently break message delivery for all downstream sessions. Make changes here only with a thorough understanding of both protocols.
-</Warning>
+> [!WARNING]
+>
+> Modifying cryptographic flows (Signal session state, prekey derivation, sender-key handling) can silently break message delivery for all downstream sessions. Make changes here only with a thorough understanding of both protocols.

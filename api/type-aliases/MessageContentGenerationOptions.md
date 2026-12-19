@@ -2,9 +2,9 @@
 
 > Type Alias MessageContentGenerationOptions in the Baileys API.
 
-> **MessageContentGenerationOptions**: [`MediaGenerationOptions`](/api-reference/type-aliases/MediaGenerationOptions) & `object`
+> **MessageContentGenerationOptions**: [`MediaGenerationOptions`](https://baileys.wiki/api-reference/type-aliases/MediaGenerationOptions) & `object`
 
-Defined in: [src/Types/Message.ts:369](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L369)
+Defined in: [baileys/src/Types/Message.ts:369](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L369)
 
 ## Type declaration
 
@@ -48,7 +48,7 @@ Defined in: [src/Types/Message.ts:369](https://github.com/WhiskeySockets/Baileys
 
 ### getUrlInfo()?
 
-> `optional` **getUrlInfo**: (`text`) => `Promise`\<[`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo) | `undefined`>
+> `optional` **getUrlInfo**: (`text`) => `Promise`\<[`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo) | `undefined`>
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [src/Types/Message.ts:369](https://github.com/WhiskeySockets/Baileys
 
 #### Returns
 
-`Promise`\<[`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo) | `undefined`>
+`Promise`\<[`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo) | `undefined`>
 
 ### jid?
 

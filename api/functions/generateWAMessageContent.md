@@ -2,20 +2,20 @@
 
 > Function generateWAMessageContent in the Baileys API.
 
-> **generateWAMessageContent**(`message`, `options`): `Promise`\<[`Message`](/proto-reference/classes/Message)>
+> **generateWAMessageContent**(`message`, `options`): `Promise`\<`Message`>
 
-Defined in: [src/Utils/messages.ts:395](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L395)
+Defined in: [baileys/src/Utils/messages.ts:395](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L395)
 
 ## Parameters
 
 ### message
 
-[`AnyMessageContent`](/api-reference/type-aliases/AnyMessageContent)
+[`AnyMessageContent`](https://baileys.wiki/api-reference/type-aliases/AnyMessageContent)
 
 ### options
 
-[`MessageContentGenerationOptions`](/api-reference/type-aliases/MessageContentGenerationOptions)
+[`MessageContentGenerationOptions`](https://baileys.wiki/api-reference/type-aliases/MessageContentGenerationOptions)
 
 ## Returns
 
-`Promise`\<[`Message`](/proto-reference/classes/Message)>
+`Promise`\<`Message`>

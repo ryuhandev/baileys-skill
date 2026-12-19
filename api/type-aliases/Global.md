@@ -4,7 +4,7 @@
 
 > **Global**: `object`
 
-Defined in: [src/WAM/constants.ts:22869](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/constants.ts#L22869)
+Defined in: [baileys/src/WAM/constants.ts:22869](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/constants.ts#L22869)
 
 ## Type declaration
 

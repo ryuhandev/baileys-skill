@@ -2,9 +2,9 @@
 
 > Function decodeDecompressedBinaryNode in the Baileys API.
 
-> **decodeDecompressedBinaryNode**(`buffer`, `opts`, `indexRef`): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **decodeDecompressedBinaryNode**(`buffer`, `opts`, `indexRef`): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/WABinary/decode.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/decode.ts#L20)
+Defined in: [baileys/src/WABinary/decode.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L20)
 
 ## Parameters
 
@@ -24,4 +24,4 @@ Defined in: [src/WABinary/decode.ts:20](https://github.com/WhiskeySockets/Bailey
 
 ## Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)

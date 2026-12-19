@@ -4,7 +4,7 @@
 
 > **getContentType**(`content`): `undefined` | keyof IMessage
 
-Defined in: [src/Utils/messages.ts:774](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L774)
+Defined in: [baileys/src/Utils/messages.ts:774](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L774)
 
 Get the key to access the true type of content
 
@@ -12,7 +12,7 @@ Get the key to access the true type of content
 
 ### content
 
-`undefined` | [`IMessage`](/proto-reference/interfaces/IMessage)
+`undefined` | `IMessage`
 
 ## Returns
 

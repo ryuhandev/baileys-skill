@@ -4,7 +4,7 @@
 
 > **aesEncryptGCM**(`plaintext`, `key`, `iv`, `additionalData`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/crypto.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L53)
+Defined in: [baileys/src/Utils/crypto.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L54)
 
 encrypt AES 256 GCM;
 where the tag tag is suffixed to the ciphertext

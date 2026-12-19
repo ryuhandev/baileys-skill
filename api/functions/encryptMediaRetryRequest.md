@@ -2,9 +2,9 @@
 
 > Generate a binary node that will request the phone to re-upload the media & return the newly uploaded URL
 
-> **encryptMediaRetryRequest**(`key`, `mediaKey`, `meId`): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **encryptMediaRetryRequest**(`key`, `mediaKey`, `meId`): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/Utils/messages-media.ts:908](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L908)
+Defined in: [baileys/src/Utils/messages-media.ts:1049](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L1049)
 
 Generate a binary node that will request the phone to re-upload the media & return the newly uploaded URL
 
@@ -12,7 +12,7 @@ Generate a binary node that will request the phone to re-upload the media & retu
 
 ### key
 
-[`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+[`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ### mediaKey
 
@@ -24,4 +24,4 @@ Generate a binary node that will request the phone to re-upload the media & retu
 
 ## Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)

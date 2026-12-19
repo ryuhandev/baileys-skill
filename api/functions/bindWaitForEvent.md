@@ -4,17 +4,17 @@
 
 > **bindWaitForEvent**\<`T`>(`ev`, `event`): (`check`, `timeoutMs`?) => `Promise`\<`void`>
 
-Defined in: [src/Utils/generics.ts:205](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L205)
+Defined in: [baileys/src/Utils/generics.ts:205](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L205)
 
 ## Type Parameters
 
-• **T** *extends* keyof [`BaileysEventMap`](/api-reference/type-aliases/BaileysEventMap)
+• **T** *extends* keyof [`BaileysEventMap`](https://baileys.wiki/api-reference/type-aliases/BaileysEventMap)
 
 ## Parameters
 
 ### ev
 
-[`BaileysEventEmitter`](/api-reference/interfaces/BaileysEventEmitter)
+[`BaileysEventEmitter`](https://baileys.wiki/api-reference/interfaces/BaileysEventEmitter)
 
 ### event
 

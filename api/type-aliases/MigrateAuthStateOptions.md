@@ -1,0 +1,45 @@
+# MigrateAuthStateOptions
+
+> Type Alias MigrateAuthStateOptions in the Baileys API.
+
+> **MigrateAuthStateOptions**: `object`
+
+Defined in: [baileys/src/Utils/migrate-auth-state.ts:18](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/migrate-auth-state.ts#L18)
+
+## Type declaration
+
+### batchSize?
+
+> `optional` **batchSize**: `number`
+
+Maximum records buffered between a `list` pull and a `set` push. Defaults to 100.
+
+### from
+
+> **from**: [`AuthenticationState`](https://baileys.wiki/api-reference/type-aliases/AuthenticationState)
+
+### logger?
+
+> `optional` **logger**: `ILogger`
+
+### skipExisting?
+
+> `optional` **skipExisting**: `boolean`
+
+Skip existing records when the destination can list their IDs. If
+`listIds` is absent or fails for a type, records of that type may be
+overwritten. Defaults to true.
+
+### to
+
+> **to**: [`AuthenticationState`](https://baileys.wiki/api-reference/type-aliases/AuthenticationState)
+
+### verify?
+
+> `optional` **verify**: `boolean`
+
+When `true`, after copying every type the migrator enumerates the source
+AND the destination to verify the id sets match. Adds a full extra pass
+over the source. Defaults to true. The result's `verified` flag reflects
+the outcome — set this to `false` for very large stores where the verify
+pass is too expensive.

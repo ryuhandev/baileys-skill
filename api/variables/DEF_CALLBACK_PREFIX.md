@@ -4,4 +4,4 @@
 
 > `const` **DEF\_CALLBACK\_PREFIX**: `"CB:"` = `'CB:'`
 
-Defined in: [src/Defaults/index.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L14)
+Defined in: [baileys/src/Defaults/index.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L15)

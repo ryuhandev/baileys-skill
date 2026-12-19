@@ -4,13 +4,13 @@
 
 > **generateOrGetPreKeys**(`creds`, `range`): `object`
 
-Defined in: [src/Utils/signal.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L53)
+Defined in: [baileys/src/Utils/signal.ts:53](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L53)
 
 ## Parameters
 
 ### creds
 
-[`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)
+[`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)
 
 ### range
 
@@ -30,7 +30,7 @@ Defined in: [src/Utils/signal.ts:53](https://github.com/WhiskeySockets/Baileys/b
 
 #### Index Signature
 
-\[`id`: `number`]: [`KeyPair`](/api-reference/type-aliases/KeyPair)
+\[`id`: `number`]: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### preKeysRange
 

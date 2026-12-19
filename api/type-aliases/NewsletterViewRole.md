@@ -4,4 +4,4 @@
 
 > **NewsletterViewRole**: `"ADMIN"` | `"GUEST"` | `"OWNER"` | `"SUBSCRIBER"`
 
-Defined in: [src/Types/Mex.ts:79](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L79)
+Defined in: [baileys/src/Types/Mex.ts:79](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L79)

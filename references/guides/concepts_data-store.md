@@ -20,9 +20,9 @@ Several Baileys features depend on your application being able to look up past m
 
 ## The in-memory store
 
-<Warning>
-  `makeInMemoryStore` was available in earlier versions of Baileys but has been removed as of v7. If you are upgrading from v6 or earlier, you will need to implement your own store. The patterns in this guide show you how.
-</Warning>
+> [!WARNING]
+>
+> `makeInMemoryStore` was available in earlier versions of Baileys but has been removed as of v7. If you are upgrading from v6 or earlier, you will need to implement your own store. The patterns in this guide show you how.
 
 For a minimal starting point, you can manage state directly in JavaScript objects and populate them from events. This is fine for local development and testing, but not for production — process restarts lose everything.
 
@@ -176,6 +176,8 @@ export async function getMessage(
 }
 ```
 
+On Node 22.13+ you can use the built-in `node:sqlite` instead, for example on Termux where `better-sqlite3` doesn't build. Replace the import with `import { DatabaseSync as Database } from 'node:sqlite'`; the rest of the example works as is.
+
 Then wire it into your socket config:
 
 ```typescript theme={null}
@@ -240,28 +242,26 @@ export function loadMessages(jid: string, count: number): proto.IMessage[] {
 
 ## Checklist
 
-<Steps>
-  <Step title="Implement getMessage in SocketConfig">
-    This is the single most important step. Without it, message retries and poll vote decryption do not work.
-  </Step>
+**1. Implement getMessage in SocketConfig**
 
-  <Step title="Populate the store from messages.upsert">
-    Every incoming and outgoing message fires this event. Store the full `WAMessage` object, not just the text.
-  </Step>
+This is the single most important step. Without it, message retries and poll vote decryption do not work.
 
-  <Step title="Handle messaging-history.set for bulk inserts">
-    History syncs can deliver thousands of messages at once. Use batch inserts to avoid hammering your database.
-  </Step>
+**2. Populate the store from messages.upsert**
 
-  <Step title="Keep chat and contact state up to date">
-    Listen to `chats.upsert`, `chats.update`, `chats.delete`, `contacts.upsert`, and `contacts.update` to maintain an accurate local copy.
-  </Step>
+Every incoming and outgoing message fires this event. Store the full `WAMessage` object, not just the text.
 
-  <Step title="Persist auth state separately">
-    Your message store and your auth state (`useMultiFileAuthState`) are different things. Both must survive restarts, but through separate mechanisms.
-  </Step>
-</Steps>
+**3. Handle messaging-history.set for bulk inserts**
 
-<Warning>
-  Never store authentication state (the contents of `baileys_auth_info/`) in the same database table as messages. Auth state contains long-lived Signal encryption keys. Treat it with the same care as an SSH private key.
-</Warning>
+History syncs can deliver thousands of messages at once. Use batch inserts to avoid hammering your database.
+
+**4. Keep chat and contact state up to date**
+
+Listen to `chats.upsert`, `chats.update`, `chats.delete`, `contacts.upsert`, and `contacts.update` to maintain an accurate local copy.
+
+**5. Persist auth state separately**
+
+Your message store and your auth state (`useMultiFileAuthState`) are different things. Both must survive restarts, but through separate mechanisms.
+
+> [!WARNING]
+>
+> Never store authentication state (the contents of `baileys_auth_info/`) in the same database table as messages. Auth state contains long-lived Signal encryption keys. Treat it with the same care as an SSH private key.

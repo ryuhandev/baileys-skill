@@ -4,7 +4,7 @@
 
 > **WAMediaPayloadStream**: `object`
 
-Defined in: [src/Types/Message.ts:42](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L42)
+Defined in: [baileys/src/Types/Message.ts:42](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L42)
 
 ## Type declaration
 

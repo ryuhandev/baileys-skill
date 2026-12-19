@@ -4,7 +4,7 @@
 
 > **CacheStore**: `object`
 
-Defined in: [src/Types/Socket.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Socket.ts#L13)
+Defined in: [baileys/src/Types/Socket.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L14)
 
 ## Type declaration
 

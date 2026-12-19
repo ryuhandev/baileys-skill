@@ -2,9 +2,9 @@
 
 > Function generateLoginNode in the Baileys API.
 
-> **generateLoginNode**(`userJid`, `config`): [`IClientPayload`](/proto-reference/interfaces/IClientPayload)
+> **generateLoginNode**(`userJid`, `config`): `IClientPayload`
 
-Defined in: [src/Utils/validate-connection.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/validate-connection.ts#L74)
+Defined in: [baileys/src/Utils/validate-connection.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L74)
 
 ## Parameters
 
@@ -14,8 +14,8 @@ Defined in: [src/Utils/validate-connection.ts:74](https://github.com/WhiskeySock
 
 ### config
 
-[`SocketConfig`](/api-reference/type-aliases/SocketConfig)
+[`SocketConfig`](https://baileys.wiki/api-reference/type-aliases/SocketConfig)
 
 ## Returns
 
-[`IClientPayload`](/proto-reference/interfaces/IClientPayload)
+`IClientPayload`

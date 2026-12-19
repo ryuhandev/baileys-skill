@@ -4,7 +4,7 @@
 
 > **CatalogCollection**: `object`
 
-Defined in: [src/Types/Product.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L20)
+Defined in: [baileys/src/Types/Product.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L20)
 
 ## Type declaration
 
@@ -18,8 +18,8 @@ Defined in: [src/Types/Product.ts:20](https://github.com/WhiskeySockets/Baileys/
 
 ### products
 
-> **products**: [`Product`](/api-reference/type-aliases/Product)\[]
+> **products**: [`Product`](https://baileys.wiki/api-reference/type-aliases/Product)\[]
 
 ### status
 
-> **status**: [`CatalogStatus`](/api-reference/type-aliases/CatalogStatus)
+> **status**: [`CatalogStatus`](https://baileys.wiki/api-reference/type-aliases/CatalogStatus)

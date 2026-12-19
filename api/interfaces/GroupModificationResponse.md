@@ -2,7 +2,7 @@
 
 > Interface GroupModificationResponse in the Baileys API.
 
-Defined in: [src/Types/GroupMetadata.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/GroupMetadata.ts#L71)
+Defined in: [baileys/src/Types/GroupMetadata.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L71)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/GroupMetadata.ts:71](https://github.com/WhiskeySockets/Ba
 
 > `optional` **participants**: `object`
 
-Defined in: [src/Types/GroupMetadata.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/GroupMetadata.ts#L73)
+Defined in: [baileys/src/Types/GroupMetadata.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L73)
 
 #### Index Signature
 
@@ -22,4 +22,4 @@ Defined in: [src/Types/GroupMetadata.ts:73](https://github.com/WhiskeySockets/Ba
 
 > **status**: `number`
 
-Defined in: [src/Types/GroupMetadata.ts:72](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/GroupMetadata.ts#L72)
+Defined in: [baileys/src/Types/GroupMetadata.ts:72](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L72)

@@ -4,7 +4,7 @@
 
 > **IdentityChangeContext**: `object`
 
-Defined in: [src/Utils/identity-change-handler.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/identity-change-handler.ts#L17)
+Defined in: [baileys/src/Utils/identity-change-handler.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L17)
 
 ## Type declaration
 
@@ -29,6 +29,18 @@ Defined in: [src/Utils/identity-change-handler.ts:17](https://github.com/Whiskey
 ### debounceCache
 
 > **debounceCache**: `NodeCache`\<`boolean`>
+
+### inFlightRefreshes?
+
+> `optional` **inFlightRefreshes**: `Set`\<`string`>
+
+Tracks identity-change refreshes currently in flight, keyed by jid (M11
+fix). A long-running `assertSessions` previously outlived the debounce
+TTL, letting a second identity change for the same jid race a parallel
+refresh and overwrite each other. The set MUST be the same instance for
+every invocation in a socket lifetime — otherwise the guard is moot.
+Optional for callers written against 7.0.x: when omitted, one set is kept
+per `debounceCache` instance, which is already per socket.
 
 ### logger
 
@@ -63,7 +75,7 @@ Must not throw; implementations are responsible for their own error handling.
 
 ### validateSession()
 
-> **validateSession**: (`jid`) => `Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+> **validateSession**: (`jid`) => `Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>
 
 #### Parameters
 
@@ -73,4 +85,4 @@ Must not throw; implementations are responsible for their own error handling.
 
 #### Returns
 
-`Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+`Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>

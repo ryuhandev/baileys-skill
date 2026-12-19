@@ -4,7 +4,7 @@
 
 > **updateMessageWithEventResponse**(`msg`, `update`): `void`
 
-Defined in: [src/Utils/messages.ts:913](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L913)
+Defined in: [baileys/src/Utils/messages.ts:913](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L913)
 
 Update the message with a new event response
 
@@ -12,11 +12,11 @@ Update the message with a new event response
 
 ### msg
 
-`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"eventResponses"`>
+`Pick`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage), `"eventResponses"`>
 
 ### update
 
-[`IEventResponse`](/proto-reference/interfaces/IEventResponse)
+`IEventResponse`
 
 ## Returns
 

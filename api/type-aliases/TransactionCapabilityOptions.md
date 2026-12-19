@@ -4,7 +4,7 @@
 
 > **TransactionCapabilityOptions**: `object`
 
-Defined in: [src/Types/Auth.ts:103](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L103)
+Defined in: [baileys/src/Types/Auth.ts:174](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L174)
 
 ## Type declaration
 

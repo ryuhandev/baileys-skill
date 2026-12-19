@@ -2,9 +2,9 @@
 
 > utility that fetches latest baileys version from the master branch.
 
-> **fetchLatestBaileysVersion**(`options`): `Promise`\<\{ `error`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); }>
+> **fetchLatestBaileysVersion**(`options`): `Promise`\<\{ `error?`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); }>
 
-Defined in: [src/Utils/generics.ts:239](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L239)
+Defined in: [baileys/src/Utils/generics.ts:239](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L239)
 
 utility that fetches latest baileys version from the master branch.
 Use to ensure your WA connection is always on the latest version
@@ -17,4 +17,4 @@ Use to ensure your WA connection is always on the latest version
 
 ## Returns
 
-`Promise`\<\{ `error`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); }>
+`Promise`\<\{ `error?`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); }>

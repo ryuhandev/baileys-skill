@@ -2,16 +2,16 @@
 
 > Function getBinaryNodeMessages in the Baileys API.
 
-> **getBinaryNodeMessages**(`__namedParameters`): [`WebMessageInfo`](/proto-reference/classes/WebMessageInfo)\[]
+> **getBinaryNodeMessages**(`__namedParameters`): `WebMessageInfo`\[]
 
-Defined in: [src/WABinary/generic-utils.ts:90](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/generic-utils.ts#L90)
+Defined in: [baileys/src/WABinary/generic-utils.ts:90](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L90)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ## Returns
 
-[`WebMessageInfo`](/proto-reference/classes/WebMessageInfo)\[]
+`WebMessageInfo`\[]

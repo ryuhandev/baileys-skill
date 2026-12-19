@@ -4,7 +4,7 @@
 
 > **writeRandomPadMax16**(`msg`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/generics.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L55)
+Defined in: [baileys/src/Utils/generics.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L55)
 
 ## Parameters
 

@@ -4,7 +4,7 @@
 
 > `const` **NACK\_REASONS**: `object`
 
-Defined in: [src/Utils/decode-wa-message.ts:64](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/decode-wa-message.ts#L64)
+Defined in: [baileys/src/Utils/decode-wa-message.ts:64](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/decode-wa-message.ts#L64)
 
 NACK reason codes we send to the server (client → server)
 

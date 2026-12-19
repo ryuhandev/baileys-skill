@@ -4,13 +4,13 @@
 
 > **decodeMediaRetryNode**(`node`): `object`
 
-Defined in: [src/Utils/messages-media.ts:950](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L950)
+Defined in: [baileys/src/Utils/messages-media.ts:1091](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L1091)
 
 ## Parameters
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ## Returns
 
@@ -22,7 +22,7 @@ Defined in: [src/Utils/messages-media.ts:950](https://github.com/WhiskeySockets/
 
 ### key
 
-> **key**: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+> **key**: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ### media?
 

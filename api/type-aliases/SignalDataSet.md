@@ -4,4 +4,4 @@
 
 > **SignalDataSet**: \{ \[T in keyof SignalDataTypeMap]?: (id: string) => null | SignalDataTypeMap\[T] }
 
-Defined in: [src/Types/Auth.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L87)
+Defined in: [baileys/src/Types/Auth.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L87)

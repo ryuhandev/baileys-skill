@@ -4,7 +4,7 @@
 
 > **LIDMapping**: `object`
 
-Defined in: [src/Types/Auth.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L22)
+Defined in: [baileys/src/Types/Auth.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L22)
 
 ## Type declaration
 

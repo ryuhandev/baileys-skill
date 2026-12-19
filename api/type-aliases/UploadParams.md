@@ -4,7 +4,7 @@
 
 > **UploadParams**: `object`
 
-Defined in: [src/Utils/messages-media.ts:686](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L686)
+Defined in: [baileys/src/Utils/messages-media.ts:827](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L827)
 
 ## Type declaration
 

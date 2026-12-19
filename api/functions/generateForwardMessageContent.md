@@ -2,9 +2,9 @@
 
 > Generate forwarded message content like WA does
 
-> **generateForwardMessageContent**(`message`, `forceForward`?): [`IMessage`](/proto-reference/interfaces/IMessage)
+> **generateForwardMessageContent**(`message`, `forceForward`?): `IMessage`
 
-Defined in: [src/Utils/messages.ts:347](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L347)
+Defined in: [baileys/src/Utils/messages.ts:347](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L347)
 
 Generate forwarded message content like WA does
 
@@ -12,7 +12,7 @@ Generate forwarded message content like WA does
 
 ### message
 
-[`WAMessage`](/api-reference/type-aliases/WAMessage)
+[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 the message to forward
 
@@ -22,4 +22,4 @@ the message to forward
 
 ## Returns
 
-[`IMessage`](/proto-reference/interfaces/IMessage)
+`IMessage`

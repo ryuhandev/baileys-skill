@@ -4,7 +4,7 @@
 
 > **buildPairingQRData**(`ref`, `noiseKeyB64`, `identityKeyB64`, `advB64`, `browser`): `string`
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L37)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L37)
 
 ## Parameters
 
@@ -26,7 +26,7 @@ Defined in: [src/Utils/companion-reg-client-utils.ts:37](https://github.com/Whis
 
 ### browser
 
-[`WABrowserDescription`](/api-reference/type-aliases/WABrowserDescription)
+[`WABrowserDescription`](https://baileys.wiki/api-reference/type-aliases/WABrowserDescription)
 
 ## Returns
 

@@ -4,7 +4,7 @@
 
 > **aesDecryptCTR**(`ciphertext`, `key`, `iv`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/crypto.ts:80](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L80)
+Defined in: [baileys/src/Utils/crypto.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L81)
 
 ## Parameters
 

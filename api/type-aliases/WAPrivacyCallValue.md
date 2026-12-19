@@ -4,4 +4,4 @@
 
 > **WAPrivacyCallValue**: `"all"` | `"known"`
 
-Defined in: [src/Types/Chat.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L19)
+Defined in: [baileys/src/Types/Chat.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L19)

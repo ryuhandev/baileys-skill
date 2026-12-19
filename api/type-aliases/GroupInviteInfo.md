@@ -4,7 +4,7 @@
 
 > **GroupInviteInfo**: `object`
 
-Defined in: [src/Types/Message.ts:220](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L220)
+Defined in: [baileys/src/Types/Message.ts:220](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L220)
 
 ## Type declaration
 

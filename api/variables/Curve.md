@@ -4,17 +4,17 @@
 
 > `const` **Curve**: `object`
 
-Defined in: [src/Utils/crypto.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L14)
+Defined in: [baileys/src/Utils/crypto.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L14)
 
 ## Type declaration
 
 ### generateKeyPair()
 
-> **generateKeyPair**: () => [`KeyPair`](/api-reference/type-aliases/KeyPair)
+> **generateKeyPair**: () => [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 #### Returns
 
-[`KeyPair`](/api-reference/type-aliases/KeyPair)
+[`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### sharedKey()
 
@@ -36,7 +36,7 @@ Defined in: [src/Utils/crypto.ts:14](https://github.com/WhiskeySockets/Baileys/b
 
 ### sign()
 
-> **sign**: (`privateKey`, `buf`) => `Uint8Array`\<`ArrayBufferLike`>
+> **sign**: (`privateKey`, `buf`) => `Buffer`\<`ArrayBuffer`>
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/Utils/crypto.ts:14](https://github.com/WhiskeySockets/Baileys/b
 
 #### Returns
 
-`Uint8Array`\<`ArrayBufferLike`>
+`Buffer`\<`ArrayBuffer`>
 
 ### verify()
 

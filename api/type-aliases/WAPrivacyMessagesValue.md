@@ -4,4 +4,4 @@
 
 > **WAPrivacyMessagesValue**: `"all"` | `"contacts"`
 
-Defined in: [src/Types/Chat.ts:21](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L21)
+Defined in: [baileys/src/Types/Chat.ts:21](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L21)

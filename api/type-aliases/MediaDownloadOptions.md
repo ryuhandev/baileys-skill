@@ -4,7 +4,7 @@
 
 > **MediaDownloadOptions**: `object`
 
-Defined in: [src/Utils/messages-media.ts:511](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L511)
+Defined in: [baileys/src/Utils/messages-media.ts:550](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L550)
 
 ## Type declaration
 

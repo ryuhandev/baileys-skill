@@ -2,7 +2,7 @@
 
 > Interface Contact in the Baileys API.
 
-Defined in: [src/Types/Contact.ts:1](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L1)
+Defined in: [baileys/src/Types/Contact.ts:1](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L1)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/Contact.ts:1](https://github.com/WhiskeySockets/Baileys/b
 
 > **id**: `string`
 
-Defined in: [src/Types/Contact.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L3)
+Defined in: [baileys/src/Types/Contact.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L3)
 
 ID either in lid or jid format (preferred) \*
 
@@ -20,7 +20,7 @@ ID either in lid or jid format (preferred) \*
 
 > `optional` **imgUrl**: `null` | `string`
 
-Defined in: [src/Types/Contact.ts:24](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L24)
+Defined in: [baileys/src/Types/Contact.ts:24](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L24)
 
 Url of the profile picture of the contact
 
@@ -34,7 +34,7 @@ any other string => url of the profile picture
 
 > `optional` **lid**: `string`
 
-Defined in: [src/Types/Contact.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L5)
+Defined in: [baileys/src/Types/Contact.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L5)
 
 ID in LID format (@lid) \*
 
@@ -44,7 +44,7 @@ ID in LID format (@lid) \*
 
 > `optional` **name**: `string`
 
-Defined in: [src/Types/Contact.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L9)
+Defined in: [baileys/src/Types/Contact.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L9)
 
 name of the contact, you have saved on your WA
 
@@ -54,7 +54,7 @@ name of the contact, you have saved on your WA
 
 > `optional` **notify**: `string`
 
-Defined in: [src/Types/Contact.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L11)
+Defined in: [baileys/src/Types/Contact.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L11)
 
 name of the contact, the contact has set on their own on WA
 
@@ -64,7 +64,7 @@ name of the contact, the contact has set on their own on WA
 
 > `optional` **phoneNumber**: `string`
 
-Defined in: [src/Types/Contact.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L7)
+Defined in: [baileys/src/Types/Contact.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L7)
 
 ID in PN format (@s.whatsapp.net)  \*
 
@@ -74,7 +74,7 @@ ID in PN format (@s.whatsapp.net)  \*
 
 > `optional` **status**: `string`
 
-Defined in: [src/Types/Contact.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L25)
+Defined in: [baileys/src/Types/Contact.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L25)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/Types/Contact.ts:25](https://github.com/WhiskeySockets/Baileys/
 
 > `optional` **username**: `string`
 
-Defined in: [src/Types/Contact.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L13)
+Defined in: [baileys/src/Types/Contact.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L13)
 
 username associated with this contact, when provided by WA
 
@@ -92,6 +92,6 @@ username associated with this contact, when provided by WA
 
 > `optional` **verifiedName**: `string`
 
-Defined in: [src/Types/Contact.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Contact.ts#L15)
+Defined in: [baileys/src/Types/Contact.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L15)
 
 I have no idea

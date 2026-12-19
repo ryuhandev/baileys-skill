@@ -4,7 +4,7 @@
 
 > **ProductBase**: `object`
 
-Defined in: [src/Types/Product.ts:30](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L30)
+Defined in: [baileys/src/Types/Product.ts:30](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L30)
 
 ## Type declaration
 

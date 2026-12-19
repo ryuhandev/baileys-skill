@@ -4,7 +4,7 @@
 
 > **getPlatformId**(`browser`): `string`
 
-Defined in: [src/Utils/browser-utils.ts:29](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/browser-utils.ts#L29)
+Defined in: [baileys/src/Utils/browser-utils.ts:29](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/browser-utils.ts#L29)
 
 ## Parameters
 

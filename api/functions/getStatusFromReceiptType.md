@@ -2,9 +2,9 @@
 
 > Given a type of receipt, returns what the new status of the message should be
 
-> **getStatusFromReceiptType**(`type`): `undefined` | [`Status`](/proto-reference/WebMessageInfo/enumerations/Status)
+> **getStatusFromReceiptType**(`type`): `undefined` | `Status`
 
-Defined in: [src/Utils/generics.ts:347](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L347)
+Defined in: [baileys/src/Utils/generics.ts:347](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L347)
 
 Given a type of receipt, returns what the new status of the message should be
 
@@ -18,4 +18,4 @@ type from receipt
 
 ## Returns
 
-`undefined` | [`Status`](/proto-reference/WebMessageInfo/enumerations/Status)
+`undefined` | `Status`

@@ -2,13 +2,13 @@
 
 > Type Alias ChatModification in the Baileys API.
 
-> **ChatModification**: \{ `archive`: `boolean`; `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); } | \{ `pushNameSetting`: `string`; } | \{ `pin`: `boolean`; } | \{ `mute`: `number` | `null`; } | \{ `clear`: `boolean`; `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); } | \{ `deleteForMe`: \{ `deleteMedia`: `boolean`; `key`: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey); `timestamp`: `number`; }; } | \{ `star`: \{ `messages`: `object`\[]; `star`: `boolean`; }; } | \{ `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); `markRead`: `boolean`; } | \{ `delete`: `true`; `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); } | \{ `contact`: [`IContactAction`](/proto-reference/SyncActionValue/interfaces/IContactAction) | `null`; } | \{ `disableLinkPreviews`: [`IPrivacySettingDisableLinkPreviewsAction`](/proto-reference/SyncActionValue/interfaces/IPrivacySettingDisableLinkPreviewsAction); } | \{ `addLabel`: `LabelActionBody`; } | \{ `addChatLabel`: `ChatLabelAssociationActionBody`; } | \{ `removeChatLabel`: `ChatLabelAssociationActionBody`; } | \{ `addMessageLabel`: `MessageLabelAssociationActionBody`; } | \{ `removeMessageLabel`: `MessageLabelAssociationActionBody`; } | \{ `quickReply`: `QuickReplyAction`; }
+> **ChatModification**: \{ `archive`: `boolean`; `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); } | \{ `pushNameSetting`: `string`; } | \{ `pin`: `boolean`; } | \{ `mute`: `number` | `null`; } | \{ `clear`: `boolean`; `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); } | \{ `deleteForMe`: \{ `deleteMedia`: `boolean`; `key`: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey); `timestamp`: `number`; }; } | \{ `star`: \{ `messages`: `object`\[]; `star`: `boolean`; }; } | \{ `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); `markRead`: `boolean`; } | \{ `delete`: `true`; `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); } | \{ `contact`: `proto.SyncActionValue.IContactAction` | `null`; } | \{ `disableLinkPreviews`: `proto.SyncActionValue.IPrivacySettingDisableLinkPreviewsAction`; } | \{ `addLabel`: `LabelActionBody`; } | \{ `addChatLabel`: `ChatLabelAssociationActionBody`; } | \{ `removeChatLabel`: `ChatLabelAssociationActionBody`; } | \{ `addMessageLabel`: `MessageLabelAssociationActionBody`; } | \{ `removeMessageLabel`: `MessageLabelAssociationActionBody`; } | \{ `quickReply`: `QuickReplyAction`; }
 
-Defined in: [src/Types/Chat.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L88)
+Defined in: [baileys/src/Types/Chat.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L88)
 
 ## Type declaration
 
-\{ `archive`: `boolean`; `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); }
+\{ `archive`: `boolean`; `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); }
 
 ### archive
 
@@ -16,7 +16,7 @@ Defined in: [src/Types/Chat.ts:88](https://github.com/WhiskeySockets/Baileys/blo
 
 ### lastMessages
 
-> **lastMessages**: [`LastMessageList`](/api-reference/type-aliases/LastMessageList)
+> **lastMessages**: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList)
 
 \{ `pushNameSetting`: `string`; }
 
@@ -38,7 +38,7 @@ Defined in: [src/Types/Chat.ts:88](https://github.com/WhiskeySockets/Baileys/blo
 
 mute for duration, or provide timestamp of mute to remove
 
-\{ `clear`: `boolean`; `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); }
+\{ `clear`: `boolean`; `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); }
 
 ### clear
 
@@ -46,9 +46,9 @@ mute for duration, or provide timestamp of mute to remove
 
 ### lastMessages
 
-> **lastMessages**: [`LastMessageList`](/api-reference/type-aliases/LastMessageList)
+> **lastMessages**: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList)
 
-\{ `deleteForMe`: \{ `deleteMedia`: `boolean`; `key`: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey); `timestamp`: `number`; }; }
+\{ `deleteForMe`: \{ `deleteMedia`: `boolean`; `key`: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey); `timestamp`: `number`; }; }
 
 ### deleteForMe
 
@@ -60,7 +60,7 @@ mute for duration, or provide timestamp of mute to remove
 
 #### deleteForMe.key
 
-> **key**: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+> **key**: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 #### deleteForMe.timestamp
 
@@ -80,17 +80,17 @@ mute for duration, or provide timestamp of mute to remove
 
 > **star**: `boolean`
 
-\{ `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); `markRead`: `boolean`; }
+\{ `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); `markRead`: `boolean`; }
 
 ### lastMessages
 
-> **lastMessages**: [`LastMessageList`](/api-reference/type-aliases/LastMessageList)
+> **lastMessages**: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList)
 
 ### markRead
 
 > **markRead**: `boolean`
 
-\{ `delete`: `true`; `lastMessages`: [`LastMessageList`](/api-reference/type-aliases/LastMessageList); }
+\{ `delete`: `true`; `lastMessages`: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList); }
 
 ### delete
 
@@ -98,19 +98,19 @@ mute for duration, or provide timestamp of mute to remove
 
 ### lastMessages
 
-> **lastMessages**: [`LastMessageList`](/api-reference/type-aliases/LastMessageList)
+> **lastMessages**: [`LastMessageList`](https://baileys.wiki/api-reference/type-aliases/LastMessageList)
 
-\{ `contact`: [`IContactAction`](/proto-reference/SyncActionValue/interfaces/IContactAction) | `null`; }
+\{ `contact`: `proto.SyncActionValue.IContactAction` | `null`; }
 
 ### contact
 
-> **contact**: [`IContactAction`](/proto-reference/SyncActionValue/interfaces/IContactAction) | `null`
+> **contact**: `proto.SyncActionValue.IContactAction` | `null`
 
-\{ `disableLinkPreviews`: [`IPrivacySettingDisableLinkPreviewsAction`](/proto-reference/SyncActionValue/interfaces/IPrivacySettingDisableLinkPreviewsAction); }
+\{ `disableLinkPreviews`: `proto.SyncActionValue.IPrivacySettingDisableLinkPreviewsAction`; }
 
 ### disableLinkPreviews
 
-> **disableLinkPreviews**: [`IPrivacySettingDisableLinkPreviewsAction`](/proto-reference/SyncActionValue/interfaces/IPrivacySettingDisableLinkPreviewsAction)
+> **disableLinkPreviews**: `proto.SyncActionValue.IPrivacySettingDisableLinkPreviewsAction`
 
 \{ `addLabel`: `LabelActionBody`; }
 

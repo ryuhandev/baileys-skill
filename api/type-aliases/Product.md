@@ -2,15 +2,15 @@
 
 > Type Alias Product in the Baileys API.
 
-> **Product**: [`ProductBase`](/api-reference/type-aliases/ProductBase) & `object`
+> **Product**: [`ProductBase`](https://baileys.wiki/api-reference/type-aliases/ProductBase) & `object`
 
-Defined in: [src/Types/Product.ts:49](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L49)
+Defined in: [baileys/src/Types/Product.ts:49](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L49)
 
 ## Type declaration
 
 ### availability
 
-> **availability**: [`ProductAvailability`](/api-reference/type-aliases/ProductAvailability)
+> **availability**: [`ProductAvailability`](https://baileys.wiki/api-reference/type-aliases/ProductAvailability)
 
 ### id
 

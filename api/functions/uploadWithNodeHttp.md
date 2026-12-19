@@ -4,13 +4,13 @@
 
 > **uploadWithNodeHttp**(`__namedParameters`, `redirectCount`): `Promise`\<`undefined` | `MediaUploadResult`>
 
-Defined in: [src/Utils/messages-media.ts:694](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L694)
+Defined in: [baileys/src/Utils/messages-media.ts:835](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L835)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`UploadParams`](/api-reference/type-aliases/UploadParams)
+[`UploadParams`](https://baileys.wiki/api-reference/type-aliases/UploadParams)
 
 ### redirectCount
 

@@ -4,13 +4,13 @@
 
 > **encodeWAMessage**(`message`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/generics.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L83)
+Defined in: [baileys/src/Utils/generics.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L83)
 
 ## Parameters
 
 ### message
 
-[`IMessage`](/proto-reference/interfaces/IMessage)
+`IMessage`
 
 ## Returns
 

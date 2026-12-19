@@ -4,7 +4,7 @@
 
 > **trimUndefined**(`obj`): `object`
 
-Defined in: [src/Utils/generics.ts:448](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L448)
+Defined in: [baileys/src/Utils/generics.ts:448](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L448)
 
 ## Parameters
 

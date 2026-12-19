@@ -4,7 +4,7 @@
 
 > **JidWithDevice**: `object`
 
-Defined in: [src/WABinary/jid-utils.ts:27](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L27)
+Defined in: [baileys/src/WABinary/jid-utils.ts:27](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L27)
 
 ## Type declaration
 

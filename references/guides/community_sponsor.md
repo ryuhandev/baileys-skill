@@ -2,7 +2,7 @@
 
 > Fund continued development and unlock sponsor perks.
 
-Baileys is maintained by volunteers. Sponsorships fund continued development, faster issue triage, and infrastructure for testing against new WhatsApp behavior.
+Baileys is maintained by Rajeh Taher, João Lucas and community contributors. [Polymorfa](https://polymorfa.com/open-source), the company Rajeh and João co-founded, pays for its team's time on the project. Sponsorships support the maintainers directly and fund continued development, faster issue triage, and infrastructure for testing against new WhatsApp behavior.
 
 ## How to sponsor
 
@@ -16,15 +16,15 @@ Active sponsors get:
 * Early access to migration guides and breaking-change notices.
 * Recognition in release notes and on the project README, when desired.
 
-<Note>
-  Specific sponsor tiers and benefits evolve over time. Check the GitHub Sponsors page for the current list.
-</Note>
+> [!NOTE]
+>
+> Specific sponsor tiers and benefits evolve over time. Check the GitHub Sponsors page for the current list.
 
 ## Other ways to support
 
 If sponsoring isn't an option, there are still ways to help:
 
 * File detailed bug reports with reproductions.
-* Improve the [docs](/community/contributing).
+* Improve the [docs](https://baileys.wiki/community/contributing.md).
 * Help triage GitHub issues and answer community questions.
-* Translate the docs (see [Translations](/community/translations)).
+* Translate the docs (see [Translations](https://baileys.wiki/community/translations.md)).

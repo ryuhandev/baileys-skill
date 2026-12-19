@@ -4,4 +4,4 @@
 
 > `const` **NO\_MESSAGE\_FOUND\_ERROR\_TEXT**: `"Message absent from node"` = `'Message absent from node'`
 
-Defined in: [src/Utils/decode-wa-message.ts:52](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/decode-wa-message.ts#L52)
+Defined in: [baileys/src/Utils/decode-wa-message.ts:52](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/decode-wa-message.ts#L52)

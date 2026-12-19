@@ -4,7 +4,7 @@
 
 > **getErrorCodeFromStreamError**(`node`): `object`
 
-Defined in: [src/Utils/generics.ts:364](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L364)
+Defined in: [baileys/src/Utils/generics.ts:364](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L364)
 
 Stream errors generally provide a reason, map that to a baileys DisconnectReason
 
@@ -12,7 +12,7 @@ Stream errors generally provide a reason, map that to a baileys DisconnectReason
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ## Returns
 

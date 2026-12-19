@@ -4,7 +4,7 @@
 
 > **EventMessageOptions**: `object`
 
-Defined in: [src/Types/Message.ts:146](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L146)
+Defined in: [baileys/src/Types/Message.ts:146](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L146)
 
 ## Type declaration
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/Message.ts:146](https://github.com/WhiskeySockets/Baileys
 
 ### location?
 
-> `optional` **location**: [`WALocationMessage`](/api-reference/type-aliases/WALocationMessage)
+> `optional` **location**: [`WALocationMessage`](https://baileys.wiki/api-reference/type-aliases/WALocationMessage)
 
 ### messageSecret?
 

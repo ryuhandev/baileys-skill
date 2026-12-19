@@ -4,7 +4,7 @@
 
 > **USyncQueryResultList**: `object`
 
-Defined in: [src/WAUSync/USyncQuery.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncQuery.ts#L14)
+Defined in: [baileys/src/WAUSync/USyncQuery.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L14)
 
 ## Type declaration
 

@@ -4,7 +4,7 @@
 
 > **KeyPair**: `object`
 
-Defined in: [src/Types/Auth.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L5)
+Defined in: [baileys/src/Types/Auth.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L5)
 
 ## Type declaration
 

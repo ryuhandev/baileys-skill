@@ -2,9 +2,9 @@
 
 > Type Alias WAMessage in the Baileys API.
 
-> **WAMessage**: [`IWebMessageInfo`](/proto-reference/interfaces/IWebMessageInfo) & `object`
+> **WAMessage**: `proto.IWebMessageInfo` & `object`
 
-Defined in: [src/Types/Message.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L11)
+Defined in: [baileys/src/Types/Message.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L11)
 
 ## Type declaration
 
@@ -14,7 +14,7 @@ Defined in: [src/Types/Message.ts:11](https://github.com/WhiskeySockets/Baileys/
 
 ### key
 
-> **key**: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+> **key**: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ### messageStubParameters?
 

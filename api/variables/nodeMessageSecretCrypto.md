@@ -1,0 +1,9 @@
+# nodeMessageSecretCrypto
+
+> Pure node:crypto implementation, used when the bridge lacks the WASM functions
+
+> `const` **nodeMessageSecretCrypto**: [`MessageSecretCrypto`](https://baileys.wiki/api-reference/interfaces/MessageSecretCrypto)
+
+Defined in: [baileys/src/Utils/message-secret-crypto.ts:118](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-secret-crypto.ts#L118)
+
+Pure node:crypto implementation, used when the bridge lacks the WASM functions

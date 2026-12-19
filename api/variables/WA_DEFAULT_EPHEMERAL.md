@@ -4,4 +4,4 @@
 
 > `const` **WA\_DEFAULT\_EPHEMERAL**: `number`
 
-Defined in: [src/Defaults/index.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L23)
+Defined in: [baileys/src/Defaults/index.ts:24](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L24)

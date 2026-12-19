@@ -4,9 +4,9 @@
 
 `sock.chatModify(modification, jid)` lets you send encrypted app-state updates to WhatsApp for a specific chat. Each modification is a plain object describing the operation — archive, mute, read status, delete, pin, or star.
 
-<Warning>
-  If you send a malformed or inconsistent `chatModify` update, WhatsApp may log you out of all your devices and require you to log in again. Always pass the correct `lastMessages` array when the API requires it.
-</Warning>
+> [!WARNING]
+>
+> If you send a malformed or inconsistent `chatModify` update, WhatsApp may log you out of all your devices and require you to log in again. Always pass the correct `lastMessages` array when the API requires it.
 
 ## Archive a chat
 
@@ -22,10 +22,10 @@ await sock.chatModify({ archive: true, lastMessages: [lastMsgInChat] }, jid)
 Mute durations are expressed in **milliseconds**. Pass `null` to unmute immediately.
 
 | Duration | Milliseconds |
-| -------- | ------------ |
-| Unmute   | `null`       |
-| 8 hours  | 28800000     |
-| 7 days   | 604800000    |
+| - | - |
+| Unmute | `null` |
+| 8 hours | 28800000 |
+| 7 days | 604800000 |
 
 ```typescript theme={null}
 // mute for 8 hours
@@ -136,9 +136,9 @@ await sock.fetchMessageHistory(
 )
 ```
 
-<Note>
-  Messages are delivered via the `messaging-history.set` event, not returned directly from `fetchMessageHistory`.
-</Note>
+> [!NOTE]
+>
+> Messages are delivered via the `messaging-history.set` event, not returned directly from `fetchMessageHistory`.
 
 ### Fetch a user's status text
 
@@ -167,6 +167,35 @@ const profile = await sock.getBusinessProfile(jid)
 console.log('business description: ' + profile.description + ', category: ' + profile.category)
 ```
 
+### Fetch a disappearing-messages timer
+
+`fetchDisappearingDuration` reads the default disappearing-messages timer of one or more users. Each entry has the user's `id` and `disappearing_mode`, with `duration` in seconds and `setAt`.
+
+```typescript theme={null}
+const list = await sock.fetchDisappearingDuration('1234@s.whatsapp.net', '5678@s.whatsapp.net')
+for (const entry of list ?? []) {
+  console.log(entry.id, entry.disappearing_mode)
+}
+```
+
+***
+
+## Save contacts
+
+`addOrEditContact` saves a contact to your address book through app state, so your other devices get it too. `removeContact` deletes it.
+
+```typescript theme={null}
+await sock.addOrEditContact('1234@s.whatsapp.net', {
+  fullName: 'Ana Souza',
+  firstName: 'Ana',
+  saveOnPrimaryAddressbook: true
+})
+
+await sock.removeContact('1234@s.whatsapp.net')
+```
+
+The second argument is a `proto.SyncActionValue.IContactAction`. Contacts saved on any device arrive as `contacts.upsert`, with `name`, `lid` and `phoneNumber` when known. A contact you save from this socket emits the event only when `emitOwnEvents` is `true`, which is the default.
+
 ***
 
 ## Update your profile
@@ -177,6 +206,8 @@ console.log('business description: ' + profile.description + ', category: ' + pr
 await sock.updateProfileStatus('Hello World!')
 ```
 
+Sets your About. It stays until you change it. Pass an empty string to clear it.
+
 ### Change profile name
 
 ```typescript theme={null}
@@ -184,6 +215,8 @@ await sock.updateProfileName('My name')
 ```
 
 ### Change your profile picture
+
+Install `jimp` or `sharp` before calling `updateProfilePicture`. Use `sharp` for WebP input.
 
 Accepts the same `WAMediaUpload` types as media messages (`Buffer`, `{ url }`, or `{ stream }`).
 

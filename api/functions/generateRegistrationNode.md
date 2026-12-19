@@ -2,20 +2,20 @@
 
 > Function generateRegistrationNode in the Baileys API.
 
-> **generateRegistrationNode**(`__namedParameters`, `config`): [`ClientPayload`](/proto-reference/classes/ClientPayload)
+> **generateRegistrationNode**(`__namedParameters`, `config`): `ClientPayload`
 
-Defined in: [src/Utils/validate-connection.ts:100](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/validate-connection.ts#L100)
+Defined in: [baileys/src/Utils/validate-connection.ts:100](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L100)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`SignalCreds`](/api-reference/type-aliases/SignalCreds)
+[`SignalCreds`](https://baileys.wiki/api-reference/type-aliases/SignalCreds)
 
 ### config
 
-[`SocketConfig`](/api-reference/type-aliases/SocketConfig)
+[`SocketConfig`](https://baileys.wiki/api-reference/type-aliases/SocketConfig)
 
 ## Returns
 
-[`ClientPayload`](/proto-reference/classes/ClientPayload)
+`ClientPayload`

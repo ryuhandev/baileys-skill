@@ -4,4 +4,4 @@
 
 > `const` **ALL\_WA\_PATCH\_NAMES**: readonly \[`"critical_block"`, `"critical_unblock_low"`, `"regular_high"`, `"regular_low"`, `"regular"`]
 
-Defined in: [src/Types/Chat.ts:26](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L26)
+Defined in: [baileys/src/Types/Chat.ts:26](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L26)

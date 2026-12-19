@@ -2,9 +2,9 @@
 
 > Type Alias PossiblyExtendedCacheStore in the Baileys API.
 
-> **PossiblyExtendedCacheStore**: [`CacheStore`](/api-reference/type-aliases/CacheStore) & `object`
+> **PossiblyExtendedCacheStore**: [`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore) & `object`
 
-Defined in: [src/Types/Socket.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Socket.ts#L25)
+Defined in: [baileys/src/Types/Socket.ts:26](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L26)
 
 ## Type declaration
 

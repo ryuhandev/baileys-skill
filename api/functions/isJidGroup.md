@@ -4,7 +4,7 @@
 
 > **isJidGroup**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:99](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L99)
+Defined in: [baileys/src/WABinary/jid-utils.ts:99](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L99)
 
 is the jid a group
 

@@ -4,7 +4,7 @@
 
 > **getUrlFromDirectPath**(`directPath`, `host`): `string`
 
-Defined in: [src/Utils/messages-media.ts:519](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L519)
+Defined in: [baileys/src/Utils/messages-media.ts:560](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L560)
 
 ## Parameters
 

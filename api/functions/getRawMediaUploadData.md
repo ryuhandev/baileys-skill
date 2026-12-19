@@ -4,13 +4,13 @@
 
 > **getRawMediaUploadData**(`media`, `mediaType`, `logger`?): `Promise`\<\{ `fileLength`: `number`; `filePath`: `string`; `fileSha256`: `NonSharedBuffer`; }>
 
-Defined in: [src/Utils/messages-media.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L54)
+Defined in: [baileys/src/Utils/messages-media.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L54)
 
 ## Parameters
 
 ### media
 
-[`WAMediaUpload`](/api-reference/type-aliases/WAMediaUpload)
+[`WAMediaUpload`](https://baileys.wiki/api-reference/type-aliases/WAMediaUpload)
 
 ### mediaType
 

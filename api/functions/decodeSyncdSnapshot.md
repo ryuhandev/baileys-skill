@@ -2,9 +2,9 @@
 
 > Function decodeSyncdSnapshot in the Baileys API.
 
-> **decodeSyncdSnapshot**(`name`, `snapshot`, `getAppStateSyncKey`, `minimumVersionNumber`, `validateMacs`, `logger`?): `Promise`\<\{ `mutationMap`: [`ChatMutationMap`](/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](/api-reference/type-aliases/LTHashState); }>
+> **decodeSyncdSnapshot**(`name`, `snapshot`, `getAppStateSyncKey`, `minimumVersionNumber`, `validateMacs`, `logger`?): `Promise`\<\{ `mutationMap`: [`ChatMutationMap`](https://baileys.wiki/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState); }>
 
-Defined in: [src/Utils/chat-utils.ts:422](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L422)
+Defined in: [baileys/src/Utils/chat-utils.ts:473](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L473)
 
 ## Parameters
 
@@ -14,7 +14,7 @@ Defined in: [src/Utils/chat-utils.ts:422](https://github.com/WhiskeySockets/Bail
 
 ### snapshot
 
-[`ISyncdSnapshot`](/proto-reference/interfaces/ISyncdSnapshot)
+`ISyncdSnapshot`
 
 ### getAppStateSyncKey
 
@@ -34,4 +34,4 @@ Defined in: [src/Utils/chat-utils.ts:422](https://github.com/WhiskeySockets/Bail
 
 ## Returns
 
-`Promise`\<\{ `mutationMap`: [`ChatMutationMap`](/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](/api-reference/type-aliases/LTHashState); }>
+`Promise`\<\{ `mutationMap`: [`ChatMutationMap`](https://baileys.wiki/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState); }>

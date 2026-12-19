@@ -4,7 +4,7 @@
 
 > **BinaryNode**: `object`
 
-Defined in: [src/WABinary/types.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/types.ts#L9)
+Defined in: [baileys/src/WABinary/types.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L9)
 
 the binary node WA uses internally for communication
 
@@ -24,7 +24,7 @@ to maintain functional code structure
 
 ### content?
 
-> `optional` **content**: [`BinaryNode`](/api-reference/type-aliases/BinaryNode)\[] | `string` | `Uint8Array`
+> `optional` **content**: [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)\[] | `string` | `Uint8Array`
 
 ### tag
 

@@ -2,7 +2,7 @@
 
 > Interface NewsletterMetadata in the Baileys API.
 
-Defined in: [src/Types/Mex.ts:80](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L80)
+Defined in: [baileys/src/Types/Mex.ts:80](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L80)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/Mex.ts:80](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **creation\_time**: `number`
 
-Defined in: [src/Types/Mex.ts:86](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L86)
+Defined in: [baileys/src/Types/Mex.ts:86](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L86)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/Mex.ts:86](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **description**: `string`
 
-Defined in: [src/Types/Mex.ts:84](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L84)
+Defined in: [baileys/src/Types/Mex.ts:84](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L84)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/Mex.ts:84](https://github.com/WhiskeySockets/Baileys/blob
 
 > **id**: `string`
 
-Defined in: [src/Types/Mex.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L81)
+Defined in: [baileys/src/Types/Mex.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L81)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/Mex.ts:81](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **invite**: `string`
 
-Defined in: [src/Types/Mex.ts:85](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L85)
+Defined in: [baileys/src/Types/Mex.ts:85](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L85)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/Types/Mex.ts:85](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **mute\_state**: `"ON"` | `"OFF"`
 
-Defined in: [src/Types/Mex.ts:99](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L99)
+Defined in: [baileys/src/Types/Mex.ts:99](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L99)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/Types/Mex.ts:99](https://github.com/WhiskeySockets/Baileys/blob
 
 > **name**: `string`
 
-Defined in: [src/Types/Mex.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L83)
+Defined in: [baileys/src/Types/Mex.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L83)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/Types/Mex.ts:83](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **owner**: `string`
 
-Defined in: [src/Types/Mex.ts:82](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L82)
+Defined in: [baileys/src/Types/Mex.ts:82](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L82)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/Types/Mex.ts:82](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **picture**: `object`
 
-Defined in: [src/Types/Mex.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L88)
+Defined in: [baileys/src/Types/Mex.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L88)
 
 #### directPath?
 
@@ -90,7 +90,7 @@ Defined in: [src/Types/Mex.ts:88](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **reaction\_codes**: `object`\[]
 
-Defined in: [src/Types/Mex.ts:95](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L95)
+Defined in: [baileys/src/Types/Mex.ts:95](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L95)
 
 #### code
 
@@ -106,7 +106,7 @@ Defined in: [src/Types/Mex.ts:95](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **subscribers**: `number`
 
-Defined in: [src/Types/Mex.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L87)
+Defined in: [baileys/src/Types/Mex.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L87)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/Types/Mex.ts:87](https://github.com/WhiskeySockets/Baileys/blob
 
 > `optional` **thread\_metadata**: `object`
 
-Defined in: [src/Types/Mex.ts:100](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L100)
+Defined in: [baileys/src/Types/Mex.ts:100](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L100)
 
 #### creation\_time?
 
@@ -134,4 +134,4 @@ Defined in: [src/Types/Mex.ts:100](https://github.com/WhiskeySockets/Baileys/blo
 
 > `optional` **verification**: `"VERIFIED"` | `"UNVERIFIED"`
 
-Defined in: [src/Types/Mex.ts:94](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L94)
+Defined in: [baileys/src/Types/Mex.ts:94](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L94)

@@ -4,4 +4,4 @@
 
 > `const` **DEF\_TAG\_PREFIX**: `"TAG:"` = `'TAG:'`
 
-Defined in: [src/Defaults/index.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L15)
+Defined in: [baileys/src/Defaults/index.ts:16](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L16)

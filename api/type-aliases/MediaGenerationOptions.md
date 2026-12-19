@@ -4,7 +4,7 @@
 
 > **MediaGenerationOptions**: `object`
 
-Defined in: [src/Types/Message.ts:354](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L354)
+Defined in: [baileys/src/Types/Message.ts:354](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L354)
 
 ## Type declaration
 
@@ -22,13 +22,13 @@ Defined in: [src/Types/Message.ts:354](https://github.com/WhiskeySockets/Baileys
 
 ### mediaCache?
 
-> `optional` **mediaCache**: [`CacheStore`](/api-reference/type-aliases/CacheStore)
+> `optional` **mediaCache**: [`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore)
 
 cache media so it does not have to be uploaded again
 
 ### mediaTypeOverride?
 
-> `optional` **mediaTypeOverride**: [`MediaType`](/api-reference/type-aliases/MediaType)
+> `optional` **mediaTypeOverride**: [`MediaType`](https://baileys.wiki/api-reference/type-aliases/MediaType)
 
 ### mediaUploadTimeoutMs?
 
@@ -40,4 +40,4 @@ cache media so it does not have to be uploaded again
 
 ### upload
 
-> **upload**: [`WAMediaUploadFunction`](/api-reference/type-aliases/WAMediaUploadFunction)
+> **upload**: [`WAMediaUploadFunction`](https://baileys.wiki/api-reference/type-aliases/WAMediaUploadFunction)

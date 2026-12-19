@@ -4,14 +4,14 @@
 
 > **WAMessageUpdate**: `object`
 
-Defined in: [src/Types/Message.ts:386](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L386)
+Defined in: [baileys/src/Types/Message.ts:386](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L386)
 
 ## Type declaration
 
 ### key
 
-> **key**: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+> **key**: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ### update
 
-> **update**: `Partial`\<[`WAMessage`](/api-reference/type-aliases/WAMessage)>
+> **update**: `Partial`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)>

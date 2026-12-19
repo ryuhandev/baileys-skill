@@ -4,4 +4,4 @@
 
 > `const` **DEF\_MEDIA\_HOST**: `"mmg.whatsapp.net"` = `'mmg.whatsapp.net'`
 
-Defined in: [src/Utils/messages-media.ts:503](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L503)
+Defined in: [baileys/src/Utils/messages-media.ts:542](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L542)

@@ -4,7 +4,7 @@
 
 > **URLGenerationOptions**: `object`
 
-Defined in: [src/Utils/link-preview.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/link-preview.ts#L15)
+Defined in: [baileys/src/Utils/link-preview.ts:419](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/link-preview.ts#L419)
 
 ## Type declaration
 
@@ -12,9 +12,21 @@ Defined in: [src/Utils/link-preview.ts:15](https://github.com/WhiskeySockets/Bai
 
 > **fetchOpts**: `object`
 
+#### fetchOpts.dispatcher?
+
+> `optional` **dispatcher**: `RequestInit`\[`"dispatcher"`]
+
+undici dispatcher (for example a ProxyAgent). The address is checked before each request, not when the dispatcher connects.
+
 #### fetchOpts.headers?
 
 > `optional` **headers**: `HeadersInit`
+
+#### fetchOpts.maxContentLength?
+
+> `optional` **maxContentLength**: `number`
+
+refuse thumbnail images larger than this many bytes
 
 #### fetchOpts.proxyUrl?
 
@@ -36,4 +48,4 @@ Timeout in ms
 
 ### uploadImage?
 
-> `optional` **uploadImage**: [`WAMediaUploadFunction`](/api-reference/type-aliases/WAMediaUploadFunction)
+> `optional` **uploadImage**: [`WAMediaUploadFunction`](https://baileys.wiki/api-reference/type-aliases/WAMediaUploadFunction)

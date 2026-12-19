@@ -4,4 +4,4 @@
 
 > `const` **MIN\_PREKEY\_COUNT**: `5` = `5`
 
-Defined in: [src/Defaults/index.ts:140](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L140)
+Defined in: [baileys/src/Defaults/index.ts:142](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L142)

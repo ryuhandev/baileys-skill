@@ -2,16 +2,16 @@
 
 > Function ensureLTHashStateVersion in the Baileys API.
 
-> **ensureLTHashStateVersion**(`state`): [`LTHashState`](/api-reference/type-aliases/LTHashState)
+> **ensureLTHashStateVersion**(`state`): [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)
 
-Defined in: [src/Utils/chat-utils.ts:135](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L135)
+Defined in: [baileys/src/Utils/chat-utils.ts:163](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L163)
 
 ## Parameters
 
 ### state
 
-[`LTHashState`](/api-reference/type-aliases/LTHashState)
+[`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)
 
 ## Returns
 
-[`LTHashState`](/api-reference/type-aliases/LTHashState)
+[`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)

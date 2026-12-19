@@ -4,17 +4,17 @@
 
 > **SignalDataTypeMap**: `object`
 
-Defined in: [src/Types/Auth.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L74)
+Defined in: [baileys/src/Types/Auth.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L74)
 
 ## Type declaration
 
 ### app-state-sync-key
 
-> **app-state-sync-key**: [`IAppStateSyncKeyData`](/proto-reference/Message/interfaces/IAppStateSyncKeyData)
+> **app-state-sync-key**: `proto.Message.IAppStateSyncKeyData`
 
 ### app-state-sync-version
 
-> **app-state-sync-version**: [`LTHashState`](/api-reference/type-aliases/LTHashState)
+> **app-state-sync-version**: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)
 
 ### device-list
 
@@ -30,7 +30,7 @@ Defined in: [src/Types/Auth.ts:74](https://github.com/WhiskeySockets/Baileys/blo
 
 ### pre-key
 
-> **pre-key**: [`KeyPair`](/api-reference/type-aliases/KeyPair)
+> **pre-key**: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### sender-key
 

@@ -4,4 +4,4 @@
 
 > `const` **WA\_ADV\_DEVICE\_SIG\_PREFIX**: `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Defaults/index.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L19)
+Defined in: [baileys/src/Defaults/index.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L20)

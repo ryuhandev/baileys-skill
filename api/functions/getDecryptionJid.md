@@ -4,7 +4,7 @@
 
 > **getDecryptionJid**(`sender`, `repository`): `Promise`\<`string`>
 
-Defined in: [src/Utils/decode-wa-message.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/decode-wa-message.ts#L22)
+Defined in: [baileys/src/Utils/decode-wa-message.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/decode-wa-message.ts#L22)
 
 ## Parameters
 
@@ -14,7 +14,7 @@ Defined in: [src/Utils/decode-wa-message.ts:22](https://github.com/WhiskeySocket
 
 ### repository
 
-[`SignalRepositoryWithLIDStore`](/api-reference/interfaces/SignalRepositoryWithLIDStore)
+[`SignalRepositoryWithLIDStore`](https://baileys.wiki/api-reference/interfaces/SignalRepositoryWithLIDStore)
 
 ## Returns
 

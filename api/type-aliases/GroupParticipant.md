@@ -2,9 +2,9 @@
 
 > Type Alias GroupParticipant in the Baileys API.
 
-> **GroupParticipant**: [`Contact`](/api-reference/interfaces/Contact) & `object`
+> **GroupParticipant**: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact) & `object`
 
-Defined in: [src/Types/GroupMetadata.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/GroupMetadata.ts#L4)
+Defined in: [baileys/src/Types/GroupMetadata.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L4)
 
 ## Type declaration
 

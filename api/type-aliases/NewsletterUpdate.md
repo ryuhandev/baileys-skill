@@ -4,7 +4,7 @@
 
 > **NewsletterUpdate**: `object`
 
-Defined in: [src/Types/Mex.ts:36](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L36)
+Defined in: [baileys/src/Types/Mex.ts:36](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L36)
 
 ## Type declaration
 

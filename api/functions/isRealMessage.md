@@ -4,13 +4,13 @@
 
 > **isRealMessage**(`message`): `boolean`
 
-Defined in: [src/Utils/process-message.ts:171](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/process-message.ts#L171)
+Defined in: [baileys/src/Utils/process-message.ts:220](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/process-message.ts#L220)
 
 ## Parameters
 
 ### message
 
-[`WAMessage`](/api-reference/type-aliases/WAMessage)
+[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 ## Returns
 

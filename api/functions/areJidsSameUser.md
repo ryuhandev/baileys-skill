@@ -4,7 +4,7 @@
 
 > **areJidsSameUser**(`jid1`, `jid2`): `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L88)
+Defined in: [baileys/src/WABinary/jid-utils.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L88)
 
 is the jid a user
 

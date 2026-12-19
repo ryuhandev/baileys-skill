@@ -4,7 +4,7 @@
 
 > **ProductCreateResult**: `object`
 
-Defined in: [src/Types/Product.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L11)
+Defined in: [baileys/src/Types/Product.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L11)
 
 ## Type declaration
 

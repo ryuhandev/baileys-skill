@@ -1,18 +1,22 @@
 # makeCacheableSignalKeyStore
 
-> Adds caching capability to a SignalKeyStore
+> Add a write-through cache to a Signal key store.
 
-> **makeCacheableSignalKeyStore**(`store`, `logger`?, `_cache`?): [`SignalKeyStore`](/api-reference/type-aliases/SignalKeyStore)
+> **makeCacheableSignalKeyStore**(`store`, `logger`?, `_cache`?): [`SignalKeyStore`](https://baileys.wiki/api-reference/type-aliases/SignalKeyStore)
 
-Defined in: [src/Utils/auth-utils.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/auth-utils.ts#L37)
+Defined in: [baileys/src/Utils/auth-utils.ts:68](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L68)
 
-Adds caching capability to a SignalKeyStore
+Add a write-through cache to a Signal key store.
+
+Writes update the cache after the backing store succeeds. Per-record locks
+let cache operations on different records proceed concurrently. Enumeration
+with `list` and `listIds` uses the backing store directly when supported.
 
 ## Parameters
 
 ### store
 
-[`SignalKeyStore`](/api-reference/type-aliases/SignalKeyStore)
+[`SignalKeyStore`](https://baileys.wiki/api-reference/type-aliases/SignalKeyStore)
 
 the store to add caching to
 
@@ -24,10 +28,10 @@ to log trace events
 
 ### \_cache?
 
-[`CacheStore`](/api-reference/type-aliases/CacheStore)
+[`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore)
 
 cache store to use
 
 ## Returns
 
-[`SignalKeyStore`](/api-reference/type-aliases/SignalKeyStore)
+[`SignalKeyStore`](https://baileys.wiki/api-reference/type-aliases/SignalKeyStore)

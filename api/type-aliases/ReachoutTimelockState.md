@@ -4,13 +4,13 @@
 
 > **ReachoutTimelockState**: `object`
 
-Defined in: [src/Types/State.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L50)
+Defined in: [baileys/src/Types/State.ts:67](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L67)
 
 ## Type declaration
 
 ### enforcementType?
 
-> `optional` **enforcementType**: [`ReachoutTimelockEnforcementType`](/api-reference/enumerations/ReachoutTimelockEnforcementType)
+> `optional` **enforcementType**: [`ReachoutTimelockEnforcementType`](https://baileys.wiki/api-reference/enumerations/ReachoutTimelockEnforcementType)
 
 ### isActive?
 

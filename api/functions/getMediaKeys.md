@@ -2,9 +2,9 @@
 
 > generates all the keys required to encrypt/decrypt & sign a media message
 
-> **getMediaKeys**(`buffer`, `mediaType`): `Promise`\<[`MediaDecryptionKeyInfo`](/api-reference/type-aliases/MediaDecryptionKeyInfo)>
+> **getMediaKeys**(`buffer`, `mediaType`): `Promise`\<[`MediaDecryptionKeyInfo`](https://baileys.wiki/api-reference/type-aliases/MediaDecryptionKeyInfo)>
 
-Defined in: [src/Utils/messages-media.ts:96](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L96)
+Defined in: [baileys/src/Utils/messages-media.ts:96](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L96)
 
 generates all the keys required to encrypt/decrypt & sign a media message
 
@@ -20,4 +20,4 @@ generates all the keys required to encrypt/decrypt & sign a media message
 
 ## Returns
 
-`Promise`\<[`MediaDecryptionKeyInfo`](/api-reference/type-aliases/MediaDecryptionKeyInfo)>
+`Promise`\<[`MediaDecryptionKeyInfo`](https://baileys.wiki/api-reference/type-aliases/MediaDecryptionKeyInfo)>

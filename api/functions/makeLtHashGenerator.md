@@ -4,13 +4,13 @@
 
 > **makeLtHashGenerator**(`__namedParameters`): `object`
 
-Defined in: [src/Utils/chat-utils.ts:77](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L77)
+Defined in: [baileys/src/Utils/chat-utils.ts:105](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L105)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-`Pick`\<[`LTHashState`](/api-reference/type-aliases/LTHashState), `"hash"` | `"indexValueMap"`>
+`Pick`\<[`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState), `"hash"` | `"indexValueMap"`>
 
 ## Returns
 

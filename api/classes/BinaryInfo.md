@@ -2,25 +2,25 @@
 
 > Class BinaryInfo in the Baileys API.
 
-Defined in: [src/WAM/BinaryInfo.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/BinaryInfo.ts#L3)
+Defined in: [baileys/src/WAM/BinaryInfo.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/BinaryInfo.ts#L3)
 
 ## Constructors
 
 ### new BinaryInfo()
 
-> **new BinaryInfo**(`options`): [`BinaryInfo`](/api-reference/classes/BinaryInfo)
+> **new BinaryInfo**(`options`): [`BinaryInfo`](https://baileys.wiki/api-reference/classes/BinaryInfo)
 
-Defined in: [src/WAM/BinaryInfo.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/BinaryInfo.ts#L9)
+Defined in: [baileys/src/WAM/BinaryInfo.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/BinaryInfo.ts#L9)
 
 #### Parameters
 
 ##### options
 
-`Partial`\<[`BinaryInfo`](/api-reference/classes/BinaryInfo)> = `{}`
+`Partial`\<[`BinaryInfo`](https://baileys.wiki/api-reference/classes/BinaryInfo)> = `{}`
 
 #### Returns
 
-[`BinaryInfo`](/api-reference/classes/BinaryInfo)
+[`BinaryInfo`](https://baileys.wiki/api-reference/classes/BinaryInfo)
 
 ## Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/WAM/BinaryInfo.ts:9](https://github.com/WhiskeySockets/Baileys/
 
 > **buffer**: `Buffer`\<`ArrayBufferLike`>\[] = `[]`
 
-Defined in: [src/WAM/BinaryInfo.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/BinaryInfo.ts#L7)
+Defined in: [baileys/src/WAM/BinaryInfo.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/BinaryInfo.ts#L7)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/WAM/BinaryInfo.ts:7](https://github.com/WhiskeySockets/Baileys/
 
 > **events**: `object`\[]
 
-Defined in: [src/WAM/BinaryInfo.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/BinaryInfo.ts#L6)
+Defined in: [baileys/src/WAM/BinaryInfo.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/BinaryInfo.ts#L6)
 
 #### Index Signature
 
@@ -48,7 +48,7 @@ Defined in: [src/WAM/BinaryInfo.ts:6](https://github.com/WhiskeySockets/Baileys/
 
 > **protocolVersion**: `number` = `5`
 
-Defined in: [src/WAM/BinaryInfo.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/BinaryInfo.ts#L4)
+Defined in: [baileys/src/WAM/BinaryInfo.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/BinaryInfo.ts#L4)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/WAM/BinaryInfo.ts:4](https://github.com/WhiskeySockets/Baileys/
 
 > **sequence**: `number` = `0`
 
-Defined in: [src/WAM/BinaryInfo.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/BinaryInfo.ts#L5)
+Defined in: [baileys/src/WAM/BinaryInfo.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/BinaryInfo.ts#L5)

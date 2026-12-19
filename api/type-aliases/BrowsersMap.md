@@ -4,7 +4,7 @@
 
 > **BrowsersMap**: `object`
 
-Defined in: [src/Types/index.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/index.ts#L19)
+Defined in: [baileys/src/Types/index.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L19)
 
 ## Type declaration
 

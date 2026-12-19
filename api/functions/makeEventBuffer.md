@@ -4,7 +4,7 @@
 
 > **makeEventBuffer**(`logger`): `BaileysBufferableEventEmitter`
 
-Defined in: [src/Utils/event-buffer.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/event-buffer.ts#L73)
+Defined in: [baileys/src/Utils/event-buffer.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/event-buffer.ts#L73)
 
 The event buffer logically consolidates different events into a single event
 making the data processing more efficient.

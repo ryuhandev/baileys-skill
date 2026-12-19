@@ -4,8 +4,8 @@
 
 > **ChatMutationMap**: `object`
 
-Defined in: [src/Utils/chat-utils.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L32)
+Defined in: [baileys/src/Utils/chat-utils.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L56)
 
 ## Index Signature
 
-\[`index`: `string`]: [`ChatMutation`](/api-reference/type-aliases/ChatMutation)
+\[`index`: `string`]: [`ChatMutation`](https://baileys.wiki/api-reference/type-aliases/ChatMutation)

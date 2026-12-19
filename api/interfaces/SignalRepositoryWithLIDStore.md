@@ -2,11 +2,11 @@
 
 > Interface SignalRepositoryWithLIDStore in the Baileys API.
 
-Defined in: [src/Types/Signal.ts:82](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L82)
+Defined in: [baileys/src/Types/Signal.ts:82](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L82)
 
 ## Extends
 
-* [`SignalRepository`](/api-reference/type-aliases/SignalRepository)
+* [`SignalRepository`](https://baileys.wiki/api-reference/type-aliases/SignalRepository)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/Types/Signal.ts:82](https://github.com/WhiskeySockets/Baileys/b
 
 > `optional` **close**: () => `void`
 
-Defined in: [src/Types/Signal.ts:84](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L84)
+Defined in: [baileys/src/Types/Signal.ts:84](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L84)
 
 #### Returns
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/Signal.ts:84](https://github.com/WhiskeySockets/Baileys/b
 
 > **lidMapping**: `LIDMappingStore`
 
-Defined in: [src/Types/Signal.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L83)
+Defined in: [baileys/src/Types/Signal.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L83)
 
 ## Methods
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/Signal.ts:83](https://github.com/WhiskeySockets/Baileys/b
 
 > **decryptGroupMessage**(`opts`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`>>
 
-Defined in: [src/Types/Signal.ts:59](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L59)
+Defined in: [baileys/src/Types/Signal.ts:59](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L59)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/Types/Signal.ts:59](https://github.com/WhiskeySockets/Baileys/b
 
 > **decryptMessage**(`opts`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`>>
 
-Defined in: [src/Types/Signal.ts:61](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L61)
+Defined in: [baileys/src/Types/Signal.ts:61](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L61)
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [src/Types/Signal.ts:61](https://github.com/WhiskeySockets/Baileys/b
 
 > **deleteSession**(`jids`): `Promise`\<`void`>
 
-Defined in: [src/Types/Signal.ts:78](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L78)
+Defined in: [baileys/src/Types/Signal.ts:78](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L78)
 
 #### Parameters
 
@@ -100,7 +100,7 @@ Defined in: [src/Types/Signal.ts:78](https://github.com/WhiskeySockets/Baileys/b
 
 > **encryptGroupMessage**(`opts`): `Promise`\<\{ `ciphertext`: `Uint8Array`; `senderKeyDistributionMessage`: `Uint8Array`; }>
 
-Defined in: [src/Types/Signal.ts:66](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L66)
+Defined in: [baileys/src/Types/Signal.ts:66](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L66)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [src/Types/Signal.ts:66](https://github.com/WhiskeySockets/Baileys/b
 
 > **encryptMessage**(`opts`): `Promise`\<\{ `ciphertext`: `Uint8Array`; `type`: `"msg"` | `"pkmsg"`; }>
 
-Defined in: [src/Types/Signal.ts:62](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L62)
+Defined in: [baileys/src/Types/Signal.ts:62](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L62)
 
 #### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [src/Types/Signal.ts:62](https://github.com/WhiskeySockets/Baileys/b
 
 > **getSenderKeyDistributionMessage**(`opts`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`>>
 
-Defined in: [src/Types/Signal.ts:70](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L70)
+Defined in: [baileys/src/Types/Signal.ts:70](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L70)
 
 #### Parameters
 
@@ -166,7 +166,7 @@ Defined in: [src/Types/Signal.ts:70](https://github.com/WhiskeySockets/Baileys/b
 
 > **getSessionInfo**(`jid`): `Promise`\<`null` | \{ `baseKey`: `Uint8Array`; `registrationId`: `number`; }>
 
-Defined in: [src/Types/Signal.ts:72](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L72)
+Defined in: [baileys/src/Types/Signal.ts:72](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L72)
 
 #### Parameters
 
@@ -188,7 +188,7 @@ Defined in: [src/Types/Signal.ts:72](https://github.com/WhiskeySockets/Baileys/b
 
 > **hasSenderKey**(`opts`): `Promise`\<`boolean`>
 
-Defined in: [src/Types/Signal.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L71)
+Defined in: [baileys/src/Types/Signal.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L71)
 
 #### Parameters
 
@@ -210,7 +210,7 @@ Defined in: [src/Types/Signal.ts:71](https://github.com/WhiskeySockets/Baileys/b
 
 > **injectE2ESession**(`opts`): `Promise`\<`void`>
 
-Defined in: [src/Types/Signal.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L73)
+Defined in: [baileys/src/Types/Signal.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L73)
 
 #### Parameters
 
@@ -232,7 +232,7 @@ Defined in: [src/Types/Signal.ts:73](https://github.com/WhiskeySockets/Baileys/b
 
 > **jidToSignalProtocolAddress**(`jid`): `string`
 
-Defined in: [src/Types/Signal.ts:75](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L75)
+Defined in: [baileys/src/Types/Signal.ts:75](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L75)
 
 #### Parameters
 
@@ -254,7 +254,7 @@ Defined in: [src/Types/Signal.ts:75](https://github.com/WhiskeySockets/Baileys/b
 
 > **migrateSession**(`fromJid`, `toJid`): `Promise`\<\{ `migrated`: `number`; `skipped`: `number`; `total`: `number`; }>
 
-Defined in: [src/Types/Signal.ts:76](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L76)
+Defined in: [baileys/src/Types/Signal.ts:76](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L76)
 
 #### Parameters
 
@@ -280,7 +280,7 @@ Defined in: [src/Types/Signal.ts:76](https://github.com/WhiskeySockets/Baileys/b
 
 > **processSenderKeyDistributionMessage**(`opts`): `Promise`\<`void`>
 
-Defined in: [src/Types/Signal.ts:60](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L60)
+Defined in: [baileys/src/Types/Signal.ts:60](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L60)
 
 #### Parameters
 
@@ -302,9 +302,9 @@ Defined in: [src/Types/Signal.ts:60](https://github.com/WhiskeySockets/Baileys/b
 
 #### Call Signature
 
-> **validateSession**(`jid`): `Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+> **validateSession**(`jid`): `Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>
 
-Defined in: [src/Types/Signal.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L74)
+Defined in: [baileys/src/Types/Signal.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L74)
 
 ##### Parameters
 
@@ -314,7 +314,7 @@ Defined in: [src/Types/Signal.ts:74](https://github.com/WhiskeySockets/Baileys/b
 
 ##### Returns
 
-`Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+`Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>
 
 ##### Inherited from
 
@@ -322,9 +322,9 @@ Defined in: [src/Types/Signal.ts:74](https://github.com/WhiskeySockets/Baileys/b
 
 #### Call Signature
 
-> **validateSession**(`jid`): `Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+> **validateSession**(`jid`): `Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>
 
-Defined in: [src/Types/Signal.ts:77](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L77)
+Defined in: [baileys/src/Types/Signal.ts:77](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L77)
 
 ##### Parameters
 
@@ -334,7 +334,7 @@ Defined in: [src/Types/Signal.ts:77](https://github.com/WhiskeySockets/Baileys/b
 
 ##### Returns
 
-`Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+`Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>
 
 ##### Inherited from
 

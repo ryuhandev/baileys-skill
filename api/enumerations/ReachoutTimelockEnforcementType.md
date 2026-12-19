@@ -2,7 +2,7 @@
 
 > Enumeration ReachoutTimelockEnforcementType in the Baileys API.
 
-Defined in: [src/Types/State.ts:56](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L56)
+Defined in: [baileys/src/Types/State.ts:73](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L73)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/State.ts:56](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_ADULT**: `"BIZ_COMMERCE_VIOLATION_ADULT"`
 
-Defined in: [src/Types/State.ts:58](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L58)
+Defined in: [baileys/src/Types/State.ts:75](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L75)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/State.ts:58](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_ALCOHOL**: `"BIZ_COMMERCE_VIOLATION_ALCOHOL"`
 
-Defined in: [src/Types/State.ts:57](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L57)
+Defined in: [baileys/src/Types/State.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L74)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/State.ts:57](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_ANIMALS**: `"BIZ_COMMERCE_VIOLATION_ANIMALS"`
 
-Defined in: [src/Types/State.ts:59](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L59)
+Defined in: [baileys/src/Types/State.ts:76](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L76)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/State.ts:59](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_BODY\_PARTS\_FLUIDS**: `"BIZ_COMMERCE_VIOLATION_BODY_PARTS_FLUIDS"`
 
-Defined in: [src/Types/State.ts:60](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L60)
+Defined in: [baileys/src/Types/State.ts:77](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L77)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/Types/State.ts:60](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_DATING**: `"BIZ_COMMERCE_VIOLATION_DATING"`
 
-Defined in: [src/Types/State.ts:61](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L61)
+Defined in: [baileys/src/Types/State.ts:78](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L78)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/Types/State.ts:61](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_DIGITAL\_SERVICES\_PRODUCTS**: `"BIZ_COMMERCE_VIOLATION_DIGITAL_SERVICES_PRODUCTS"`
 
-Defined in: [src/Types/State.ts:62](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L62)
+Defined in: [baileys/src/Types/State.ts:79](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L79)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/Types/State.ts:62](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_DRUGS**: `"BIZ_COMMERCE_VIOLATION_DRUGS"`
 
-Defined in: [src/Types/State.ts:63](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L63)
+Defined in: [baileys/src/Types/State.ts:80](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L80)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/Types/State.ts:63](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_DRUGS\_ONLY\_OTC**: `"BIZ_COMMERCE_VIOLATION_DRUGS_ONLY_OTC"`
 
-Defined in: [src/Types/State.ts:64](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L64)
+Defined in: [baileys/src/Types/State.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L81)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/Types/State.ts:64](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_GAMBLING**: `"BIZ_COMMERCE_VIOLATION_GAMBLING"`
 
-Defined in: [src/Types/State.ts:65](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L65)
+Defined in: [baileys/src/Types/State.ts:82](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L82)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/Types/State.ts:65](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_HEALTHCARE**: `"BIZ_COMMERCE_VIOLATION_HEALTHCARE"`
 
-Defined in: [src/Types/State.ts:66](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L66)
+Defined in: [baileys/src/Types/State.ts:83](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L83)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/Types/State.ts:66](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_REAL\_FAKE\_CURRENCY**: `"BIZ_COMMERCE_VIOLATION_REAL_FAKE_CURRENCY"`
 
-Defined in: [src/Types/State.ts:67](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L67)
+Defined in: [baileys/src/Types/State.ts:84](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L84)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/Types/State.ts:67](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_SUPPLEMENTS**: `"BIZ_COMMERCE_VIOLATION_SUPPLEMENTS"`
 
-Defined in: [src/Types/State.ts:68](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L68)
+Defined in: [baileys/src/Types/State.ts:85](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L85)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/Types/State.ts:68](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_TOBACCO**: `"BIZ_COMMERCE_VIOLATION_TOBACCO"`
 
-Defined in: [src/Types/State.ts:69](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L69)
+Defined in: [baileys/src/Types/State.ts:86](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L86)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/Types/State.ts:69](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_VIOLENT\_CONTENT**: `"BIZ_COMMERCE_VIOLATION_VIOLENT_CONTENT"`
 
-Defined in: [src/Types/State.ts:70](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L70)
+Defined in: [baileys/src/Types/State.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L87)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [src/Types/State.ts:70](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_COMMERCE\_VIOLATION\_WEAPONS**: `"BIZ_COMMERCE_VIOLATION_WEAPONS"`
 
-Defined in: [src/Types/State.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L71)
+Defined in: [baileys/src/Types/State.ts:88](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L88)
 
 ***
 
@@ -130,7 +130,7 @@ Defined in: [src/Types/State.ts:71](https://github.com/WhiskeySockets/Baileys/bl
 
 > **BIZ\_QUALITY**: `"BIZ_QUALITY"`
 
-Defined in: [src/Types/State.ts:72](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L72)
+Defined in: [baileys/src/Types/State.ts:89](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L89)
 
 ***
 
@@ -138,7 +138,7 @@ Defined in: [src/Types/State.ts:72](https://github.com/WhiskeySockets/Baileys/bl
 
 > **DEFAULT**: `"DEFAULT"`
 
-Defined in: [src/Types/State.ts:74](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L74)
+Defined in: [baileys/src/Types/State.ts:91](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L91)
 
 This means there is no restriction
 
@@ -148,4 +148,4 @@ This means there is no restriction
 
 > **WEB\_COMPANION\_ONLY**: `"WEB_COMPANION_ONLY"`
 
-Defined in: [src/Types/State.ts:75](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L75)
+Defined in: [baileys/src/Types/State.ts:92](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L92)

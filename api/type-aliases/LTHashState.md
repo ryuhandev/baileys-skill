@@ -4,7 +4,7 @@
 
 > **LTHashState**: `object`
 
-Defined in: [src/Types/Auth.ts:27](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L27)
+Defined in: [baileys/src/Types/Auth.ts:27](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L27)
 
 ## Type declaration
 

@@ -2,15 +2,15 @@
 
 > Function extractDeviceJids in the Baileys API.
 
-> **extractDeviceJids**(`result`, `myJid`, `myLid`, `excludeZeroDevices`): [`FullJid`](/api-reference/type-aliases/FullJid)\[]
+> **extractDeviceJids**(`result`, `myJid`, `myLid`, `excludeZeroDevices`): [`FullJid`](https://baileys.wiki/api-reference/type-aliases/FullJid)\[]
 
-Defined in: [src/Utils/signal.ts:181](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L181)
+Defined in: [baileys/src/Utils/signal.ts:181](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L181)
 
 ## Parameters
 
 ### result
 
-[`USyncQueryResultList`](/api-reference/type-aliases/USyncQueryResultList)\[]
+[`USyncQueryResultList`](https://baileys.wiki/api-reference/type-aliases/USyncQueryResultList)\[]
 
 ### myJid
 
@@ -26,4 +26,4 @@ Defined in: [src/Utils/signal.ts:181](https://github.com/WhiskeySockets/Baileys/
 
 ## Returns
 
-[`FullJid`](/api-reference/type-aliases/FullJid)\[]
+[`FullJid`](https://baileys.wiki/api-reference/type-aliases/FullJid)\[]

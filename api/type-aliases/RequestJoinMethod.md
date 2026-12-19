@@ -4,4 +4,4 @@
 
 > **RequestJoinMethod**: `"invite_link"` | `"linked_group_join"` | `"non_admin_add"` | `undefined`
 
-Defined in: [src/Types/GroupMetadata.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/GroupMetadata.ts#L14)
+Defined in: [baileys/src/Types/GroupMetadata.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L14)

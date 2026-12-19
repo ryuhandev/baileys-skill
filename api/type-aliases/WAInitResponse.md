@@ -4,7 +4,7 @@
 
 > **WAInitResponse**: `object`
 
-Defined in: [src/Types/index.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/index.ts#L41)
+Defined in: [baileys/src/Types/index.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L41)
 
 ## Type declaration
 

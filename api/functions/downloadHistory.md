@@ -2,20 +2,24 @@
 
 > Function downloadHistory in the Baileys API.
 
-> **downloadHistory**(`msg`, `options`): `Promise`\<[`HistorySync`](/proto-reference/classes/HistorySync)>
+> **downloadHistory**(`msg`, `options`, `host`?): `Promise`\<`HistorySync`>
 
-Defined in: [src/Utils/history.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/history.ts#L33)
+Defined in: [baileys/src/Utils/history.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L33)
 
 ## Parameters
 
 ### msg
 
-[`IHistorySyncNotification`](/proto-reference/Message/interfaces/IHistorySyncNotification)
+`IHistorySyncNotification`
 
 ### options
 
 `RequestInit`
 
+### host?
+
+`string`
+
 ## Returns
 
-`Promise`\<[`HistorySync`](/proto-reference/classes/HistorySync)>
+`Promise`\<`HistorySync`>

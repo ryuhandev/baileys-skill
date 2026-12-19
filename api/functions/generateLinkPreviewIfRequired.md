@@ -2,9 +2,9 @@
 
 > Function generateLinkPreviewIfRequired in the Baileys API.
 
-> **generateLinkPreviewIfRequired**(`text`, `getUrlInfo`, `logger`): `Promise`\<`undefined` | [`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo)>
+> **generateLinkPreviewIfRequired**(`text`, `getUrlInfo`, `logger`): `Promise`\<`undefined` | [`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo)>
 
-Defined in: [src/Utils/messages.ts:92](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L92)
+Defined in: [baileys/src/Utils/messages.ts:92](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L92)
 
 ## Parameters
 
@@ -14,7 +14,7 @@ Defined in: [src/Utils/messages.ts:92](https://github.com/WhiskeySockets/Baileys
 
 ### getUrlInfo
 
-`undefined` | (`text`) => `Promise`\<`undefined` | [`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo)>
+`undefined` | (`text`) => `Promise`\<`undefined` | [`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo)>
 
 ### logger
 
@@ -22,4 +22,4 @@ Defined in: [src/Utils/messages.ts:92](https://github.com/WhiskeySockets/Baileys
 
 ## Returns
 
-`Promise`\<`undefined` | [`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo)>
+`Promise`\<`undefined` | [`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo)>

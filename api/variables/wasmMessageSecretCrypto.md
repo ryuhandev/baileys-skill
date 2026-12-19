@@ -1,0 +1,9 @@
+# wasmMessageSecretCrypto
+
+> The Rust implementation, or undefined when the installed bridge predates it
+
+> `const` **wasmMessageSecretCrypto**: [`MessageSecretCrypto`](https://baileys.wiki/api-reference/interfaces/MessageSecretCrypto) | `undefined`
+
+Defined in: [baileys/src/Utils/message-secret-crypto.ts:274](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-secret-crypto.ts#L274)
+
+The Rust implementation, or undefined when the installed bridge predates it

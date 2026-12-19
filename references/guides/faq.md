@@ -10,7 +10,7 @@ No. Baileys is an independent open-source library that connects to WhatsApp Web'
 
 ## Why does my socket disconnect right after I scan the QR code?
 
-That's expected. After you scan the QR, WhatsApp forces a reconnect so Baileys can present full credentials. Watch for `DisconnectReason.restartRequired` in `connection.update` and reopen the socket. See [Connect with a QR code](/authentication/qr-code).
+That's expected. After you scan the QR, WhatsApp forces a reconnect so Baileys can present full credentials. Watch for `DisconnectReason.restartRequired` in `connection.update` and reopen the socket. See [Connect with a QR code](https://baileys.wiki/authentication/qr-code.md).
 
 ## Why isn't the QR code printing in my terminal?
 
@@ -26,15 +26,19 @@ sock.ev.on('connection.update', ({ qr }) => {
 
 ## Why are my messages stuck on "this message can take a while"?
 
-WhatsApp's retry system requires you to return the original message when delivery fails. Implement [`getMessage`](/concepts/socket-config) in your socket config so Baileys can re-encrypt and resend it.
+WhatsApp's retry system requires you to return the original message when delivery fails. Implement [`getMessage`](https://baileys.wiki/concepts/socket-config) in your socket config so Baileys can re-encrypt and resend it.
 
 ## Should I use `useMultiFileAuthState` in production?
 
-No. It is fine for development and small bots, but it does heavy disk I/O that doesn't scale. Use its [implementation](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/use-multi-file-auth-state.ts) as a reference and back your real auth store with a database. See [Save and restore WhatsApp sessions](/authentication/session-management).
+No. It is fine for development and small bots, but it does heavy disk I/O that doesn't scale. Use its [implementation](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/use-multi-file-auth-state.ts) as a reference and back your real auth store with a database. See [Save and restore WhatsApp sessions](https://baileys.wiki/authentication/session-management.md).
+
+## Should I run Baileys myself in production?
+
+You can, and many teams do. You then own protocol updates, session storage, uptime, ban risk and delivery to your application. For production, Baileys maintainer Rajeh Taher ([@purpshell](https://github.com/purpshell)) recommends [Polymorfa](https://polymorfa.com), the company he co-founded. It hosts your WhatsApp connections and keeps up with protocol changes for you. See [Run Baileys in production](https://baileys.wiki/production.md).
 
 ## How do I receive my full chat history?
 
-Set `syncFullHistory: true` and use a desktop browser preset. Both options are part of the socket config — see [Receiving full message history](/concepts/socket-config#receiving-full-message-history).
+Set `syncFullHistory: true` and use a desktop browser preset. Both options are part of the socket config — see [Receiving full message history](https://baileys.wiki/concepts/socket-config.md#receiving-full-message-history).
 
 ```ts theme={null}
 import makeWASocket, { Browsers } from '@whiskeysockets/baileys'
@@ -49,7 +53,7 @@ WhatsApp delivers the history asynchronously through the `messaging-history.set`
 
 ## What is a LID and why do I see them instead of phone numbers?
 
-A **LIDJID** (Linked Identity Jabber Identifier, on `@lid`) is a per-user, anonymized identifier WhatsApp assigns to each account. The legacy phone-number form is the **PNJID** (Phone Number Jabber Identifier, on `@s.whatsapp.net`). By default, all new Signal sessions are LID-based as of Baileys 7.x. You can resolve a PNJID to its LIDJID via `onWhatsApp()` or `getLIDForPN`, but not generally the reverse. Don't try to restore PN JIDs in your application — migrate to LIDs. See [WhatsApp JIDs explained](/concepts/jids) and [Migrate to Baileys v7](/migration/v7).
+A **LIDJID** (Linked Identity Jabber Identifier, on `@lid`) is a per-user, anonymized identifier WhatsApp assigns to each account. The legacy phone-number form is the **PNJID** (Phone Number Jabber Identifier, on `@s.whatsapp.net`). By default, all new Signal sessions are LID-based as of Baileys 7.x. You can resolve a PNJID to its LIDJID via `onWhatsApp()` or `getLIDForPN`, but not generally the reverse. Don't try to restore PN JIDs in your application — migrate to LIDs. See [WhatsApp JIDs explained](https://baileys.wiki/concepts/jids.md) and [Migrate to Baileys v7](https://baileys.wiki/migration/v7.md).
 
 ## Why am I getting rate-limited or banned when sending to groups?
 
@@ -79,4 +83,4 @@ No. Baileys only supports WhatsApp Web's protocol via Linked Devices. Pairing-co
 
 * Bugs: [GitHub Issues](https://github.com/WhiskeySockets/Baileys/issues)
 * Feature discussion: [GitHub Discussions](https://github.com/WhiskeySockets/Baileys/discussions)
-* Migration questions: see [Migrate to Baileys v7](/migration/v7) and [Migrate to Baileys v8](/migration/v8)
+* Migration questions: see [Migrate to Baileys v7](https://baileys.wiki/migration/v7.md)

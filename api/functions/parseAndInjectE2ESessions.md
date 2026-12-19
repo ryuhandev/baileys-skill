@@ -4,17 +4,17 @@
 
 > **parseAndInjectE2ESessions**(`node`, `repository`): `Promise`\<`void`>
 
-Defined in: [src/Utils/signal.ts:137](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L137)
+Defined in: [baileys/src/Utils/signal.ts:137](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L137)
 
 ## Parameters
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### repository
 
-[`SignalRepositoryWithLIDStore`](/api-reference/interfaces/SignalRepositoryWithLIDStore)
+[`SignalRepositoryWithLIDStore`](https://baileys.wiki/api-reference/interfaces/SignalRepositoryWithLIDStore)
 
 ## Returns
 

@@ -4,4 +4,4 @@
 
 > **WABrowserDescription**: \[`string`, `string`, `string`]
 
-Defined in: [src/Types/Socket.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Socket.ts#L11)
+Defined in: [baileys/src/Types/Socket.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L12)

@@ -4,4 +4,4 @@
 
 > `const` **FLAG\_FIELD**: `2` = `2`
 
-Defined in: [src/WAM/constants.ts:22857](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/constants.ts#L22857)
+Defined in: [baileys/src/WAM/constants.ts:22857](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/constants.ts#L22857)

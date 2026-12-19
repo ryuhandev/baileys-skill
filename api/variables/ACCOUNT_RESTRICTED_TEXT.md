@@ -4,4 +4,4 @@
 
 > `const` **ACCOUNT\_RESTRICTED\_TEXT**: `"Your account has been restricted"` = `'Your account has been restricted'`
 
-Defined in: [src/Utils/decode-wa-message.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/decode-wa-message.ts#L54)
+Defined in: [baileys/src/Utils/decode-wa-message.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/decode-wa-message.ts#L54)

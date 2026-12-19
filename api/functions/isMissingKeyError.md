@@ -4,7 +4,7 @@
 
 > **isMissingKeyError**(`error`): `boolean`
 
-Defined in: [src/Utils/chat-utils.ts:150](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L150)
+Defined in: [baileys/src/Utils/chat-utils.ts:178](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L178)
 
 Check if an error is a missing app state sync key.
 WA Web treats these as "Blocked" (waits for key arrival), not fatal.

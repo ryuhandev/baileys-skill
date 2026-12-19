@@ -1,0 +1,17 @@
+# CandidateDecryptResult
+
+> Type Alias CandidateDecryptResult in the Baileys API.
+
+> **CandidateDecryptResult**: `object`
+
+Defined in: [baileys/src/Utils/message-secret-crypto.ts:29](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-secret-crypto.ts#L29)
+
+## Type declaration
+
+### index
+
+> **index**: `number`
+
+### plaintext
+
+> **plaintext**: `Uint8Array`

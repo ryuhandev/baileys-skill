@@ -4,13 +4,13 @@
 
 > **getBinaryNodeChildString**(`node`, `childTag`): `undefined` | `string`
 
-Defined in: [src/WABinary/generic-utils.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/generic-utils.ts#L50)
+Defined in: [baileys/src/WABinary/generic-utils.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L50)
 
 ## Parameters
 
 ### node
 
-`undefined` | [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+`undefined` | [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### childTag
 

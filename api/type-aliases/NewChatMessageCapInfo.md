@@ -4,13 +4,13 @@
 
 > **NewChatMessageCapInfo**: `object`
 
-Defined in: [src/Types/State.ts:99](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L99)
+Defined in: [baileys/src/Types/State.ts:116](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L116)
 
 ## Type declaration
 
 ### capping\_status?
 
-> `optional` **capping\_status**: [`NewChatMessageCappingStatusType`](/api-reference/enumerations/NewChatMessageCappingStatusType)
+> `optional` **capping\_status**: [`NewChatMessageCappingStatusType`](https://baileys.wiki/api-reference/enumerations/NewChatMessageCappingStatusType)
 
 ### cycle\_end\_timestamp?
 
@@ -22,11 +22,11 @@ Defined in: [src/Types/State.ts:99](https://github.com/WhiskeySockets/Baileys/bl
 
 ### mv\_status?
 
-> `optional` **mv\_status**: [`NewChatMessageCappingMVStatusType`](/api-reference/enumerations/NewChatMessageCappingMVStatusType)
+> `optional` **mv\_status**: [`NewChatMessageCappingMVStatusType`](https://baileys.wiki/api-reference/enumerations/NewChatMessageCappingMVStatusType)
 
 ### ote\_status?
 
-> `optional` **ote\_status**: [`NewChatMessageCappingOTEStatusType`](/api-reference/enumerations/NewChatMessageCappingOTEStatusType)
+> `optional` **ote\_status**: [`NewChatMessageCappingOTEStatusType`](https://baileys.wiki/api-reference/enumerations/NewChatMessageCappingOTEStatusType)
 
 ### server\_sent\_timestamp?
 
