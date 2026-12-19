@@ -56,7 +56,7 @@ Helpers: `extractImageThumb`, `generateThumbnail`, `getAudioDuration`, `getAudio
 
 ```typescript
 import { createWriteStream } from 'fs'
-import { downloadMediaMessage, getContentType } from '@whiskeysockets/baileys'
+import { downloadMediaMessage, getContentType } from 'baileys'
 
 sock.ev.on('messages.upsert', async ({ messages }) => {
   for (const m of messages) {

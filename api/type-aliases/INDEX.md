@@ -5,6 +5,9 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | Symbol | Summary |
 | --- | --- |
 | [AccountSettings](./AccountSettings.md) | Type Alias AccountSettings in the Baileys API. |
+| [AddonJidForms](./AddonJidForms.md) | One user in every form we know: LID, PN and the form it was given in. All without device |
+| [AddonJidPair](./AddonJidPair.md) | Type alias AddonJidPair in the Baileys API. |
+| [AddonUseCase](./AddonUseCase.md) | The literal WA Web feeds into the HKDF info for each addon kind |
 | [AlbumMessageOptions](./AlbumMessageOptions.md) | Type Alias AlbumMessageOptions in the Baileys API. |
 | [AnyMediaMessageContent](./AnyMediaMessageContent.md) | Type Alias AnyMediaMessageContent in the Baileys API. |
 | [AnyMessageContent](./AnyMessageContent.md) | Type Alias AnyMessageContent in the Baileys API. |
@@ -18,10 +21,12 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [BinaryNodeCodingOptions](./BinaryNodeCodingOptions.md) | Type Alias BinaryNodeCodingOptions in the Baileys API. |
 | [BinaryNodeData](./BinaryNodeData.md) | Type Alias BinaryNodeData in the Baileys API. |
 | [BotListInfo](./BotListInfo.md) | Type Alias BotListInfo in the Baileys API. |
+| [BotMessageCandidate](./BotMessageCandidate.md) | Type alias BotMessageCandidate in the Baileys API. |
 | [BrowsersMap](./BrowsersMap.md) | Type Alias BrowsersMap in the Baileys API. |
 | [BufferedEventData](./BufferedEventData.md) | Type Alias BufferedEventData in the Baileys API. |
 | [ButtonReplyInfo](./ButtonReplyInfo.md) | Type Alias ButtonReplyInfo in the Baileys API. |
 | [CacheStore](./CacheStore.md) | Type Alias CacheStore in the Baileys API. |
+| [CandidateDecryptResult](./CandidateDecryptResult.md) | Type alias CandidateDecryptResult in the Baileys API. |
 | [CatalogCollection](./CatalogCollection.md) | Type Alias CatalogCollection in the Baileys API. |
 | [CatalogCursor](./CatalogCursor.md) | Type Alias CatalogCursor in the Baileys API. |
 | [CatalogResult](./CatalogResult.md) | Type Alias CatalogResult in the Baileys API. |
@@ -34,8 +39,10 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [ConnectionState](./ConnectionState.md) | Type Alias ConnectionState in the Baileys API. |
 | [CurveKeyPair](./CurveKeyPair.md) | Type Alias CurveKeyPair in the Baileys API. |
 | [DebouncedTimeout](./DebouncedTimeout.md) | Type Alias DebouncedTimeout in the Baileys API. |
+| [DecryptedMessageAddon](./DecryptedMessageAddon.md) | Type alias DecryptedMessageAddon in the Baileys API. |
 | [DeviceListData](./DeviceListData.md) | Type Alias DeviceListData in the Baileys API. |
 | [DisappearingModeData](./DisappearingModeData.md) | Type Alias DisappearingModeData in the Baileys API. |
+| [DisconnectInitiator](./DisconnectInitiator.md) | Who ended a connection: this process, the WhatsApp server, or the network/WebSocket. |
 | [DownloadableMessage](./DownloadableMessage.md) | Type Alias DownloadableMessage in the Baileys API. |
 | [Event](./Event.md) | Type Alias Event in the Baileys API. |
 | [EventInputType](./EventInputType.md) | Type Alias EventInputType in the Baileys API. |
@@ -54,14 +61,18 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [JidWithDevice](./JidWithDevice.md) | Type Alias JidWithDevice in the Baileys API. |
 | [KeyIndexData](./KeyIndexData.md) | Type Alias KeyIndexData in the Baileys API. |
 | [KeyPair](./KeyPair.md) | Type Alias KeyPair in the Baileys API. |
+| [LastMessageList](./LastMessageList.md) | the last messages in a chat, sorted reverse-chronologically. |
 | [LIDMapping](./LIDMapping.md) | Type Alias LIDMapping in the Baileys API. |
 | [LTHashState](./LTHashState.md) | Type Alias LTHashState in the Baileys API. |
-| [LastMessageList](./LastMessageList.md) | the last messages in a chat, sorted reverse-chronologically. |
 | [MediaConnInfo](./MediaConnInfo.md) | Type Alias MediaConnInfo in the Baileys API. |
 | [MediaDecryptionKeyInfo](./MediaDecryptionKeyInfo.md) | Type Alias MediaDecryptionKeyInfo in the Baileys API. |
 | [MediaDownloadOptions](./MediaDownloadOptions.md) | Type Alias MediaDownloadOptions in the Baileys API. |
 | [MediaGenerationOptions](./MediaGenerationOptions.md) | Type Alias MediaGenerationOptions in the Baileys API. |
 | [MediaType](./MediaType.md) | Type Alias MediaType in the Baileys API. |
+| [MessageAddonEnvelope](./MessageAddonEnvelope.md) | Type alias MessageAddonEnvelope in the Baileys API. |
+| [MessageAddonFailureReason](./MessageAddonFailureReason.md) | Type alias MessageAddonFailureReason in the Baileys API. |
+| [MessageAddonKind](./MessageAddonKind.md) | One decryption core for every message that piggybacks on a parent's |
+| [MessageAddonResult](./MessageAddonResult.md) | \{ `error?`: `unknown`; `kind?`: `MessageAddonKind`; `ok`: `false`; `reason`: `MessageAddonFailureReason`;... |
 | [MessageContentGenerationOptions](./MessageContentGenerationOptions.md) | Type Alias MessageContentGenerationOptions in the Baileys API. |
 | [MessageGenerationOptions](./MessageGenerationOptions.md) | Type Alias MessageGenerationOptions in the Baileys API. |
 | [MessageGenerationOptionsFromContent](./MessageGenerationOptionsFromContent.md) | Type Alias MessageGenerationOptionsFromContent in the Baileys API. |
@@ -72,11 +83,14 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [MessageUserReceipt](./MessageUserReceipt.md) | Type Alias MessageUserReceipt in the Baileys API. |
 | [MessageUserReceiptUpdate](./MessageUserReceiptUpdate.md) | Type Alias MessageUserReceiptUpdate in the Baileys API. |
 | [MessageWithContextInfo](./MessageWithContextInfo.md) | Type Alias MessageWithContextInfo in the Baileys API. |
+| [MigrateAuthStateOptions](./MigrateAuthStateOptions.md) | Maximum records buffered between a `list` pull and a `set` push. Defaults to 100. |
+| [MigrateAuthStateResult](./MigrateAuthStateResult.md) | Result of a migrateAuthState run. |
 | [MinimalMessage](./MinimalMessage.md) | Type Alias MinimalMessage in the Baileys API. |
 | [MiscMessageGenerationOptions](./MiscMessageGenerationOptions.md) | Type Alias MiscMessageGenerationOptions in the Baileys API. |
 | [NewChatMessageCapInfo](./NewChatMessageCapInfo.md) | Type Alias NewChatMessageCapInfo in the Baileys API. |
 | [NewsletterUpdate](./NewsletterUpdate.md) | Type Alias NewsletterUpdate in the Baileys API. |
 | [NewsletterViewRole](./NewsletterViewRole.md) | Type Alias NewsletterViewRole in the Baileys API. |
+| [NoiseCertificateRoot](./NoiseCertificateRoot.md) | 32-byte Curve25519 public key that signs the intermediate certificate |
 | [OrderDetails](./OrderDetails.md) | Type Alias OrderDetails in the Baileys API. |
 | [OrderPrice](./OrderPrice.md) | Type Alias OrderPrice in the Baileys API. |
 | [OrderProduct](./OrderProduct.md) | Type Alias OrderProduct in the Baileys API. |
@@ -94,25 +108,33 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [ProductUpdate](./ProductUpdate.md) | Type Alias ProductUpdate in the Baileys API. |
 | [ProtocolAddress](./ProtocolAddress.md) | Type Alias ProtocolAddress in the Baileys API. |
 | [ReachoutTimelockState](./ReachoutTimelockState.md) | Type Alias ReachoutTimelockState in the Baileys API. |
+| [ReconnectContext](./ReconnectContext.md) | 1 for the first reconnect after a connection opened or `connect()` was called |
+| [ReconnectPolicy](./ReconnectPolicy.md) | Returns the delay in ms before reconnecting, or `false` to stay disconnected. |
+| [RecordRef](./RecordRef.md) | Identifies one (type, id) record in the key store — the unit of locking. |
 | [RequestJoinAction](./RequestJoinAction.md) | Type Alias RequestJoinAction in the Baileys API. |
 | [RequestJoinMethod](./RequestJoinMethod.md) | Type Alias RequestJoinMethod in the Baileys API. |
 | [SignalAuthState](./SignalAuthState.md) | Type Alias SignalAuthState in the Baileys API. |
 | [SignalCreds](./SignalCreds.md) | Type Alias SignalCreds in the Baileys API. |
 | [SignalDataSet](./SignalDataSet.md) | Type Alias SignalDataSet in the Baileys API. |
+| [SignalDataType](./SignalDataType.md) | Names of the typed records a SignalKeyStore holds. |
 | [SignalDataTypeMap](./SignalDataTypeMap.md) | Type Alias SignalDataTypeMap in the Baileys API. |
 | [SignalIdentity](./SignalIdentity.md) | Type Alias SignalIdentity in the Baileys API. |
 | [SignalKeyStore](./SignalKeyStore.md) | Type Alias SignalKeyStore in the Baileys API. |
+| [SignalKeyStoreWithRecordTransaction](./SignalKeyStoreWithRecordTransaction.md) | Variant of SignalKeyStoreWithTransaction that requires |
 | [SignalKeyStoreWithTransaction](./SignalKeyStoreWithTransaction.md) | Type Alias SignalKeyStoreWithTransaction in the Baileys API. |
 | [SignalRepository](./SignalRepository.md) | Type Alias SignalRepository in the Baileys API. |
 | [SignedKeyPair](./SignedKeyPair.md) | Type Alias SignedKeyPair in the Baileys API. |
 | [SocketConfig](./SocketConfig.md) | Type Alias SocketConfig in the Baileys API. |
+| [SocketStatus](./SocketStatus.md) | Where the socket is in its life, as returned by `sock.status`. |
 | [StatusData](./StatusData.md) | Type Alias StatusData in the Baileys API. |
+| [StoredMessageSecret](./StoredMessageSecret.md) | A messageSecret as stores hand it back: bytes, base64 text, or a JSON-serialised Buffer |
 | [TransactionCapabilityOptions](./TransactionCapabilityOptions.md) | Type Alias TransactionCapabilityOptions in the Baileys API. |
+| [TransactionScope](./TransactionScope.md) | Scope declaration for SignalKeyStoreWithTransaction.transactWith. |
+| [UploadParams](./UploadParams.md) | Type Alias UploadParams in the Baileys API. |
 | [URLGenerationOptions](./URLGenerationOptions.md) | Type Alias URLGenerationOptions in the Baileys API. |
+| [UserFacingSocketConfig](./UserFacingSocketConfig.md) | Type Alias UserFacingSocketConfig in the Baileys API. |
 | [USyncQueryResult](./USyncQueryResult.md) | Type Alias USyncQueryResult in the Baileys API. |
 | [USyncQueryResultList](./USyncQueryResultList.md) | Type Alias USyncQueryResultList in the Baileys API. |
-| [UploadParams](./UploadParams.md) | Type Alias UploadParams in the Baileys API. |
-| [UserFacingSocketConfig](./UserFacingSocketConfig.md) | Type Alias UserFacingSocketConfig in the Baileys API. |
 | [Value](./Value.md) | Type Alias Value in the Baileys API. |
 | [WABrowserDescription](./WABrowserDescription.md) | Type Alias WABrowserDescription in the Baileys API. |
 | [WABusinessHoursConfig](./WABusinessHoursConfig.md) | Type Alias WABusinessHoursConfig in the Baileys API. |

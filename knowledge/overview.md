@@ -32,13 +32,24 @@ Not affiliated with WhatsApp/Meta. Docs explicitly forbid spam/stalkerware use.
 ## Installation
 
 ```bash
-npm install @whiskeysockets/baileys        # stable
-yarn add github:WhiskeySockets/Baileys     # edge (master branch, no stability guarantee)
+npm install baileys
 ```
+Every release is also published as `@whiskeysockets/baileys` with the same code and version. Install only one of the two, and match your import specifier to the package you installed (`baileys` is used in the examples below).
+
+Do not install from a GitHub URL (since 7.1.0 the repository is a pnpm monorepo). To test unreleased changes, build locally from source:
+```bash
+git clone https://github.com/WhiskeySockets/Baileys
+cd Baileys
+corepack enable
+pnpm install
+pnpm build
+```
+Then run your script against `packages/baileys` in that checkout.
+Source: https://baileys.wiki/installation.md.
 
 Imports:
 ```typescript
-import makeWASocket, { useMultiFileAuthState, DisconnectReason } from '@whiskeysockets/baileys'
+import makeWASocket, { useMultiFileAuthState, DisconnectReason } from 'baileys'
 ```
 
 ### Optional peer dependencies
@@ -56,15 +67,20 @@ Without thumbnail deps, messages still send — thumbnails are just omitted.
 
 ## Canonical quickstart (current API — from official docs)
 
+Use `autoConnect: false` so Baileys keeps one socket per account and runs `defaultReconnectPolicy` automatically after disconnects you did not ask for. Install `qrcode-terminal` separately to run the QR example. Sources: [Connection lifecycle](https://baileys.wiki/concepts/connection.md) and [defaultReconnectPolicy](https://baileys.wiki/api-reference/functions/defaultReconnectPolicy.md).
+
 ```typescript
-import makeWASocket, { DisconnectReason, useMultiFileAuthState } from '@whiskeysockets/baileys'
-import { Boom } from '@hapi/boom'
+import makeWASocket, { DisconnectReason, useMultiFileAuthState } from 'baileys'
+import type { Boom } from '@hapi/boom'
 import qrcode from 'qrcode-terminal'
 
 async function connectToWhatsApp() {
     const { state, saveCreds } = await useMultiFileAuthState('auth_info_baileys')
 
-    const sock = makeWASocket({ auth: state })
+    const sock = makeWASocket({
+        auth: state,
+        autoConnect: false, // enables built-in defaultReconnectPolicy
+    })
 
     sock.ev.on('connection.update', (update) => {
         const { connection, lastDisconnect, qr } = update
@@ -72,9 +88,11 @@ async function connectToWhatsApp() {
             qrcode.generate(qr, { small: true }) // printQRInTerminal is deprecated
         }
         if (connection === 'close') {
-            const shouldReconnect =
-                (lastDisconnect?.error as Boom)?.output?.statusCode !== DisconnectReason.loggedOut
-            if (shouldReconnect) connectToWhatsApp()
+            const statusCode = (lastDisconnect?.error as Boom)?.output?.statusCode
+            console.log('closed with', statusCode, lastDisconnect?.initiatedBy)
+            if (statusCode === DisconnectReason.loggedOut) {
+                console.log('Logged out (401). Delete auth state before pairing again.')
+            }
         } else if (connection === 'open') {
             console.log('opened connection')
         }
@@ -89,10 +107,15 @@ async function connectToWhatsApp() {
     })
 
     sock.ev.on('creds.update', saveCreds) // mandatory — session is lost otherwise
+
+    await sock.connect() // resolves when logged in
+    return sock
 }
 
 connectToWhatsApp()
 ```
+
+`defaultReconnectPolicy` reconnects at once on `restartRequired` (515), stops on `loggedOut` (401), `forbidden` (403), `multideviceMismatch` (411), `connectionReplaced` (440), a close from `disconnect()` or `logout()`, or when the account is not paired yet, and otherwise waits 1 s, 2 s, 4 s and so on up to 30 s plus up to 250 ms of jitter. For shutdown (including during reconnect backoff), call `await sock.disconnect()`. `await sock.logout()` unlinks this device and requires an open connection; if unlinking fails, fall back to `await sock.disconnect()`. Source: https://baileys.wiki/concepts/connection.md#close-a-connection.
 
 Notes baked into the official quickstart:
 - Filter `event.type === 'notify'` (real-time) and `!m.key.fromMe`.

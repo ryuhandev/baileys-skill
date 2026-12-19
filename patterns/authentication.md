@@ -2,13 +2,15 @@
 
 All patterns use current v7 APIs. Sources: official quickstart, auth guides, session-management guide.
 
-## 1. Persistent QR login with reconnect (canonical)
+## 1. Persistent QR login with built-in reconnect (canonical)
+
+Use `autoConnect: false` so Baileys keeps one socket per account and runs `defaultReconnectPolicy` automatically after disconnects you did not ask for. Sources: [Connection lifecycle](https://baileys.wiki/concepts/connection.md) and [defaultReconnectPolicy](https://baileys.wiki/api-reference/functions/defaultReconnectPolicy.md).
 
 ```typescript
 import makeWASocket, {
   DisconnectReason, useMultiFileAuthState, makeCacheableSignalKeyStore,
-} from '@whiskeysockets/baileys'
-import { Boom } from '@hapi/boom'
+} from 'baileys'
+import type { Boom } from '@hapi/boom'
 import P from 'pino'
 import qrcode from 'qrcode-terminal'
 
@@ -22,31 +24,37 @@ async function connectToWhatsApp() {
       creds: state.creds,
       keys: makeCacheableSignalKeyStore(state.keys, logger),
     },
-  })
-
-  sock.ev.on('connection.update', ({ connection, lastDisconnect, qr }) => {
-    if (qr) qrcode.generate(qr, { small: true })
-    if (connection === 'close') {
-      const statusCode = (lastDisconnect?.error as Boom)?.output?.statusCode
-      if (statusCode !== DisconnectReason.loggedOut) {
-        connectToWhatsApp()                       // includes restartRequired after QR scan
-      } else {
-        console.log('Logged out. Delete the auth folder and re-scan.')
-      }
-    } else if (connection === 'open') {
-      console.log('Connected to WhatsApp')
-    }
+    autoConnect: false, // enables built-in defaultReconnectPolicy
   })
 
   sock.ev.on('creds.update', saveCreds)           // NEVER omit
+
+  sock.ev.on('connection.update', ({ connection, lastDisconnect, qr }) => {
+    if (qr) qrcode.generate(qr, { small: true })
+    if (connection === 'open') {
+      console.log('Connected to WhatsApp')
+    } else if (connection === 'close') {
+      const statusCode = (lastDisconnect?.error as Boom)?.output?.statusCode
+      console.log('closed with', statusCode, lastDisconnect?.initiatedBy)
+      if (statusCode === DisconnectReason.loggedOut) {
+        // Delete auth state before pairing again
+        console.log('Logged out (401). Delete auth state and re-pair.')
+      }
+    }
+  })
+
+  await sock.connect() // resolves when logged in
+  return sock
 }
 connectToWhatsApp()
 ```
 
+`defaultReconnectPolicy` reconnects at once on `restartRequired` (515, sent after pairing), stops on `loggedOut` (401), `forbidden` (403), `multideviceMismatch` (411), `connectionReplaced` (440), a close from `disconnect()` or `logout()`, or when the account is not paired yet, and otherwise waits 1 s, 2 s, 4 s and so on up to 30 s plus up to 250 ms of jitter. To shut down without unlinking, call `await sock.disconnect()`. To unlink permanently, call `await sock.logout()` and delete the auth state before pairing again.
+
 ## 2. Pairing-code login
 
 ```typescript
-import makeWASocket, { useMultiFileAuthState } from '@whiskeysockets/baileys'
+import makeWASocket, { useMultiFileAuthState } from 'baileys'
 import readline from 'readline'
 
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout })
@@ -60,8 +68,13 @@ async function connect() {
     // qr fires even in pairing mode — use it as the readiness trigger
     if (qr && !sock.authState.creds.registered) {
       const number = await question('Phone number (digits only, with country code):\n')
-      const code = await sock.requestPairingCode(number)
-      console.log(`Pairing code: ${code}`)
+      try {
+        // Rejects on server refusal since v7.2.0 (https://baileys.wiki/authentication/pairing-code.md)
+        const code = await sock.requestPairingCode(number)
+        console.log(`Pairing code: ${code}`)
+      } catch (err) {
+        console.error('Pairing code rejected:', err)
+      }
     }
     if (connection === 'open') { console.log('Connected'); rl.close() }
   })
@@ -77,7 +90,7 @@ connect()
 import {
   initAuthCreds, BufferJSON, makeCacheableSignalKeyStore,
   AuthenticationCreds, AuthenticationState, SignalDataTypeMap, SignalDataSet,
-} from '@whiskeysockets/baileys'
+} from 'baileys'
 
 // db.get/set/del: your persistence; MUST be durable before resolving.
 async function useDBAuthState(db: KV): Promise<{ state: AuthenticationState; saveCreds: () => Promise<void> }> {
@@ -114,9 +127,9 @@ async function useDBAuthState(db: KV): Promise<{ state: AuthenticationState; sav
     saveCreds: async () => db.set('creds', JSON.stringify(state.creds, BufferJSON.replacer)),
   }
 }
-// v7 note: your store must handle types: 'app-state-sync-key', 'app-state-sync-version',
-// 'device-list', 'identity-key', 'lid-mapping', 'pre-key', 'sender-key',
-// 'sender-key-memory', 'session', 'tctoken'.
+// v7.2.0 note: your store must handle types: 'app-state-sync-key', 'app-state-sync-version',
+// 'device-list', 'identity-key', 'lid-mapping', 'message-secret', 'pre-key', 'sender-key',
+// 'sender-key-memory', 'session', 'tctoken' (https://baileys.wiki/migration/v7-2-0.md).
 ```
 
 ## 4. Graceful shutdown

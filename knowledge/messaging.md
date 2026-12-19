@@ -40,9 +40,14 @@ AnyMessageContent =
 - `SharePhoneNumber | RequestPhoneNumber` — `{ sharePhoneNumber: true }` / `{ requestPhoneNumber: true }`
 - `& ViewOnce` — `viewOnce?: boolean` composes with media
 
-Note: interactive **buttons/lists as sendable content** are limited to
-`buttonReply`/`listReply` (replies) in the documented union — the docs do not document
-sending new button/list template messages via sendMessage.
+Note: `sendMessage` also supports interactive sendable content: `interactive`
+(native flow buttons and carousels), `replyButtons` (shorthand for native flow
+quick replies), `list` (single-select `listMessage`), and `template`
+(`templateMessage`), as well as replies (`buttonReply`, `listReply`, and
+`nativeFlowResponse`). Raw `buttonsMessage` is retired and rejected with 400.
+Client rendering varies by platform (for example, `list` renders on WhatsApp Web
+but not on phone apps, and `template` requires the Business API); see
+https://baileys.wiki/messaging/interactive-messages.md#where-each-type-renders.
 
 ## MiscMessageGenerationOptions (all documented fields)
 
@@ -112,7 +117,7 @@ Content lives under a type-specific key: `conversation`, `extendedTextMessage`,
 `imageMessage`, … and may be nested in ephemeral/viewOnce wrappers. Use the helpers:
 
 ```typescript
-import { getContentType, extractMessageContent, normalizeMessageContent } from '@whiskeysockets/baileys'
+import { getContentType, extractMessageContent, normalizeMessageContent } from 'baileys'
 const type = getContentType(msg.message)            // 'imageMessage' | 'conversation' | ...
 const inner = extractMessageContent(msg.message)    // unwraps ephemeral/viewOnce/etc.
 const norm  = normalizeMessageContent(msg.message)  // normalizes wrappers to regular content
@@ -136,10 +141,15 @@ sock.relayMessage(jid, message: proto.IMessage, opts: MessageRelayOptions): Prom
 
 ## Polls — reading votes
 
-Votes arrive encrypted in `messages.update` (`update.pollUpdates`). Requires
-`getMessage` in SocketConfig to fetch the poll-creation message:
+Since v7.2.0, Baileys decrypts incoming poll votes (using `message-secret`, with
+`getMessage` as fallback when the stored secret is missing) before emitting them in
+`messages.update` (`update.pollUpdates`). Buffered updates can also be folded into
+the parent message. Aggregate votes with `getAggregateVotesInPollMessage`
+(sources: https://baileys.wiki/concepts/events.md,
+https://baileys.wiki/messaging/message-addons.md,
+https://baileys.wiki/concepts/socket-config.md#getmessage):
 ```typescript
-import { getAggregateVotesInPollMessage } from '@whiskeysockets/baileys'
+import { getAggregateVotesInPollMessage } from 'baileys'
 const pollCreation = await getMessage(key)
 if (pollCreation) {
   const result = getAggregateVotesInPollMessage({ message: pollCreation, pollUpdates: update.pollUpdates })
@@ -157,5 +167,37 @@ Related low-level: `decryptPollVote`, `updateMessageWithPollUpdate`,
 `updateMessageWithReaction`, `generateForwardMessageContent`,
 `prepareDisappearingMessageSettingContent`, `getUrlInfo` (link preview),
 `extractUrlFromText`.
+
+## v7.2.4 additions and changes
+
+Source: https://baileys.wiki/release-notes/v7-2-4.md.
+
+- **Scheduled messages**: pass `scheduledTimestamp` (`Date` or unix seconds) to
+  `sendMessage` for text, single non-view-once image, or video in 1:1 chats and
+  groups; cancel with `unscheduleMessage(jid, sent.key)`. Invalid content or past
+  timestamps throw 400; chat limit reached throws 419. Pending encrypted messages
+  and early keys live in `scheduledMessageCache` (in-memory, 30 days by default);
+  `decryptConditionalRevealMessage` decrypts them manually. History sync scheduled
+  messages are not handled yet.
+- **Sticker packs**: send with `{ stickerPack: { name, publisher, cover, stickers } }`
+  (1-60 stickers, max 180 emojis total, max 1 MB per sticker; rejected on channels
+  with 400). `sharp` is optional (needed for non-WebP sticker conversion and preview
+  generation); a non-PNG cover needs `sharp` or `jimp`. `downloadMediaMessage`
+  downloads received packs as ZIP. Source:
+  https://baileys.wiki/messaging/media-messages.md.
+- **Interactive messages / `buttonsMessage` retired**: `sendMessage` supports
+  `interactive`, `replyButtons`, `list`, and `template` (native-flow messages,
+  including `replyButtons` and carousels, use `<native_flow name="mixed">`). It now rejects `buttonsMessage` with 400, and
+  `buildButtonsMessage` / `buildReplyButtons` throw. Use `replyButtons` or
+  `interactive` for cross-client buttons. See
+  https://baileys.wiki/messaging/interactive-messages.md#where-each-type-renders
+  for platform rendering limits.
+- **Usernames**: socket methods `getUsername()`, `setUsername()`, `removeUsername()`,
+  `checkUsernameAvailability()`, `setUsernameKey()`, `removeUsernameKey()`,
+  `resolveUsername(username, { key })`, and `fetchUsernames(...jids)`
+  (`lib/Socket/index.d.ts:203`). `validateUsername(username)` is a standalone helper
+  imported from `baileys` (`lib/Utils/username.d.ts:4`), not a socket method. Updates
+  arrive in `contacts.update` as `{ id, username }` (explicit `username: undefined`
+  when removed). See https://baileys.wiki/features/usernames.md.
 
 Related: media.md, events.md (messages.*), data-store.md (getMessage), patterns/messaging.md.

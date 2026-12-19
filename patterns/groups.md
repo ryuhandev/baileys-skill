@@ -35,7 +35,7 @@ await sock.groupRequestParticipantsUpdate(groupJid, [jid1, jid2], 'approve') // 
 ## 4. Admin-gated group command (LID-aware)
 
 ```typescript
-import { isJidGroup } from '@whiskeysockets/baileys'
+import { isJidGroup } from 'baileys'
 
 async function isSenderAdmin(groupJid: string, senderJid: string) {
   const meta = await cachedOrFetchGroupMetadata(groupJid)   // use your cache!

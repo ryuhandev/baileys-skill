@@ -1,5 +1,7 @@
 # Protobuf reference (proto namespace)
 
+> **Archived:** The 593 protobuf reference pages under `api/proto/` are no longer listed in the live `https://baileys.wiki/llms.txt` index (live API pages now link inline `proto.*` names). These files are retained as a historical archive.
+
 Mirrored from https://baileys.wiki/proto-reference/... — generated from WAProto.proto. Each protobuf message has: a class (runtime, with encode/decode/create/verify), an interface prefixed I (plain-object shape — usually what you want), and a namespace directory when it has nested types.
 
 Per v7: only .create(), .encode(), .decode() (+ decodeAndHydrate()) remain as proto helpers. .fromObject() was removed — use .create().

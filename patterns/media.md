@@ -26,7 +26,7 @@ await sock.sendMessage(jid, { image: { url: './secret.png' }, viewOnce: true })
 
 ```typescript
 import { createWriteStream } from 'fs'
-import { downloadMediaMessage, getContentType, extensionForMediaMessage } from '@whiskeysockets/baileys'
+import { downloadMediaMessage, getContentType, extensionForMediaMessage } from 'baileys'
 
 sock.ev.on('messages.upsert', async ({ messages, type }) => {
   if (type !== 'notify') return
@@ -57,7 +57,7 @@ const buffer = await downloadMediaMessage(m, 'buffer', {}, {
 ## 4. View-once / ephemeral-wrapped media
 
 ```typescript
-import { extractMessageContent, getContentType } from '@whiskeysockets/baileys'
+import { extractMessageContent, getContentType } from 'baileys'
 const inner = extractMessageContent(m.message)  // unwraps viewOnce/ephemeral wrappers
 const ct = getContentType(inner)
 // then download using a message whose .message is the unwrapped content

@@ -1,26 +1,44 @@
 # Patterns — error handling, reconnection, logging
 
-## 1. Robust reconnect wrapper (single source of truth for socket lifecycle)
+## Contents
+
+- [1. Built-in reconnect lifecycle (single source of truth for socket lifecycle)](#1-built-in-reconnect-lifecycle-single-source-of-truth-for-socket-lifecycle)
+- [2. Wrapping sends](#2-wrapping-sends)
+- [3. Logging setup (pino)](#3-logging-setup-pino)
+- [4. Media expiry handling](#4-media-expiry-handling)
+- [5. chatModify safety rule](#5-chatmodify-safety-rule)
+
+## 1. Built-in reconnect lifecycle (single source of truth for socket lifecycle)
+
+Use `autoConnect: false` with the built-in `defaultReconnectPolicy` (or a custom `reconnect` function that delegates to it). Sources: [Connection lifecycle](https://baileys.wiki/concepts/connection.md) and [defaultReconnectPolicy](https://baileys.wiki/api-reference/functions/defaultReconnectPolicy.md).
+
+Integration example (requires a paired session or a QR/pairing handler, and your own `store` implementation for `getMessage`):
 
 ```typescript
 import makeWASocket, {
-  DisconnectReason, useMultiFileAuthState, makeCacheableSignalKeyStore, CacheStore,
-} from '@whiskeysockets/baileys'
-import { Boom } from '@hapi/boom'
+  defaultReconnectPolicy, DisconnectReason, useMultiFileAuthState,
+  makeCacheableSignalKeyStore, CacheStore,
+} from 'baileys'
+import type { Boom } from '@hapi/boom'
 import NodeCache from '@cacheable/node-cache'
 import P from 'pino'
 
 const logger = P({ level: 'silent' })
-// caches OUTSIDE startSock so they survive restarts (official guidance)
+// Keep caches outside startSock so they persist for the life of the socket/process
 const msgRetryCounterCache = new NodeCache() as CacheStore
 
-let reconnectAttempts = 0
-
-async function startSock(): Promise<void> {
+async function startSock() {
   const { state, saveCreds } = await useMultiFileAuthState('auth')
   const sock = makeWASocket({
     logger,
     auth: { creds: state.creds, keys: makeCacheableSignalKeyStore(state.keys, logger) },
+    autoConnect: false,
+    reconnect: ctx => {
+      // ctx.error, ctx.statusCode, ctx.initiatedBy ('local' | 'server' | 'transport'),
+      // ctx.attempt (1 for the first retry), ctx.isLoggedIn
+      if (ctx.statusCode === DisconnectReason.unavailableService) return 60_000
+      return defaultReconnectPolicy(ctx)
+    },
     msgRetryCounterCache,
     getMessage: async (key) => store.get(key),      // your store
   })
@@ -28,33 +46,23 @@ async function startSock(): Promise<void> {
   sock.ev.on('creds.update', saveCreds)
 
   sock.ev.on('connection.update', ({ connection, lastDisconnect }) => {
-    if (connection === 'open') { reconnectAttempts = 0; return }
     if (connection !== 'close') return
-
-    const code = (lastDisconnect?.error as Boom)?.output?.statusCode
-
-    if (code === DisconnectReason.loggedOut) {
-      // 401: session revoked. Reconnecting cannot help.
-      logger.error('Logged out — delete the auth folder and re-authenticate.')
-      return
+    const statusCode = (lastDisconnect?.error as Boom)?.output?.statusCode
+    logger.info({ statusCode, initiatedBy: lastDisconnect?.initiatedBy }, 'connection closed')
+    if (statusCode === DisconnectReason.loggedOut) {
+      logger.error('Logged out (401). Delete auth state before pairing again.')
     }
-    if (code === DisconnectReason.connectionReplaced) {
-      // 440: another instance took over. Don't fight it automatically.
-      logger.error('Connection replaced by another session. Not reconnecting.')
-      return
-    }
-    // everything else (515 restartRequired, 408, 428, 500, 503, …): retry
-    const delay = Math.min(5_000 * 2 ** reconnectAttempts++, 60_000)
-    setTimeout(startSock, delay)
   })
+
+  await sock.connect()
+  return sock
 }
 startSock()
 ```
 Notes:
-- The ONLY rule hard-coded by the official docs is `loggedOut ⇒ don't retry`.
-  The `connectionReplaced` stop and the exponential backoff are pragmatic additions —
-  not officially mandated.
-- `restartRequired` (515) is EXPECTED right after QR scan — reconnect normally.
+- `defaultReconnectPolicy` handles disconnects you did not ask for: it reconnects at once on `restartRequired` (515, expected after QR scan/pairing), stops on `loggedOut` (401), `forbidden` (403), `multideviceMismatch` (411), `connectionReplaced` (440), a close from `disconnect()` or `logout()`, or when the account is not paired yet, and otherwise waits 1 s, 2 s, 4 s and so on up to 30 s plus up to 250 ms of jitter.
+- Delete auth state only on `loggedOut` (401). Sources: https://baileys.wiki/authentication/session-management.md#stream-error-status-codes and https://baileys.wiki/concepts/connection.md#reconnect-policy.
+- For shutdown (including during reconnect backoff), call `await sock.disconnect()`, which closes the connection, stops reconnecting, and keeps the socket reusable with `connect()`. `await sock.logout()` unlinks this device and requires an open connection; if unlinking fails, fall back to `await sock.disconnect()`. Source: https://baileys.wiki/concepts/connection.md#close-a-connection.
 
 ## 2. Wrapping sends
 

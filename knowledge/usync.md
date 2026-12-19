@@ -32,7 +32,7 @@ USyncQuery class members (api/classes/USyncQuery.md):
 
 Example shape (from fetchStatus-style usage; protocols determine result fields):
 ```typescript
-import { USyncQuery, USyncUser } from '@whiskeysockets/baileys'
+import { USyncQuery, USyncUser } from 'baileys'
 
 const query = new USyncQuery()
   .withStatusProtocol()

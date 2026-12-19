@@ -36,7 +36,7 @@ updates. (Also on the buffered emitter: `buffer()`, `flush()`, `createBufferedFu
 | Event | Payload | Notes |
 | --- | --- | --- |
 | `messages.upsert` | `{ messages: WAMessage[], type: MessageUpsertType, requestId?: string }` | `type: 'notify'` = received while online → notify user; `'append'` = history/backfill → don't re-notify. `requestId` present when messages came from the phone due to an on-demand request. Always iterate the array. |
-| `messages.update` | `WAMessageUpdate[]` = `{ key: WAMessageKey, update: Partial<WAMessage> }[]` | Status changes (delivery/read), poll updates (`update.pollUpdates` — decrypt requires getMessage), edits etc. Status numbers per guide: 1=sent(pending), 2=received(server ack), 3=read, 4=played. |
+| `messages.update` | `WAMessageUpdate[]` = `{ key: WAMessageKey, update: Partial<WAMessage> }[]` | Status changes (delivery/read), edits, decrypted poll votes (`update.pollUpdates`), and event responses (since v7.2.0 Baileys decrypts addons using `message-secret` before emitting; reactions go to `messages.reaction`, decrypted comments go to `messages.upsert`, and buffered updates can be folded into the parent — https://baileys.wiki/concepts/events.md, https://baileys.wiki/messaging/message-addons.md). Status numbers (`proto.WebMessageInfo.Status`): 2=server ack, 3=delivered, 4=read, 5=played (https://baileys.wiki/messaging/receipts.md). |
 | `messages.delete` | `{ keys: WAMessageKey[] } \| { jid: string, all: true }` | |
 | `messages.reaction` | `{ key: WAMessageKey, reaction: IReaction }[]` | If reaction removed, `reaction.text` is falsey. |
 | `messages.media-update` | `{ key: WAMessageKey, media?: {ciphertext, iv}, error?: Boom }[]` | Result of media re-upload requests. |

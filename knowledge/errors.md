@@ -1,5 +1,16 @@
 # Errors, connection states, disconnect handling
 
+## Contents
+
+- [Connection state machine](#connection-state-machine)
+- [DisconnectReason (exact enum values from the API reference)](#disconnectreason-exact-enum-values-from-the-api-reference)
+- [Message retry system](#message-retry-system)
+- [Media errors](#media-errors)
+- [Sync / app-state failures](#sync--app-state-failures)
+- [Troubleshooting map (official)](#troubleshooting-map-official)
+- [Debug procedure](#debug-procedure)
+- [v7.1.0 - v7.2.0 error and stream changes](#v710---v720-error-and-stream-changes)
+
 SOURCES:
 - https://baileys.wiki/advanced/troubleshooting.md
 - https://baileys.wiki/concepts/events.md
@@ -15,7 +26,7 @@ SOURCES:
 Internal sync phases enum `SyncState`: `Connecting=0`, `AwaitingInitialSync=1`,
 `Syncing=2`, `Online=3`.
 
-**Baileys does NOT auto-reconnect. Reconnection is your responsibility** (official).
+**With default `autoConnect: true`, Baileys does NOT auto-reconnect** (reconnection is your responsibility). With `autoConnect: false`, the socket stays usable after a close and auto-reconnects using `defaultReconnectPolicy` unless `reconnect: false` or a custom `ReconnectPolicy` is set. Source: https://baileys.wiki/concepts/connection.md.
 
 ## DisconnectReason (exact enum values from the API reference)
 
@@ -28,23 +39,45 @@ Internal sync phases enum `SyncState`: `Connecting=0`, `AwaitingInitialSync=1`,
 | `multideviceMismatch` | 411 | Multi-device mismatch. (No further guide semantics.) |
 | `connectionClosed` | 428 | Connection closed. Safe to reconnect. |
 | `connectionReplaced` | 440 | Another session took over with the same creds. Stop the duplicate before reconnecting. |
-| `badSession` | 500 | Bad session state. (No further guide semantics; commonly implies auth state damage — verify before advising deletion.) |
+| `badSession` | 500 | WhatsApp reported an internal server error. Reconnect with backoff. |
 | `unavailableService` | 503 | Service unavailable. |
 | `restartRequired` | 515 | Expected after QR scan/pairing — just reopen the socket with the same auth state. |
 
-Canonical reconnect decision (official):
+Canonical reconnect lifecycle integration example (requires an existing `state` from an auth adapter such as `useSqliteAuthState`, a `creds.update` listener to persist credentials, and a paired session or QR/pairing handler; sources: https://baileys.wiki/authentication/session-management.md#stream-error-status-codes, https://baileys.wiki/concepts/connection.md#reconnect-policy, https://baileys.wiki/api-reference/functions/defaultReconnectPolicy.md):
 ```typescript
+import makeWASocket, { defaultReconnectPolicy, DisconnectReason } from 'baileys'
+import type { Boom } from '@hapi/boom'
+
+const sock = makeWASocket({
+  auth: state,
+  autoConnect: false,
+  reconnect: ctx => {
+    // ctx.error, ctx.statusCode, ctx.initiatedBy ('local' | 'server' | 'transport'),
+    // ctx.attempt (1 for the first retry), ctx.isLoggedIn
+    if (ctx.statusCode === DisconnectReason.unavailableService) return 60_000
+    return defaultReconnectPolicy(ctx)
+  },
+})
+
 sock.ev.on('connection.update', ({ connection, lastDisconnect }) => {
-  if (connection === 'close') {
-    const code = (lastDisconnect?.error as Boom)?.output?.statusCode
-    const shouldReconnect = code !== DisconnectReason.loggedOut
-    if (shouldReconnect) startSock()
-    else /* delete auth folder, prompt re-scan */;
+  if (connection !== 'close') return
+  const statusCode = (lastDisconnect?.error as Boom)?.output?.statusCode
+  console.log('closed with', statusCode, lastDisconnect?.initiatedBy)
+  if (statusCode === DisconnectReason.loggedOut) {
+    // Delete auth state before pairing again
   }
 })
+
+await sock.connect()
 ```
-The only branch the official docs hard-code is `loggedOut` ⇒ don't retry. Everything
-else is retried in the official examples (including `restartRequired`).
+`defaultReconnectPolicy` handles disconnects you did not ask for:
+- `restartRequired` (515, sent after pairing): reconnect at once.
+- `loggedOut` (401), `forbidden` (403), `multideviceMismatch` (411), `connectionReplaced` (440): stop (delete auth state only on `loggedOut` 401).
+- A close from `disconnect()` or `logout()`: stop.
+- Account not paired yet (for example the QR codes ran out): stop.
+- Anything else: wait 1 s, 2 s, 4 s and so on up to 30 s plus up to 250 ms of jitter.
+
+For shutdown (including during reconnect backoff), call `await sock.disconnect()` to close the connection and stop reconnecting while keeping the socket reusable with `connect()`. `await sock.logout()` unlinks the device and requires an open connection; if unlinking fails, fall back to `await sock.disconnect()`. Source: https://baileys.wiki/concepts/connection.md#close-a-connection.
 
 ## Message retry system
 
@@ -96,5 +129,28 @@ else is retried in the official examples (including `restartRequired`).
 2. Look for `failure` / `stream:error` tags; `getErrorCodeFromStreamError(node)`,
    `getCodeFromWSError(err)` map them to codes.
 3. Community support: Baileys Discord (link in official troubleshooting page).
+
+## v7.1.0 - v7.2.0 error and stream changes
+
+- **`autoConnect: false` reconnect**: the "Baileys does NOT auto-reconnect" rule above
+  applies to the default `autoConnect: true` mode. With `autoConnect: false`, the
+  socket uses `defaultReconnectPolicy` unless `reconnect: false` or a custom
+  `ReconnectPolicy` is set. Source: https://baileys.wiki/concepts/connection.md.
+- **Stream error mapping (v7.2.0+)**: Baileys checks `<conflict>` before `code`.
+  `<conflict type="replaced">` maps to `440` (`connectionReplaced`); any other
+  conflict type and `code="516"` map to `401` (`loggedOut`); a stream error with no
+  `code` and no `<conflict>` maps to `408` (`connectionLost`) instead of `500`
+  (`badSession`). Source: https://baileys.wiki/migration/v7-2-0.md.
+- **`sock.query()` timeouts (v7.1.0+)**: timeouts now throw a `Boom` with status
+  `408` (`DisconnectReason.timedOut`) instead of returning `undefined`; reusing a
+  message ID that is still waiting returns `409`. Source:
+  https://baileys.wiki/migration/v7-1-0.md.
+- **New error classes (v7.1.0+)**:
+  - `AuthFileCorruptError` — thrown by `useMultiFileAuthState` on corrupt JSON files.
+    Sources: https://baileys.wiki/api-reference/classes/AuthFileCorruptError.md,
+    `lib/Utils/use-multi-file-auth-state.d.ts:8` (`baileys@7.2.4`).
+  - `LTHashMismatchError` — exported error for app-state LT-Hash mismatches.
+    Sources: https://baileys.wiki/api-reference/classes/LTHashMismatchError.md,
+    `lib/Utils/chat-utils.d.ts:8` (`baileys@7.2.4`).
 
 Related: authentication.md, events.md, media.md, mistakes/common-mistakes.md.

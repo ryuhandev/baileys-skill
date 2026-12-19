@@ -5,9 +5,14 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | Symbol | Summary |
 | --- | --- |
 | [BaileysEventEmitter](./BaileysEventEmitter.md) | Interface BaileysEventEmitter in the Baileys API. |
+| [BotMessageInput](./BotMessageInput.md) | Parsed `<message>` children for a `<enc type="msmsg">` bot reply |
 | [Contact](./Contact.md) | Interface Contact in the Baileys API. |
+| [DecryptMessageAddonInput](./DecryptMessageAddonInput.md) | set instead of `message` for a Meta AI `<enc type="msmsg">` reply |
 | [GroupMetadata](./GroupMetadata.md) | Interface GroupMetadata in the Baileys API. |
 | [GroupModificationResponse](./GroupModificationResponse.md) | Interface GroupModificationResponse in the Baileys API. |
+| [MessageAddonDeps](./MessageAddonDeps.md) | called with the parent key as received and, on a miss, with its LID/PN alternate |
+| [MessageAddonParent](./MessageAddonParent.md) | the parent's send time in seconds; enables the message-edit window check |
+| [MessageSecretCrypto](./MessageSecretCrypto.md) | Tries each pair in order, returns the first that authenticates; throws if none does |
 | [NewsletterCreateResponse](./NewsletterCreateResponse.md) | Interface NewsletterCreateResponse in the Baileys API. |
 | [NewsletterMetadata](./NewsletterMetadata.md) | Interface NewsletterMetadata in the Baileys API. |
 | [PresenceData](./PresenceData.md) | Interface PresenceData in the Baileys API. |
