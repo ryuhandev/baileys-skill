@@ -2,15 +2,15 @@
 
 > Type Alias ProductCreate in the Baileys API.
 
-> **ProductCreate**: [`ProductBase`](/api-reference/type-aliases/ProductBase) & `object`
+> **ProductCreate**: [`ProductBase`](https://baileys.wiki/api-reference/type-aliases/ProductBase) & `object`
 
-Defined in: [src/Types/Product.ts:40](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L40)
+Defined in: [baileys/src/Types/Product.ts:40](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L40)
 
 ## Type declaration
 
 ### images
 
-> **images**: [`WAMediaUpload`](/api-reference/type-aliases/WAMediaUpload)\[]
+> **images**: [`WAMediaUpload`](https://baileys.wiki/api-reference/type-aliases/WAMediaUpload)\[]
 
 images of the product
 

@@ -3,7 +3,7 @@
 ## 1. Message handler + text extraction (structure-safe)
 
 ```typescript
-import { WAMessage, getContentType } from '@whiskeysockets/baileys'
+import { WAMessage, getContentType } from 'baileys'
 
 function extractText(msg: WAMessage): string | undefined {
   const m = msg.message
@@ -82,7 +82,7 @@ sock.ev.on('messages.reaction', (reactions) => {
 ## 5. Polls end-to-end
 
 ```typescript
-import { getAggregateVotesInPollMessage } from '@whiskeysockets/baileys'
+import { getAggregateVotesInPollMessage } from 'baileys'
 
 await sock.sendMessage(jid, {
   poll: { name: 'Lunch?', values: ['Pizza', 'Sushi'], selectableCount: 1 },
@@ -115,7 +115,7 @@ await sock.sendPresenceUpdate('paused', jid)
 ## 7. Raw proto control (advanced)
 
 ```typescript
-import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys'
+import { generateWAMessageFromContent, proto } from 'baileys'
 
 const waMsg = generateWAMessageFromContent(jid,
   proto.Message.create({ conversation: 'raw hello' }),   // .create(), NOT .fromObject()

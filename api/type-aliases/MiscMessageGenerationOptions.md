@@ -4,7 +4,7 @@
 
 > **MiscMessageGenerationOptions**: `MinimalRelayOptions` & `object`
 
-Defined in: [src/Types/Message.ts:327](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L327)
+Defined in: [baileys/src/Types/Message.ts:327](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L327)
 
 ## Type declaration
 
@@ -40,7 +40,7 @@ timeout for media upload to WA server
 
 ### quoted?
 
-> `optional` **quoted**: [`WAMessage`](/api-reference/type-aliases/WAMessage)
+> `optional` **quoted**: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 the message you want to quote
 

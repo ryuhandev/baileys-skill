@@ -2,7 +2,7 @@
 
 > Enumeration NewChatMessageCappingStatusType in the Baileys API.
 
-Defined in: [src/Types/State.ts:78](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L78)
+Defined in: [baileys/src/Types/State.ts:95](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L95)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/State.ts:78](https://github.com/WhiskeySockets/Baileys/bl
 
 > **CAPPED**: `"CAPPED"`
 
-Defined in: [src/Types/State.ts:82](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L82)
+Defined in: [baileys/src/Types/State.ts:99](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L99)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/State.ts:82](https://github.com/WhiskeySockets/Baileys/bl
 
 > **FIRST\_WARNING**: `"FIRST_WARNING"`
 
-Defined in: [src/Types/State.ts:80](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L80)
+Defined in: [baileys/src/Types/State.ts:97](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L97)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/State.ts:80](https://github.com/WhiskeySockets/Baileys/bl
 
 > **NONE**: `"NONE"`
 
-Defined in: [src/Types/State.ts:79](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L79)
+Defined in: [baileys/src/Types/State.ts:96](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L96)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/Types/State.ts:79](https://github.com/WhiskeySockets/Baileys/bl
 
 > **SECOND\_WARNING**: `"SECOND_WARNING"`
 
-Defined in: [src/Types/State.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L81)
+Defined in: [baileys/src/Types/State.ts:98](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L98)

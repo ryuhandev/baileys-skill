@@ -4,7 +4,7 @@
 
 > **WABusinessProfile**: `object`
 
-Defined in: [src/Types/index.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/index.ts#L54)
+Defined in: [baileys/src/Types/index.ts:54](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L54)
 
 ## Type declaration
 
@@ -18,11 +18,11 @@ Defined in: [src/Types/index.ts:54](https://github.com/WhiskeySockets/Baileys/bl
 
 #### business\_hours.business\_config?
 
-> `optional` **business\_config**: [`WABusinessHoursConfig`](/api-reference/type-aliases/WABusinessHoursConfig)\[]
+> `optional` **business\_config**: [`WABusinessHoursConfig`](https://baileys.wiki/api-reference/type-aliases/WABusinessHoursConfig)\[]
 
 #### business\_hours.config?
 
-> `optional` **config**: [`WABusinessHoursConfig`](/api-reference/type-aliases/WABusinessHoursConfig)\[]
+> `optional` **config**: [`WABusinessHoursConfig`](https://baileys.wiki/api-reference/type-aliases/WABusinessHoursConfig)\[]
 
 #### business\_hours.timezone?
 

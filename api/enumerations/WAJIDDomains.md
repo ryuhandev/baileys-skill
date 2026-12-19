@@ -2,7 +2,7 @@
 
 > Enumeration WAJIDDomains in the Baileys API.
 
-Defined in: [src/WABinary/jid-utils.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L20)
+Defined in: [baileys/src/WABinary/jid-utils.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L20)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/WABinary/jid-utils.ts:20](https://github.com/WhiskeySockets/Bai
 
 > **HOSTED**: `128`
 
-Defined in: [src/WABinary/jid-utils.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L23)
+Defined in: [baileys/src/WABinary/jid-utils.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L23)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/WABinary/jid-utils.ts:23](https://github.com/WhiskeySockets/Bai
 
 > **HOSTED\_LID**: `129`
 
-Defined in: [src/WABinary/jid-utils.ts:24](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L24)
+Defined in: [baileys/src/WABinary/jid-utils.ts:24](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L24)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/WABinary/jid-utils.ts:24](https://github.com/WhiskeySockets/Bai
 
 > **LID**: `1`
 
-Defined in: [src/WABinary/jid-utils.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L22)
+Defined in: [baileys/src/WABinary/jid-utils.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L22)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/WABinary/jid-utils.ts:22](https://github.com/WhiskeySockets/Bai
 
 > **WHATSAPP**: `0`
 
-Defined in: [src/WABinary/jid-utils.ts:21](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L21)
+Defined in: [baileys/src/WABinary/jid-utils.ts:21](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L21)

@@ -4,7 +4,7 @@
 
 > **getChatId**(`__namedParameters`): `string`
 
-Defined in: [src/Utils/process-message.ts:191](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/process-message.ts#L191)
+Defined in: [baileys/src/Utils/process-message.ts:240](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/process-message.ts#L240)
 
 Get the ID of the chat from the given key.
 Typically -- that'll be the remoteJid, but for broadcasts, it'll be the participant
@@ -13,7 +13,7 @@ Typically -- that'll be the remoteJid, but for broadcasts, it'll be the particip
 
 ### \_\_namedParameters
 
-[`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+[`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ## Returns
 

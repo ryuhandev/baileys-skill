@@ -4,7 +4,7 @@
 
 > **SignalRepository**: `object`
 
-Defined in: [src/Types/Signal.ts:58](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Signal.ts#L58)
+Defined in: [baileys/src/Types/Signal.ts:58](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L58)
 
 ## Type declaration
 
@@ -168,7 +168,7 @@ Defined in: [src/Types/Signal.ts:58](https://github.com/WhiskeySockets/Baileys/b
 
 ##### Returns
 
-`Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+`Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>
 
 #### Call Signature
 
@@ -180,4 +180,4 @@ Defined in: [src/Types/Signal.ts:58](https://github.com/WhiskeySockets/Baileys/b
 
 ##### Returns
 
-`Promise`\<\{ `exists`: `boolean`; `reason`: `string`; }>
+`Promise`\<\{ `exists`: `boolean`; `reason?`: `string`; }>

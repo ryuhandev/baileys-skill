@@ -4,4 +4,4 @@
 
 > **WAConnectionState**: `"open"` | `"connecting"` | `"close"`
 
-Defined in: [src/Types/State.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L15)
+Defined in: [baileys/src/Types/State.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L15)

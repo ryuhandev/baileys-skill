@@ -4,7 +4,7 @@
 
 > **SignedKeyPair**: `object`
 
-Defined in: [src/Types/Auth.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L6)
+Defined in: [baileys/src/Types/Auth.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L6)
 
 ## Type declaration
 
@@ -14,7 +14,7 @@ Defined in: [src/Types/Auth.ts:6](https://github.com/WhiskeySockets/Baileys/blob
 
 ### keyPair
 
-> **keyPair**: [`KeyPair`](/api-reference/type-aliases/KeyPair)
+> **keyPair**: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### signature
 

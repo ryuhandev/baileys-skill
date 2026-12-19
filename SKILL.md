@@ -1,6 +1,6 @@
 ---
 name: baileys
-description: Expert knowledge base for the Baileys WhatsApp Web library (@whiskeysockets/baileys). Use when writing, modifying, or debugging Baileys bots, WhatsApp Web automation, sockets, authentication/sessions, messages, media, groups, newsletters, JIDs/LIDs, history sync, USync, calls, or migrating Baileys code between versions. Built from all 1,040 pages of the official baileys.wiki documentation; contains the complete verbatim API reference to verify symbols against.
+description: Expert knowledge base for the Baileys WhatsApp Web library (@whiskeysockets/baileys). Use when writing, modifying, or debugging Baileys bots, WhatsApp Web automation, sockets, authentication/sessions, messages, media, groups, newsletters, JIDs/LIDs, history sync, USync, calls, or migrating Baileys code between versions. Mirrors all 525 live pages of the official baileys.wiki documentation (plus 594 archived pages) to verify symbols against.
 license: MIT
 metadata:
   version: "1.0.0"
@@ -13,7 +13,7 @@ metadata:
 
 **Library:** `@whiskeysockets/baileys` — WebSocket-based TypeScript library for the WhatsApp Web API (no browser/Selenium/Chromium).
 **Primary source of truth:** https://baileys.wiki/ (index: https://baileys.wiki/llms.txt).
-**This skill was built by processing all 1,040 pages listed in `llms.txt`** (guides, migration docs, the complete TypeDoc API reference, and the complete protobuf reference). Every API page is mirrored verbatim under `api/`; curated knowledge lives under `knowledge/`.
+**This skill mirrors all 525 live pages listed in the current `llms.txt` index** (55 guides/release notes and 470 TypeDoc API pages), plus 594 archived pages (593 `api/proto/` pages and `references/guides/migration_v8.md`). Every live API page is mirrored verbatim under `api/`; curated knowledge lives under `knowledge/`.
 
 ---
 
@@ -52,13 +52,13 @@ baileys/
 │   └── migration.md            v7 breaking changes, v8 preview, deprecated APIs
 ├── api/                      ← VERBATIM mirror of the official generated API reference
 │   ├── overview.md
-│   ├── functions/  (178 + INDEX.md)     one file per exported function
-│   ├── type-aliases/ (144 + INDEX.md)
-│   ├── interfaces/ (15 + INDEX.md)
+│   ├── functions/  (196 + INDEX.md)     one file per exported function
+│   ├── type-aliases/ (166 + INDEX.md)
+│   ├── interfaces/ (20 + INDEX.md)
 │   ├── enumerations/ (12 + INDEX.md)
-│   ├── classes/ (9 + INDEX.md)
-│   ├── variables/ (59 + INDEX.md)
-│   └── proto/      (complete proto-reference mirror + INDEX.md)
+│   ├── classes/ (11 + INDEX.md)
+│   ├── variables/ (64 + INDEX.md)
+│   └── proto/      (593 archived + INDEX.md)
 ├── patterns/                 ← copy-paste-grade architectural patterns (current API only)
 │   ├── authentication.md
 │   ├── messaging.md
@@ -93,8 +93,9 @@ baileys/
 ## 4. Anti-hallucination rules (mandatory)
 
 - **Never invent** functions, socket methods, events, config options, parameters, enum
-  values, or types. Before naming an API, confirm it exists in `api/` (grep the INDEX
-  files). If it isn't there, it is not exported by current Baileys.
+  values, or types. Before naming an API, check `api/` (grep the INDEX files). The
+  indexes cover the published reference; for an unindexed symbol, check the official
+  guides and the versioned package or source before calling it absent.
 - If information is genuinely absent from the mirrored docs, say
   **"Not documented in the available official reference"** — do not guess.
 - Where these curated files annotate something as *Not documented* or *Unverified*,
@@ -107,7 +108,7 @@ baileys/
 
 ## 5. Version awareness
 
-- This snapshot documents **Baileys 7.x** (master branch, docs mirrored 2026-09-13).
+- This snapshot documents **Baileys 7.x** (7.2.4 refresh against `baileys.wiki`).
 - Red flags that code is outdated (all covered in `knowledge/migration.md`):
   `printQRInTerminal: true`, `makeInMemoryStore`, `isJidUser`, CommonJS `require('@whiskeysockets/baileys')`,
   `.fromObject()` on protos, treating every user JID as `@s.whatsapp.net`, missing

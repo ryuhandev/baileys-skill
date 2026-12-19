@@ -4,13 +4,13 @@
 
 > **processHistoryMessage**(`item`, `logger`?): `object`
 
-Defined in: [src/Utils/history.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/history.ts#L47)
+Defined in: [baileys/src/Utils/history.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L51)
 
 ## Parameters
 
 ### item
 
-[`IHistorySync`](/proto-reference/interfaces/IHistorySync)
+`IHistorySync`
 
 ### logger?
 
@@ -22,23 +22,23 @@ Defined in: [src/Utils/history.ts:47](https://github.com/WhiskeySockets/Baileys/
 
 ### chats
 
-> **chats**: [`Chat`](/api-reference/type-aliases/Chat)\[]
+> **chats**: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)\[]
 
 ### contacts
 
-> **contacts**: [`Contact`](/api-reference/interfaces/Contact)\[]
+> **contacts**: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)\[]
 
 ### lidPnMappings
 
-> **lidPnMappings**: [`LIDMapping`](/api-reference/type-aliases/LIDMapping)\[]
+> **lidPnMappings**: [`LIDMapping`](https://baileys.wiki/api-reference/type-aliases/LIDMapping)\[]
 
 ### messages
 
-> **messages**: [`WAMessage`](/api-reference/type-aliases/WAMessage)\[]
+> **messages**: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)\[]
 
 ### pastParticipants
 
-> **pastParticipants**: `undefined` | `null` | [`IPastParticipants`](/proto-reference/interfaces/IPastParticipants)\[] = `item.pastParticipants`
+> **pastParticipants**: `undefined` | `null` | `IPastParticipants`\[] = `item.pastParticipants`
 
 ### progress
 
@@ -46,4 +46,4 @@ Defined in: [src/Utils/history.ts:47](https://github.com/WhiskeySockets/Baileys/
 
 ### syncType
 
-> **syncType**: `undefined` | `null` | [`HistorySyncType`](/proto-reference/HistorySync/enumerations/HistorySyncType) = `item.syncType`
+> **syncType**: `undefined` | `null` | `HistorySyncType` = `item.syncType`

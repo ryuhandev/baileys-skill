@@ -4,7 +4,7 @@
 
 > **cleanMessage**(`message`, `meId`, `meLid`): `void`
 
-Defined in: [src/Utils/process-message.ts:119](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/process-message.ts#L119)
+Defined in: [baileys/src/Utils/process-message.ts:158](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/process-message.ts#L158)
 
 Cleans a received message to further processing
 
@@ -12,7 +12,7 @@ Cleans a received message to further processing
 
 ### message
 
-[`WAMessage`](/api-reference/type-aliases/WAMessage)
+[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 ### meId
 

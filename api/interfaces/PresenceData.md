@@ -2,7 +2,7 @@
 
 > Interface PresenceData in the Baileys API.
 
-Defined in: [src/Types/Chat.ts:36](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L36)
+Defined in: [baileys/src/Types/Chat.ts:36](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L36)
 
 ## Properties
 
@@ -10,15 +10,15 @@ Defined in: [src/Types/Chat.ts:36](https://github.com/WhiskeySockets/Baileys/blo
 
 > `optional` **groupOnlineCount**: `number`
 
-Defined in: [src/Types/Chat.ts:39](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L39)
+Defined in: [baileys/src/Types/Chat.ts:39](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L39)
 
 ***
 
 ### lastKnownPresence
 
-> **lastKnownPresence**: [`WAPresence`](/api-reference/type-aliases/WAPresence)
+> **lastKnownPresence**: [`WAPresence`](https://baileys.wiki/api-reference/type-aliases/WAPresence)
 
-Defined in: [src/Types/Chat.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L37)
+Defined in: [baileys/src/Types/Chat.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L37)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [src/Types/Chat.ts:37](https://github.com/WhiskeySockets/Baileys/blo
 
 > `optional` **lastSeen**: `number`
 
-Defined in: [src/Types/Chat.ts:38](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L38)
+Defined in: [baileys/src/Types/Chat.ts:38](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L38)

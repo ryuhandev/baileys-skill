@@ -4,13 +4,13 @@
 
 > **shouldIncrementChatUnread**(`message`): `boolean`
 
-Defined in: [src/Utils/process-message.ts:185](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/process-message.ts#L185)
+Defined in: [baileys/src/Utils/process-message.ts:234](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/process-message.ts#L234)
 
 ## Parameters
 
 ### message
 
-[`WAMessage`](/api-reference/type-aliases/WAMessage)
+[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 ## Returns
 

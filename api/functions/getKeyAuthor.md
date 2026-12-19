@@ -4,13 +4,13 @@
 
 > **getKeyAuthor**(`key`, `meId`): `string`
 
-Defined in: [src/Utils/generics.ts:48](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L48)
+Defined in: [baileys/src/Utils/generics.ts:48](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L48)
 
 ## Parameters
 
 ### key
 
-`undefined` | `null` | [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+`undefined` | `null` | [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ### meId
 

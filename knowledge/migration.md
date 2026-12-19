@@ -1,5 +1,12 @@
 # Migration & deprecation map (v6 → v7 → v8)
 
+## Contents
+
+- [v7 breaking changes (CURRENT major version)](#v7-breaking-changes-current-major-version)
+- [v7.1.0 - v7.2.4 additions and behaviour changes](#v710---v724-additions-and-behaviour-changes)
+- [v8 (removed from live wiki index)](#v8-removed-from-live-wiki-index)
+- [Legacy-code smell checklist (agent: flag & fix these)](#legacy-code-smell-checklist-agent-flag--fix-these)
+
 SOURCES:
 - https://baileys.wiki/migration/v7.md
 - https://baileys.wiki/migration/v8.md
@@ -36,8 +43,13 @@ SOURCES:
 ### 3. ESM only
 - v7 is ESM-only. Either set `"type": "module"` and use `import`, or from CJS:
 ```js
-const { default: makeWASocket } = await import('@whiskeysockets/baileys')
+async function main() {
+  const { default: makeWASocket } = await import('baileys')
+}
+
+main()
 ```
+- Readers who installed `@whiskeysockets/baileys` should import that name instead.
 - Repo itself uses Yarn 4 via corepack (contributors only).
 
 ### 4. Serialization
@@ -48,8 +60,50 @@ const { default: makeWASocket } = await import('@whiskeysockets/baileys')
 - v7 can pair/send/receive with WhatsApp Business accounts connected to the Meta API
   (Coexistence). Marked experimental.
 
-## v8 (in development — plan, don't code against it yet)
+## v7.1.0 - v7.2.4 additions and behaviour changes
 
+- **v7.1.0** (https://baileys.wiki/migration/v7-1-0.md):
+  - `useMultiFileAuthState` deprecated; replaced by `useSqliteAuthState` and
+    `migrateAuthState` (pass `from: source.state` and `to: destination.state`, then
+    await `destination.saveCreds()` on the destination adapter after migration).
+  - `SignalKeyStore` adds `clear()`, `list()`, and `listIds()`.
+  - `keys.transaction(work, key)` deprecated in favour of
+    `keys.transactWith({ records }, work)`.
+  - `autoConnect: false` lifecycle (`connect()`, `disconnect()`, `destroy()`,
+    `reconnect`).
+  - `sock.query()` timeouts throw `Boom` 408; duplicate waiting ID throws 409.
+  - `WHATSAPP_RUST_BRIDGE_*` env vars renamed to `BAILEYS_CORE_*`.
+- **v7.2.0** (https://baileys.wiki/migration/v7-2-0.md):
+  - `SignalDataTypeMap` adds `message-secret`.
+  - `recentMessageCache` default changed to 256 messages, no TTL.
+  - In direct chats, delivery/read/played receipts no longer overwrite
+    `messageTimestamp` in `messages.update`; read receipt times from
+    `message-receipt.update` (group and status receipts already use per-member
+    receipt events without updating message status —
+    https://baileys.wiki/migration/v7-2-0.md,
+    https://baileys.wiki/messaging/receipts.md).
+  - `requestPairingCode` now waits for server acceptance and throws on refusal.
+  - `uploadPreKeys()` default raised from 5 to 812.
+  - Node.js media uploads time out per host after 60 s without progress
+    (`mediaUploadTimeoutMs`, `0` disables).
+- **v7.2.3** (https://baileys.wiki/release-notes/v7-2-3.md):
+  - Status reactions no longer need `statusJidList`; require `key.participant` for
+    contacts' statuses.
+  - Keep-alive closes dead connections with `DisconnectReason.connectionLost` (408)
+    after `keepAliveIntervalMs + 5 s`.
+  - `fetchAgent` now applies to media downloads, history sync, and app state downloads.
+- **v7.2.4** (https://baileys.wiki/release-notes/v7-2-4.md):
+  - `useSqliteAuthState` supports `driver: 'better-sqlite3' | 'node:sqlite'` (works on
+    Node 22.13+/23.4+ and Termux).
+  - `buttonsMessage` sending is retired (`sendMessage` throws 400); use `replyButtons`
+    or `interactive` with `<native_flow name="mixed">`.
+  - Scheduled messages (`scheduledTimestamp`, `unscheduleMessage`), native
+    `stickerPack` sending/ZIP download, and username methods added.
+
+## v8 (removed from live wiki index)
+
+`migration/v8.md` is no longer listed in https://baileys.wiki/llms.txt (the existing
+mirror file is retained as an archive). Earlier notes:
 - Class-based architecture replaces the factory pattern.
 - Foundation for whatsmeow code adoption.
 - **New auth state format**: run the provided migration helper as a one-time separate

@@ -4,7 +4,7 @@
 
 > **AlbumMessageOptions**: `object`
 
-Defined in: [src/Types/Message.ts:159](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L159)
+Defined in: [baileys/src/Types/Message.ts:159](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L159)
 
 ## Type declaration
 

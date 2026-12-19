@@ -4,13 +4,13 @@
 
 > **generateProfilePicture**(`mediaUpload`, `dimensions`?): `Promise`\<\{ `img`: `Buffer`\<`ArrayBufferLike`>; }>
 
-Defined in: [src/Utils/messages-media.ts:176](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L176)
+Defined in: [baileys/src/Utils/messages-media.ts:176](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L176)
 
 ## Parameters
 
 ### mediaUpload
 
-[`WAMediaUpload`](/api-reference/type-aliases/WAMediaUpload)
+[`WAMediaUpload`](https://baileys.wiki/api-reference/type-aliases/WAMediaUpload)
 
 ### dimensions?
 

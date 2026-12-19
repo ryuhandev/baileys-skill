@@ -6,7 +6,7 @@
 
 **A high-accuracy, source-grounded Baileys knowledge base for AI coding agents.**
 
-Built from all **1,040 pages** of the official [baileys.wiki](https://baileys.wiki) documentation: every guide, every function, every type, every protobuf message. Zero hallucinated APIs.
+Built from the **525 live pages** of the official [baileys.wiki](https://baileys.wiki) documentation (55 guides/release notes and 470 API reference pages), plus **594 archived pages** retained from the earlier snapshot (593 protobuf reference pages and `migration_v8.md`). Zero hallucinated APIs.
 
 [![Stars](https://img.shields.io/github/stars/ryuhandev/baileys-skill?style=flat-square&color=2b3af6)](https://github.com/ryuhandev/baileys-skill/stargazers)
 [![Forks](https://img.shields.io/github/forks/ryuhandev/baileys-skill?style=flat-square&color=2b3af6)](https://github.com/ryuhandev/baileys-skill/network/members)
@@ -30,7 +30,7 @@ This repository fixes that. It is a **skill / knowledge pack** you drop next to 
 - write and modify Baileys bots using the **current v7.x API only**
 - debug connection, session, and delivery problems from real `DisconnectReason` semantics
 - understand the full event map, message structures, JIDs, media lifecycle, groups, newsletters, history sync, USync, and app state
-- refuse to invent APIs, since every symbol is verifiable against the mirrored official reference
+- avoid inventing APIs by checking the mirrored official reference indexes first, and checking the official guides and versioned package or source when a symbol is not listed in an index
 
 Everything is traceable: each knowledge file cites its source URLs, and the complete generated API reference is mirrored verbatim inside the repo.
 
@@ -42,12 +42,12 @@ Everything is traceable: each knowledge file cites its source URLs, and the comp
 | --- | --- |
 | `SKILL.md` | Entry point that teaches an agent how to navigate the pack, resolve conflicts, and avoid hallucinations |
 | `knowledge/` | 20 curated, cross-referenced subsystem files (auth, socket, events, JIDs, messaging, media, groups, newsletters, history sync, USync, calls, errors, migration, and more) |
-| `api/` | Verbatim mirror of the official TypeDoc reference: 178 functions, 144 type aliases, 15 interfaces, 12 enums, 9 classes, 59 variables, plus the complete 593-page protobuf reference |
+| `api/` | Verbatim mirror of the official TypeDoc reference: 196 functions, 166 type aliases, 20 interfaces, 12 enums, 11 classes, 64 variables, plus `overview.md` and an archived 593-page protobuf reference |
 | `patterns/` | Copy-paste-grade architectural patterns: persistent auth, pairing code login, reconnect handling, command routers, media pipelines, group management, error handling |
 | `mistakes/` | 38 documented common mistakes, each grounded in an official doc page |
 | `references/` | Verbatim mirrors of every official guide page, the full URL inventory, and the source-of-truth policy |
 
-Every category has an `INDEX.md`, so an agent can enumerate the entire exported API surface. If a symbol is not in the index, it does not exist in current Baileys.
+Every category has an `INDEX.md` covering the published reference surface. If a symbol is not in an index, check the official guides and the versioned package or source before treating it as undocumented or unverified.
 
 <br clear="right">
 
@@ -66,18 +66,19 @@ baileys-skill/
 │   ├── privacy.md               ├── presence.md      ├── migration.md
 │   ├── broadcasts-stories.md    └── newsletters.md
 ├── api/                         # verbatim official API reference mirror
-│   ├── functions/    (178 + INDEX)
-│   ├── type-aliases/ (144 + INDEX)
-│   ├── interfaces/   (15  + INDEX)
+│   ├── overview.md
+│   ├── functions/    (196 + INDEX)
+│   ├── type-aliases/ (166 + INDEX)
+│   ├── interfaces/   (20  + INDEX)
 │   ├── enumerations/ (12  + INDEX)
-│   ├── classes/      (9   + INDEX)
-│   ├── variables/    (59  + INDEX)
-│   └── proto/        (593 + INDEX)
+│   ├── classes/      (11  + INDEX)
+│   ├── variables/    (64  + INDEX)
+│   └── proto/        (593 archived + INDEX)
 ├── patterns/                    # working code patterns (v7 API only)
 ├── mistakes/common-mistakes.md  # grounded anti-pattern database
 └── references/
     ├── sources.md               # traceability map + recorded doc conflicts
-    ├── llms-inventory-urls.txt  # all 1,040 processed URLs
+    ├── llms-inventory-urls.txt  # 525 live URLs from current llms.txt
     └── guides/                  # verbatim official guide mirrors
 ```
 
@@ -200,7 +201,7 @@ git clone https://github.com/ryuhandev/baileys-skill.git .agents/skills/baileys
 ```text
 Before writing any Baileys code, read .agents/skills/baileys/SKILL.md.
 Look up exact signatures in .agents/skills/baileys/api/<category>/<Name>.md.
-If a symbol is not present in the api/ indexes, it does not exist. Do not invent it.
+The api/ indexes cover the published reference. If a symbol is missing from an index, check the official guides and the versioned package or source before calling it undocumented or unverified.
 ```
 
 ### Cursor / Windsurf
@@ -234,14 +235,13 @@ cd path/to/baileys-skill && git pull
 
 | Source category | Pages | Status |
 | --- | ---: | :--- |
-| Guides (auth, concepts, messaging, features, advanced, migration) | 29 | processed and mirrored |
-| API reference (functions, types, interfaces, enums, classes, variables) | 418 | processed and mirrored |
-| Protobuf reference (`proto` namespace) | 593 | processed and mirrored |
-| **Total from `llms.txt`** | **1,040** | **100 percent, audit-verified** |
+| Guides (auth, concepts, messaging, features, advanced, calls, release notes, migration, community) | 55 | live, mirrored verbatim |
+| API reference (`overview.md`, functions, types, interfaces, enums, classes, variables) | 470 | live, mirrored verbatim |
+| **Live total from current `llms.txt` / `_llms/en/api-reference.txt`** | **525** | **mirrored verbatim** |
+| Protobuf reference (`api/proto/**`) | 593 | archived (removed from live index) |
+| Migration v8 guide (`references/guides/migration_v8.md`) | 1 | archived (removed from live index) |
 
-The completeness audit script confirmed every URL from the official
-[`llms.txt`](https://baileys.wiki/llms.txt) index maps to a file in this repository,
-with zero missing entries.
+The live URL inventory in `references/llms-inventory-urls.txt` lists the 525 current pages from [`llms.txt`](https://baileys.wiki/llms.txt) and [`_llms/en/api-reference.txt`](https://baileys.wiki/_llms/en/api-reference.txt). The 594 pages removed from the live index remain on disk as an archive.
 
 ## Accuracy Policy
 

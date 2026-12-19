@@ -1,7 +1,9 @@
 # DICT_VERSION
 
-> Variable DICT_VERSION in the Baileys API.
+> WABinary dictionary version (WAWapDict), from protococktail.
 
-> `const` **DICT\_VERSION**: `3` = `3`
+> `const` **DICT\_VERSION**: `3` = `dictVersion`
 
-Defined in: [src/Defaults/index.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L32)
+Defined in: [baileys/src/Defaults/index.ts:34](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L34)
+
+WABinary dictionary version (WAWapDict), from protococktail.

@@ -4,7 +4,7 @@
 
 > **getAggregateResponsesInEventMessage**(`msg`, `meId`?): `ResponseAggregation`\[]
 
-Defined in: [src/Utils/messages.ts:992](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L992)
+Defined in: [baileys/src/Utils/messages.ts:992](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L992)
 
 Aggregates all event responses in an event message.
 
@@ -12,7 +12,7 @@ Aggregates all event responses in an event message.
 
 ### msg
 
-`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"eventResponses"`>
+`Pick`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage), `"eventResponses"`>
 
 the event creation message
 

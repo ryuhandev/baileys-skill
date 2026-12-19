@@ -2,6 +2,6 @@
 
 > Type Alias WASocket in the Baileys API.
 
-> **WASocket**: `ReturnType`\<*typeof* [`makeWASocket`](/api-reference/functions/makeWASocket)>
+> **WASocket**: `ReturnType`\<*typeof* [`makeWASocket`](https://baileys.wiki/api-reference/functions/makeWASocket)>
 
-Defined in: [src/index.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/index.ts#L11)
+Defined in: [baileys/src/index.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/index.ts#L11)

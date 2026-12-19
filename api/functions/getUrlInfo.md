@@ -2,9 +2,9 @@
 
 > Given a piece of text, checks for any URL present, generates link preview for the same and returns it
 
-> **getUrlInfo**(`text`, `opts`): `Promise`\<`undefined` | [`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo)>
+> **getUrlInfo**(`text`, `opts`): `Promise`\<`undefined` | [`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo)>
 
-Defined in: [src/Utils/link-preview.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/link-preview.ts#L33)
+Defined in: [baileys/src/Utils/link-preview.ts:441](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/link-preview.ts#L441)
 
 Given a piece of text, checks for any URL present, generates link preview for the same and returns it
 Return undefined if the fetch failed or no URL was found
@@ -19,10 +19,10 @@ first matched URL in text
 
 ### opts
 
-[`URLGenerationOptions`](/api-reference/type-aliases/URLGenerationOptions) = `...`
+[`URLGenerationOptions`](https://baileys.wiki/api-reference/type-aliases/URLGenerationOptions) = `...`
 
 ## Returns
 
-`Promise`\<`undefined` | [`WAUrlInfo`](/api-reference/interfaces/WAUrlInfo)>
+`Promise`\<`undefined` | [`WAUrlInfo`](https://baileys.wiki/api-reference/interfaces/WAUrlInfo)>
 
 the URL info required to generate link preview

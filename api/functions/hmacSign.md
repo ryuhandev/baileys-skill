@@ -4,7 +4,7 @@
 
 > **hmacSign**(`buffer`, `key`, `variant`): `NonSharedBuffer`
 
-Defined in: [src/Utils/crypto.ts:110](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L110)
+Defined in: [baileys/src/Utils/crypto.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L111)
 
 ## Parameters
 

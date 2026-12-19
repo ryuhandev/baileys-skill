@@ -4,4 +4,4 @@
 
 > `const` **DEFAULT\_ORIGIN**: `"https://web.whatsapp.com"` = `'https://web.whatsapp.com'`
 
-Defined in: [src/Defaults/index.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L11)
+Defined in: [baileys/src/Defaults/index.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L12)

@@ -4,4 +4,4 @@
 
 > **BinaryNodeCodingOptions**: *typeof* `constants`
 
-Defined in: [src/WABinary/types.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/types.ts#L17)
+Defined in: [baileys/src/WABinary/types.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L17)

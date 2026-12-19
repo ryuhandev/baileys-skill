@@ -2,9 +2,9 @@
 
 > Normalizes ephemeral, view once messages to regular message content
 
-> **normalizeMessageContent**(`content`): `undefined` | [`IMessage`](/proto-reference/interfaces/IMessage)
+> **normalizeMessageContent**(`content`): `undefined` | `IMessage`
 
-Defined in: [src/Utils/messages.ts:788](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L788)
+Defined in: [baileys/src/Utils/messages.ts:788](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L788)
 
 Normalizes ephemeral, view once messages to regular message content
 Eg. image messages in ephemeral messages, in view once messages etc.
@@ -13,8 +13,8 @@ Eg. image messages in ephemeral messages, in view once messages etc.
 
 ### content
 
-`undefined` | `null` | [`IMessage`](/proto-reference/interfaces/IMessage)
+`undefined` | `null` | `IMessage`
 
 ## Returns
 
-`undefined` | [`IMessage`](/proto-reference/interfaces/IMessage)
+`undefined` | `IMessage`

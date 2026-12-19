@@ -2,10 +2,10 @@
 
 > Function initAuthCreds in the Baileys API.
 
-> **initAuthCreds**(): [`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)
+> **initAuthCreds**(): [`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)
 
-Defined in: [src/Utils/auth-utils.ts:360](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/auth-utils.ts#L360)
+Defined in: [baileys/src/Utils/auth-utils.ts:518](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L518)
 
 ## Returns
 
-[`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)
+[`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)

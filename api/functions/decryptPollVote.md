@@ -2,9 +2,9 @@
 
 > Decrypt a poll vote
 
-> **decryptPollVote**(`vote`, `ctx`): [`PollVoteMessage`](/proto-reference/Message/classes/PollVoteMessage)
+> **decryptPollVote**(`vote`, `ctx`): `PollVoteMessage`
 
-Defined in: [src/Utils/process-message.ts:239](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/process-message.ts#L239)
+Defined in: [baileys/src/Utils/process-message.ts:289](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/process-message.ts#L289)
 
 Decrypt a poll vote
 
@@ -12,7 +12,7 @@ Decrypt a poll vote
 
 ### vote
 
-[`IPollEncValue`](/proto-reference/Message/interfaces/IPollEncValue)
+`IPollEncValue`
 
 encrypted vote
 
@@ -24,6 +24,10 @@ additional info about the poll required for decryption
 
 ## Returns
 
-[`PollVoteMessage`](/proto-reference/Message/classes/PollVoteMessage)
+`PollVoteMessage`
 
 list of SHA256 options
+
+## Note
+
+votes are decrypted on receive now; `decryptMessageAddon` also tries every LID/PN form

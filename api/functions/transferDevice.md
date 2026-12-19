@@ -4,7 +4,7 @@
 
 > **transferDevice**(`fromJid`, `toJid`): `string`
 
-Defined in: [src/WABinary/jid-utils.ts:123](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L123)
+Defined in: [baileys/src/WABinary/jid-utils.ts:123](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L123)
 
 ## Parameters
 

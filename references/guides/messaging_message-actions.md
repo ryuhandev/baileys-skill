@@ -13,9 +13,9 @@ const msg = await sock.sendMessage(jid, { text: 'hello world' })
 await sock.sendMessage(jid, { delete: msg.key })
 ```
 
-<Note>
-  To delete a message only for yourself (not for other participants), use `sock.chatModify` with the `clear` operation instead. See the [chat management](/messaging/chat-management) page for details.
-</Note>
+> [!NOTE]
+>
+> To delete a message only for yourself (not for other participants), use `sock.chatModify` with the `clear` operation instead. See the [chat management](https://baileys.wiki/messaging/chat-management.md) page for details.
 
 ## Edit a message
 
@@ -30,6 +30,8 @@ await sock.sendMessage(jid, {
     });
 ```
 
+Baileys sends the edit as a `protocolMessage` of type `MESSAGE_EDIT`. To receive edits from others, see [Edits](https://baileys.wiki/messaging/message-addons.md#edits).
+
 ## Mark messages as read
 
 Baileys requires you to mark individual message keys as read explicitly — you cannot mark an entire chat read in one call. This means you need to track the keys of unread messages yourself (for example, by storing them in your data store as they arrive).
@@ -42,6 +44,8 @@ await sock.readMessages([key])
 
 You can access the message ID from any `WAMessage` using `message.key.id`.
 
+For other receipt types and for tracking the status of your own messages, see [Receipts and read status](https://baileys.wiki/messaging/receipts.md).
+
 ## Update presence
 
 Call `sendPresenceUpdate` to broadcast your current state to a specific chat. This is how WhatsApp shows "typing…" or "recording audio…" indicators.
@@ -52,20 +56,20 @@ await sock.sendPresenceUpdate('available', jid)
 
 The `presence` argument accepts the following values from the `WAPresence` type:
 
-| Value         | Meaning                            |
-| ------------- | ---------------------------------- |
-| `available`   | You are online                     |
-| `unavailable` | You are offline                    |
-| `composing`   | You are typing a message           |
-| `recording`   | You are recording a voice note     |
-| `paused`      | You stopped typing (typing paused) |
+| Value | Meaning |
+| - | - |
+| `available` | You are online |
+| `unavailable` | You are offline |
+| `composing` | You are typing a message |
+| `recording` | You are recording a voice note |
+| `paused` | You stopped typing (typing paused) |
 
-<Warning>
-  Presence updates expire after approximately 10 seconds. If you want to keep showing "typing…" you need to send repeated updates.
-</Warning>
+> [!WARNING]
+>
+> Presence updates expire after approximately 10 seconds. If you want to keep showing "typing…" you need to send repeated updates.
 
-<Note>
-  If a desktop client is active, WhatsApp does not send push notifications to your phone. Mark your Baileys client as offline using `sock.sendPresenceUpdate('unavailable')` if you want push notifications to reach your phone while the bot is running.
-</Note>
+> [!NOTE]
+>
+> If a desktop client is active, WhatsApp does not send push notifications to your phone. Mark your Baileys client as offline using `sock.sendPresenceUpdate('unavailable')` if you want push notifications to reach your phone while the bot is running.
 
-For handling incoming calls, see [Handle WhatsApp calls](/advanced/calls).
+For handling incoming calls, see [Handle WhatsApp calls](https://baileys.wiki/advanced/calls.md).

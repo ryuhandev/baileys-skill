@@ -1,0 +1,27 @@
+# decryptMessageAddon
+
+> Decrypt an addon that uses a message secret.
+
+> **decryptMessageAddon**(`input`, `deps`): `Promise`\<[`MessageAddonResult`](https://baileys.wiki/api-reference/type-aliases/MessageAddonResult)>
+
+Defined in: [baileys/src/Utils/message-addon.ts:415](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-addon.ts#L415)
+
+Decrypt an addon that uses a message secret.
+
+Supports poll votes, encrypted reactions and comments, event responses,
+secret-encrypted event, message and poll edits, poll option additions,
+and Meta AI `msmsg` replies. Returned failures include a reason.
+
+## Parameters
+
+### input
+
+[`DecryptMessageAddonInput`](https://baileys.wiki/api-reference/interfaces/DecryptMessageAddonInput)
+
+### deps
+
+[`MessageAddonDeps`](https://baileys.wiki/api-reference/interfaces/MessageAddonDeps)
+
+## Returns
+
+`Promise`\<[`MessageAddonResult`](https://baileys.wiki/api-reference/type-aliases/MessageAddonResult)>

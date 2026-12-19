@@ -4,4 +4,4 @@
 
 > **RequestJoinAction**: `"created"` | `"revoked"` | `"rejected"`
 
-Defined in: [src/Types/GroupMetadata.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/GroupMetadata.ts#L12)
+Defined in: [baileys/src/Types/GroupMetadata.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L12)

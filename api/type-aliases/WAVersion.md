@@ -4,4 +4,4 @@
 
 > **WAVersion**: \[`number`, `number`, `number`]
 
-Defined in: [src/Types/Socket.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Socket.ts#L10)
+Defined in: [baileys/src/Types/Socket.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L11)

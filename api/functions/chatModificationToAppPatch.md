@@ -2,15 +2,15 @@
 
 > Function chatModificationToAppPatch in the Baileys API.
 
-> **chatModificationToAppPatch**(`mod`, `jid`): [`WAPatchCreate`](/api-reference/type-aliases/WAPatchCreate)
+> **chatModificationToAppPatch**(`mod`, `jid`): [`WAPatchCreate`](https://baileys.wiki/api-reference/type-aliases/WAPatchCreate)
 
-Defined in: [src/Utils/chat-utils.ts:556](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L556)
+Defined in: [baileys/src/Utils/chat-utils.ts:611](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L611)
 
 ## Parameters
 
 ### mod
 
-[`ChatModification`](/api-reference/type-aliases/ChatModification)
+[`ChatModification`](https://baileys.wiki/api-reference/type-aliases/ChatModification)
 
 ### jid
 
@@ -18,4 +18,4 @@ Defined in: [src/Utils/chat-utils.ts:556](https://github.com/WhiskeySockets/Bail
 
 ## Returns
 
-[`WAPatchCreate`](/api-reference/type-aliases/WAPatchCreate)
+[`WAPatchCreate`](https://baileys.wiki/api-reference/type-aliases/WAPatchCreate)

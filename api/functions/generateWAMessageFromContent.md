@@ -2,9 +2,9 @@
 
 > Function generateWAMessageFromContent in the Baileys API.
 
-> **generateWAMessageFromContent**(`jid`, `message`, `options`): [`WAMessage`](/api-reference/type-aliases/WAMessage)
+> **generateWAMessageFromContent**(`jid`, `message`, `options`): [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
-Defined in: [src/Utils/messages.ts:682](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L682)
+Defined in: [baileys/src/Utils/messages.ts:682](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L682)
 
 ## Parameters
 
@@ -14,12 +14,12 @@ Defined in: [src/Utils/messages.ts:682](https://github.com/WhiskeySockets/Bailey
 
 ### message
 
-[`IMessage`](/proto-reference/interfaces/IMessage)
+`IMessage`
 
 ### options
 
-[`MessageGenerationOptionsFromContent`](/api-reference/type-aliases/MessageGenerationOptionsFromContent)
+[`MessageGenerationOptionsFromContent`](https://baileys.wiki/api-reference/type-aliases/MessageGenerationOptionsFromContent)
 
 ## Returns
 
-[`WAMessage`](/api-reference/type-aliases/WAMessage)
+[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)

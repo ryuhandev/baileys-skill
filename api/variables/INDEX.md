@@ -12,12 +12,12 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [CALL_VIDEO_PREFIX](./CALL_VIDEO_PREFIX.md) | Variable CALL_VIDEO_PREFIX in the Baileys API. |
 | [Curve](./Curve.md) | Variable Curve in the Baileys API. |
 | [DECRYPTION_RETRY_CONFIG](./DECRYPTION_RETRY_CONFIG.md) | Variable DECRYPTION_RETRY_CONFIG in the Baileys API. |
-| [DEFAULT_CACHE_TTLS](./DEFAULT_CACHE_TTLS.md) | Variable DEFAULT_CACHE_TTLS in the Baileys API. |
-| [DEFAULT_CONNECTION_CONFIG](./DEFAULT_CONNECTION_CONFIG.md) | Variable DEFAULT_CONNECTION_CONFIG in the Baileys API. |
-| [DEFAULT_ORIGIN](./DEFAULT_ORIGIN.md) | Variable DEFAULT_ORIGIN in the Baileys API. |
 | [DEF_CALLBACK_PREFIX](./DEF_CALLBACK_PREFIX.md) | Variable DEF_CALLBACK_PREFIX in the Baileys API. |
 | [DEF_MEDIA_HOST](./DEF_MEDIA_HOST.md) | Variable DEF_MEDIA_HOST in the Baileys API. |
 | [DEF_TAG_PREFIX](./DEF_TAG_PREFIX.md) | Variable DEF_TAG_PREFIX in the Baileys API. |
+| [DEFAULT_CACHE_TTLS](./DEFAULT_CACHE_TTLS.md) | Variable DEFAULT_CACHE_TTLS in the Baileys API. |
+| [DEFAULT_CONNECTION_CONFIG](./DEFAULT_CONNECTION_CONFIG.md) | Variable DEFAULT_CONNECTION_CONFIG in the Baileys API. |
+| [DEFAULT_ORIGIN](./DEFAULT_ORIGIN.md) | Variable DEFAULT_ORIGIN in the Baileys API. |
 | [DICT_VERSION](./DICT_VERSION.md) | Variable DICT_VERSION in the Baileys API. |
 | [FLAG_BYTE](./FLAG_BYTE.md) | Variable FLAG_BYTE in the Baileys API. |
 | [FLAG_EVENT](./FLAG_EVENT.md) | Variable FLAG_EVENT in the Baileys API. |
@@ -32,34 +32,39 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [MEDIA_HKDF_KEY_MAPPING](./MEDIA_HKDF_KEY_MAPPING.md) | Variable MEDIA_HKDF_KEY_MAPPING in the Baileys API. |
 | [MEDIA_KEYS](./MEDIA_KEYS.md) | Variable MEDIA_KEYS in the Baileys API. |
 | [MEDIA_PATH_MAP](./MEDIA_PATH_MAP.md) | Variable MEDIA_PATH_MAP in the Baileys API. |
+| [MESSAGE_EDIT_WINDOW_SECONDS](./MESSAGE_EDIT_WINDOW_SECONDS.md) | Default `message_edit_window_duration_seconds` WA AB prop |
+| [messageSecretCrypto](./messageSecretCrypto.md) | Variable messageSecretCrypto in the Baileys API. |
 | [META_AI_JID](./META_AI_JID.md) | Variable META_AI_JID in the Baileys API. |
 | [MIN_PREKEY_COUNT](./MIN_PREKEY_COUNT.md) | Variable MIN_PREKEY_COUNT in the Baileys API. |
 | [MISSING_KEYS_ERROR_TEXT](./MISSING_KEYS_ERROR_TEXT.md) | Variable MISSING_KEYS_ERROR_TEXT in the Baileys API. |
 | [NACK_REASONS](./NACK_REASONS.md) | NACK reason codes we send to the server (client → server) |
+| [NO_MESSAGE_FOUND_ERROR_TEXT](./NO_MESSAGE_FOUND_ERROR_TEXT.md) | Variable NO_MESSAGE_FOUND_ERROR_TEXT in the Baileys API. |
+| [nodeMessageSecretCrypto](./nodeMessageSecretCrypto.md) | Pure node:crypto implementation, used when the bridge lacks the WASM functions |
 | [NOISE_MODE](./NOISE_MODE.md) | Variable NOISE_MODE in the Baileys API. |
 | [NOISE_WA_HEADER](./NOISE_WA_HEADER.md) | Variable NOISE_WA_HEADER in the Baileys API. |
-| [NO_MESSAGE_FOUND_ERROR_TEXT](./NO_MESSAGE_FOUND_ERROR_TEXT.md) | Variable NO_MESSAGE_FOUND_ERROR_TEXT in the Baileys API. |
 | [OFFICIAL_BIZ_JID](./OFFICIAL_BIZ_JID.md) | Variable OFFICIAL_BIZ_JID in the Baileys API. |
 | [PHONE_CONNECTION_CB](./PHONE_CONNECTION_CB.md) | Variable PHONE_CONNECTION_CB in the Baileys API. |
 | [PLACEHOLDER_MAX_AGE_SECONDS](./PLACEHOLDER_MAX_AGE_SECONDS.md) | WA Web enforces a 14-day maximum age for placeholder resend requests |
 | [PROCESSABLE_HISTORY_TYPES](./PROCESSABLE_HISTORY_TYPES.md) | Variable PROCESSABLE_HISTORY_TYPES in the Baileys API. |
 | [PSA_WID](./PSA_WID.md) | Variable PSA_WID in the Baileys API. |
+| [S_WHATSAPP_NET](./S_WHATSAPP_NET.md) | Variable S_WHATSAPP_NET in the Baileys API. |
+| [SECRET_ENC_TYPE](./SECRET_ENC_TYPE.md) | `SecretEncryptedMessage.SecretEncType` (WAWebProtobufsE2E); 4 and 5 are newer than the bundled proto |
 | [SERVER_ERROR_CODES](./SERVER_ERROR_CODES.md) | Server-side error codes returned in ack stanzas (server → client) that we |
 | [SERVER_JID](./SERVER_JID.md) | Variable SERVER_JID in the Baileys API. |
 | [STATUS_EXPIRY_SECONDS](./STATUS_EXPIRY_SECONDS.md) | Status messages older than 24 hours are considered expired |
 | [STORIES_JID](./STORIES_JID.md) | Variable STORIES_JID in the Baileys API. |
-| [S_WHATSAPP_NET](./S_WHATSAPP_NET.md) | Variable S_WHATSAPP_NET in the Baileys API. |
 | [TimeMs](./TimeMs.md) | Variable TimeMs in the Baileys API. |
 | [UNAUTHORIZED_CODES](./UNAUTHORIZED_CODES.md) | Variable UNAUTHORIZED_CODES in the Baileys API. |
 | [UPLOAD_TIMEOUT](./UPLOAD_TIMEOUT.md) | Variable UPLOAD_TIMEOUT in the Baileys API. |
 | [URL_REGEX](./URL_REGEX.md) | Variable URL_REGEX in the Baileys API. |
-| [WAMessageStatus](./WAMessageStatus.md) | Variable WAMessageStatus in the Baileys API. |
-| [WAMessageStubType](./WAMessageStubType.md) | Variable WAMessageStubType in the Baileys API. |
 | [WA_ADV_ACCOUNT_SIG_PREFIX](./WA_ADV_ACCOUNT_SIG_PREFIX.md) | Variable WA_ADV_ACCOUNT_SIG_PREFIX in the Baileys API. |
 | [WA_ADV_DEVICE_SIG_PREFIX](./WA_ADV_DEVICE_SIG_PREFIX.md) | Variable WA_ADV_DEVICE_SIG_PREFIX in the Baileys API. |
 | [WA_ADV_HOSTED_ACCOUNT_SIG_PREFIX](./WA_ADV_HOSTED_ACCOUNT_SIG_PREFIX.md) | Variable WA_ADV_HOSTED_ACCOUNT_SIG_PREFIX in the Baileys API. |
 | [WA_ADV_HOSTED_DEVICE_SIG_PREFIX](./WA_ADV_HOSTED_DEVICE_SIG_PREFIX.md) | Variable WA_ADV_HOSTED_DEVICE_SIG_PREFIX in the Baileys API. |
 | [WA_CERT_DETAILS](./WA_CERT_DETAILS.md) | Variable WA_CERT_DETAILS in the Baileys API. |
 | [WA_DEFAULT_EPHEMERAL](./WA_DEFAULT_EPHEMERAL.md) | Variable WA_DEFAULT_EPHEMERAL in the Baileys API. |
+| [WAMessageStatus](./WAMessageStatus.md) | Variable WAMessageStatus in the Baileys API. |
+| [WAMessageStubType](./WAMessageStubType.md) | Variable WAMessageStubType in the Baileys API. |
+| [wasmMessageSecretCrypto](./wasmMessageSecretCrypto.md) | The Rust implementation, or undefined when the installed bridge predates it |
 | [WEB_EVENTS](./WEB_EVENTS.md) | Variable WEB_EVENTS in the Baileys API. |
 | [WEB_GLOBALS](./WEB_GLOBALS.md) | Variable WEB_GLOBALS in the Baileys API. |

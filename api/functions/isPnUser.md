@@ -4,7 +4,7 @@
 
 > **isPnUser**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:93](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L93)
+Defined in: [baileys/src/WABinary/jid-utils.ts:93](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L93)
 
 is the jid a PN user
 

@@ -4,7 +4,7 @@
 
 > **DisappearingModeData**: `object`
 
-Defined in: [src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L4)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L4)
 
 ## Type declaration
 

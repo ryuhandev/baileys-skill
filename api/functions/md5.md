@@ -1,0 +1,17 @@
+# md5
+
+> Function md5 in the Baileys API.
+
+> **md5**(`buffer`): `Uint8Array`
+
+Defined in: [packages/core/src/crypto.rs:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/core/src/crypto.rs#L10)
+
+## Parameters
+
+### buffer
+
+`Uint8Array`
+
+## Returns
+
+`Uint8Array`

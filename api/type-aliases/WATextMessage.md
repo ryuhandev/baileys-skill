@@ -2,6 +2,6 @@
 
 > Type Alias WATextMessage in the Baileys API.
 
-> **WATextMessage**: [`IExtendedTextMessage`](/proto-reference/Message/interfaces/IExtendedTextMessage)
+> **WATextMessage**: `proto.Message.IExtendedTextMessage`
 
-Defined in: [src/Types/Message.ts:29](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L29)
+Defined in: [baileys/src/Types/Message.ts:29](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L29)

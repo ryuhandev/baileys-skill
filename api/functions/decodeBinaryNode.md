@@ -2,9 +2,9 @@
 
 > Function decodeBinaryNode in the Baileys API.
 
-> **decodeBinaryNode**(`buff`): `Promise`\<[`BinaryNode`](/api-reference/type-aliases/BinaryNode)>
+> **decodeBinaryNode**(`buff`): `Promise`\<[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)>
 
-Defined in: [src/WABinary/decode.ts:305](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/decode.ts#L305)
+Defined in: [baileys/src/WABinary/decode.ts:305](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L305)
 
 ## Parameters
 
@@ -14,4 +14,4 @@ Defined in: [src/WABinary/decode.ts:305](https://github.com/WhiskeySockets/Baile
 
 ## Returns
 
-`Promise`\<[`BinaryNode`](/api-reference/type-aliases/BinaryNode)>
+`Promise`\<[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)>

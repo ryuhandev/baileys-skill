@@ -4,7 +4,7 @@
 
 > **isJidNewsletter**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:103](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L103)
+Defined in: [baileys/src/WABinary/jid-utils.ts:103](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L103)
 
 is the jid a newsletter
 

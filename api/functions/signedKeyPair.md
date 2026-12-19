@@ -4,13 +4,13 @@
 
 > **signedKeyPair**(`identityKeyPair`, `keyId`): `object`
 
-Defined in: [src/Utils/crypto.ts:38](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L38)
+Defined in: [baileys/src/Utils/crypto.ts:39](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L39)
 
 ## Parameters
 
 ### identityKeyPair
 
-[`KeyPair`](/api-reference/type-aliases/KeyPair)
+[`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### keyId
 
@@ -26,8 +26,8 @@ Defined in: [src/Utils/crypto.ts:38](https://github.com/WhiskeySockets/Baileys/b
 
 ### keyPair
 
-> **keyPair**: [`KeyPair`](/api-reference/type-aliases/KeyPair) = `preKey`
+> **keyPair**: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair) = `preKey`
 
 ### signature
 
-> **signature**: `Uint8Array`\<`ArrayBufferLike`>
+> **signature**: `Buffer`\<`ArrayBuffer`>

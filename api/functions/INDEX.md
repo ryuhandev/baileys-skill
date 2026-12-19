@@ -9,19 +9,21 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [aesDecryptCTR](./aesDecryptCTR.md) | Function aesDecryptCTR in the Baileys API. |
 | [aesDecryptGCM](./aesDecryptGCM.md) | decrypt AES 256 GCM; |
 | [aesDecryptWithIV](./aesDecryptWithIV.md) | decrypt AES 256 CBC |
-| [aesEncrypWithIV](./aesEncrypWithIV.md) | Function aesEncrypWithIV in the Baileys API. |
 | [aesEncrypt](./aesEncrypt.md) | Function aesEncrypt in the Baileys API. |
 | [aesEncryptCTR](./aesEncryptCTR.md) | Function aesEncryptCTR in the Baileys API. |
 | [aesEncryptGCM](./aesEncryptGCM.md) | encrypt AES 256 GCM; |
+| [aesEncrypWithIV](./aesEncrypWithIV.md) | Function aesEncrypWithIV in the Baileys API. |
 | [aggregateMessageKeysNotFromMe](./aggregateMessageKeysNotFromMe.md) | Given a list of message keys, aggregates them by chat & sender. |
 | [areJidsSameUser](./areJidsSameUser.md) | is the jid a user |
-| [assertMeId](./assertMeId.md) | Returns the authenticated user's JID, or throws a Boom-401 if creds are not yet authenticated. |
 | [assertMediaContent](./assertMediaContent.md) | Checks whether the given message is a media message; if it is returns the inner content |
+| [assertMeId](./assertMeId.md) | Returns the authenticated user's JID, or throws a Boom-401 if creds are not yet authenticated. |
 | [assertNodeErrorFree](./assertNodeErrorFree.md) | Function assertNodeErrorFree in the Baileys API. |
+| [assertPublicHttpUrl](./assertPublicHttpUrl.md) | Throws unless `url` is http(s) and every address its host resolves to is public. |
 | [binaryNodeToString](./binaryNodeToString.md) | Function binaryNodeToString in the Baileys API. |
 | [bindWaitForConnectionUpdate](./bindWaitForConnectionUpdate.md) | Function bindWaitForConnectionUpdate in the Baileys API. |
 | [bindWaitForEvent](./bindWaitForEvent.md) | Function bindWaitForEvent in the Baileys API. |
 | [buildAckStanza](./buildAckStanza.md) | Builds an ACK stanza for a received node. |
+| [buildAddonJidCandidates](./buildAddonJidCandidates.md) | JID pairs to try, in WA Web's order (`WAWebAddonEncryption.decryptAddOn`): |
 | [buildPairingQRData](./buildPairingQRData.md) | Function buildPairingQRData in the Baileys API. |
 | [bytesToCrockford](./bytesToCrockford.md) | Function bytesToCrockford in the Baileys API. |
 | [chatModificationToAppPatch](./chatModificationToAppPatch.md) | Function chatModificationToAppPatch in the Baileys API. |
@@ -40,8 +42,10 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [decompressingIfRequired](./decompressingIfRequired.md) | Function decompressingIfRequired in the Baileys API. |
 | [decryptEventResponse](./decryptEventResponse.md) | Decrypt an event response |
 | [decryptMediaRetryData](./decryptMediaRetryData.md) | Function decryptMediaRetryData in the Baileys API. |
+| [decryptMessageAddon](./decryptMessageAddon.md) | Decrypt an addon that uses a message secret. |
 | [decryptMessageNode](./decryptMessageNode.md) | Function decryptMessageNode in the Baileys API. |
 | [decryptPollVote](./decryptPollVote.md) | Decrypt a poll vote |
+| [defaultReconnectPolicy](./defaultReconnectPolicy.md) | The reconnect policy sockets created with `autoConnect: false` use by default. |
 | [delay](./delay.md) | Function delay in the Baileys API. |
 | [delayCancellable](./delayCancellable.md) | Function delayCancellable in the Baileys API. |
 | [derivePairingCodeKey](./derivePairingCodeKey.md) | Function derivePairingCodeKey in the Baileys API. |
@@ -60,8 +64,8 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [encodeSyncdPatch](./encodeSyncdPatch.md) | Function encodeSyncdPatch in the Baileys API. |
 | [encodeWAM](./encodeWAM.md) | Function encodeWAM in the Baileys API. |
 | [encodeWAMessage](./encodeWAMessage.md) | Function encodeWAMessage in the Baileys API. |
-| [encryptMediaRetryRequest](./encryptMediaRetryRequest.md) | Generate a binary node that will request the phone to re-upload the media & return the newly uploaded URL |
 | [encryptedStream](./encryptedStream.md) | Function encryptedStream in the Baileys API. |
+| [encryptMediaRetryRequest](./encryptMediaRetryRequest.md) | Generate a binary node that will request the phone to re-upload the media & return the newly uploaded URL |
 | [ensureLTHashStateVersion](./ensureLTHashStateVersion.md) | Function ensureLTHashStateVersion in the Baileys API. |
 | [extensionForMediaMessage](./extensionForMediaMessage.md) | Function extensionForMediaMessage in the Baileys API. |
 | [extractAddressingContext](./extractAddressingContext.md) | Function extractAddressingContext in the Baileys API. |
@@ -96,9 +100,9 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [getAudioWaveform](./getAudioWaveform.md) | referenced from and modifying https://github.com/wppconnect-team/wa-js/blob/main/src/chat/functions/prepareAudioWaveform.ts |
 | [getBinaryNodeChild](./getBinaryNodeChild.md) | Function getBinaryNodeChild in the Baileys API. |
 | [getBinaryNodeChildBuffer](./getBinaryNodeChildBuffer.md) | Function getBinaryNodeChildBuffer in the Baileys API. |
+| [getBinaryNodeChildren](./getBinaryNodeChildren.md) | Function getBinaryNodeChildren in the Baileys API. |
 | [getBinaryNodeChildString](./getBinaryNodeChildString.md) | Function getBinaryNodeChildString in the Baileys API. |
 | [getBinaryNodeChildUInt](./getBinaryNodeChildUInt.md) | Function getBinaryNodeChildUInt in the Baileys API. |
-| [getBinaryNodeChildren](./getBinaryNodeChildren.md) | Function getBinaryNodeChildren in the Baileys API. |
 | [getBinaryNodeMessages](./getBinaryNodeMessages.md) | Function getBinaryNodeMessages in the Baileys API. |
 | [getCallStatusFromNode](./getCallStatusFromNode.md) | Function getCallStatusFromNode in the Baileys API. |
 | [getChatId](./getChatId.md) | Get the ID of the chat from the given key. |
@@ -113,6 +117,9 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [getHttpStream](./getHttpStream.md) | Function getHttpStream in the Baileys API. |
 | [getKeyAuthor](./getKeyAuthor.md) | Function getKeyAuthor in the Baileys API. |
 | [getMediaKeys](./getMediaKeys.md) | generates all the keys required to encrypt/decrypt & sign a media message |
+| [getMessageAddonEnvelope](./getMessageAddonEnvelope.md) | Find the addon in a message, if it has one. Unknown `secretEncType` values return undefined |
+| [getMessageAddonKind](./getMessageAddonKind.md) | `undefined` \| `null` \| `IMessage` |
+| [getMessageSecret](./getMessageSecret.md) | `messageContextInfo.messageSecret` of a stored message, looking through futureproof wrappers |
 | [getNextPreKeys](./getNextPreKeys.md) | get the next N keys for upload or processing |
 | [getNextPreKeysNode](./getNextPreKeysNode.md) | Function getNextPreKeysNode in the Baileys API. |
 | [getPlatformId](./getPlatformId.md) | Function getPlatformId in the Baileys API. |
@@ -127,6 +134,7 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [getWAUploadToServer](./getWAUploadToServer.md) | Function getWAUploadToServer in the Baileys API. |
 | [handleIdentityChange](./handleIdentityChange.md) | Function handleIdentityChange in the Baileys API. |
 | [hasNonNullishProperty](./hasNonNullishProperty.md) | Function hasNonNullishProperty in the Baileys API. |
+| [hkdf](./hkdf.md) | `Uint8Array` |
 | [hkdfInfoKey](./hkdfInfoKey.md) | Function hkdfInfoKey in the Baileys API. |
 | [hmacSign](./hmacSign.md) | Function hmacSign in the Baileys API. |
 | [initAuthCreds](./initAuthCreds.md) | Function initAuthCreds in the Baileys API. |
@@ -145,15 +153,19 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [isRealMessage](./isRealMessage.md) | Function isRealMessage in the Baileys API. |
 | [isStringNullOrEmpty](./isStringNullOrEmpty.md) | Function isStringNullOrEmpty in the Baileys API. |
 | [isWABusinessPlatform](./isWABusinessPlatform.md) | Is the given platform WA business |
+| [isWhatsAppMediaHost](./isWhatsAppMediaHost.md) | Whether a host may serve WhatsApp media. Only WhatsApp's own domain is accepted. |
 | [jidDecode](./jidDecode.md) | Function jidDecode in the Baileys API. |
 | [jidEncode](./jidEncode.md) | Function jidEncode in the Baileys API. |
 | [jidNormalizedUser](./jidNormalizedUser.md) | Function jidNormalizedUser in the Baileys API. |
+| [makeAddonParentLookup](./makeAddonParentLookup.md) | Adapt the socket's `getMessage` config hook to `MessageAddonDeps.getParent` |
 | [makeCacheableSignalKeyStore](./makeCacheableSignalKeyStore.md) | Adds caching capability to a SignalKeyStore |
 | [makeEventBuffer](./makeEventBuffer.md) | The event buffer logically consolidates different events into a single event |
 | [makeLtHashGenerator](./makeLtHashGenerator.md) | Function makeLtHashGenerator in the Baileys API. |
 | [makeNoiseHandler](./makeNoiseHandler.md) | Function makeNoiseHandler in the Baileys API. |
 | [makeWASocket](./makeWASocket.md) | Function makeWASocket in the Baileys API. |
+| [md5](./md5.md) | `Uint8Array` |
 | [mediaMessageSHA256B64](./mediaMessageSHA256B64.md) | gets the SHA256 of the given media message |
+| [migrateAuthState](./migrateAuthState.md) | Copy Signal records to the destination and credentials in memory only. |
 | [newLTHashState](./newLTHashState.md) | Function newLTHashState in the Baileys API. |
 | [normalizeMessageContent](./normalizeMessageContent.md) | Normalizes ephemeral, view once messages to regular message content |
 | [parseAndInjectE2ESessions](./parseAndInjectE2ESessions.md) | Function parseAndInjectE2ESessions in the Baileys API. |
@@ -163,22 +175,28 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 | [processSyncAction](./processSyncAction.md) | Function processSyncAction in the Baileys API. |
 | [promiseTimeout](./promiseTimeout.md) | Function promiseTimeout in the Baileys API. |
 | [reduceBinaryNodeToDictionary](./reduceBinaryNodeToDictionary.md) | Function reduceBinaryNodeToDictionary in the Baileys API. |
+| [runDetached](./runDetached.md) | Schedule an async function on the microtask queue. |
 | [sha256](./sha256.md) | Function sha256 in the Baileys API. |
 | [shouldIncrementChatUnread](./shouldIncrementChatUnread.md) | Function shouldIncrementChatUnread in the Baileys API. |
 | [signedKeyPair](./signedKeyPair.md) | Function signedKeyPair in the Baileys API. |
+| [testOnly_ivForCounter](./testOnly_ivForCounter.md) | Retained for consumers of the existing test helper export. |
 | [toBuffer](./toBuffer.md) | Function toBuffer in the Baileys API. |
+| [toMessageSecretBytes](./toMessageSecretBytes.md) | `undefined` \| `Uint8Array`\<`ArrayBufferLike`> |
 | [toNumber](./toNumber.md) | Function toNumber in the Baileys API. |
 | [toReadable](./toReadable.md) | Function toReadable in the Baileys API. |
 | [transferDevice](./transferDevice.md) | Function transferDevice in the Baileys API. |
 | [trimUndefined](./trimUndefined.md) | Function trimUndefined in the Baileys API. |
 | [unixTimestampSeconds](./unixTimestampSeconds.md) | unix timestamp of a date in seconds |
 | [unpadRandomMax16](./unpadRandomMax16.md) | Function unpadRandomMax16 in the Baileys API. |
+| [unwrapDeviceSentMessage](./unwrapDeviceSentMessage.md) | Unwrap a message our phone sent (`deviceSentMessage`). The phone moves the |
 | [updateMessageWithEventResponse](./updateMessageWithEventResponse.md) | Update the message with a new event response |
 | [updateMessageWithPollUpdate](./updateMessageWithPollUpdate.md) | Update the message with a new poll update |
 | [updateMessageWithReaction](./updateMessageWithReaction.md) | Update the message with a new reaction |
 | [updateMessageWithReceipt](./updateMessageWithReceipt.md) | Upserts a receipt in the message |
 | [uploadWithNodeHttp](./uploadWithNodeHttp.md) | Function uploadWithNodeHttp in the Baileys API. |
 | [useMultiFileAuthState](./useMultiFileAuthState.md) | stores the full authentication state in a single folder. |
+| [useSqliteAuthState](./useSqliteAuthState.md) | SQLite-backed authentication state for Baileys. |
+| [verifyNoiseCertificateChain](./verifyNoiseCertificateChain.md) | Verifies the certificate chain the server sends in its Noise hello, the same way |
 | [writeRandomPadMax16](./writeRandomPadMax16.md) | Function writeRandomPadMax16 in the Baileys API. |
 | [xmppPreKey](./xmppPreKey.md) | Function xmppPreKey in the Baileys API. |
 | [xmppSignedPreKey](./xmppSignedPreKey.md) | Function xmppSignedPreKey in the Baileys API. |

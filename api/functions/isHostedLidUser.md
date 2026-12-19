@@ -4,7 +4,7 @@
 
 > **isHostedLidUser**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:107](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L107)
+Defined in: [baileys/src/WABinary/jid-utils.ts:107](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L107)
 
 is the jid a hosted LID
 

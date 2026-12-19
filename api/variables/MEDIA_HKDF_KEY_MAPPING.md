@@ -4,7 +4,7 @@
 
 > `const` **MEDIA\_HKDF\_KEY\_MAPPING**: `object`
 
-Defined in: [src/Defaults/index.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L111)
+Defined in: [baileys/src/Defaults/index.ts:113](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L113)
 
 ## Type declaration
 

@@ -4,7 +4,7 @@
 
 > **WACallEvent**: `object`
 
-Defined in: [src/Types/Call.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Call.ts#L12)
+Defined in: [baileys/src/Types/Call.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L12)
 
 ## Type declaration
 
@@ -50,4 +50,4 @@ Defined in: [src/Types/Call.ts:12](https://github.com/WhiskeySockets/Baileys/blo
 
 ### status
 
-> **status**: [`WACallUpdateType`](/api-reference/type-aliases/WACallUpdateType)
+> **status**: [`WACallUpdateType`](https://baileys.wiki/api-reference/type-aliases/WACallUpdateType)

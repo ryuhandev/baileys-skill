@@ -4,7 +4,7 @@
 
 > **MessageUpsertType**: `"append"` | `"notify"`
 
-Defined in: [src/Types/Message.ts:382](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L382)
+Defined in: [baileys/src/Types/Message.ts:382](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L382)
 
 Type of message upsert
 

@@ -4,7 +4,7 @@
 
 > **assertMeId**(`creds`): `string`
 
-Defined in: [src/Utils/auth-utils.ts:351](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/auth-utils.ts#L351)
+Defined in: [baileys/src/Utils/auth-utils.ts:509](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L509)
 
 Returns the authenticated user's JID, or throws a Boom-401 if creds are not yet authenticated.
 Use this anywhere we'd otherwise reach for `creds.me!.id` to fail fast with a descriptive error.
@@ -13,7 +13,7 @@ Use this anywhere we'd otherwise reach for `creds.me!.id` to fail fast with a de
 
 ### creds
 
-[`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)
+[`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)
 
 ## Returns
 

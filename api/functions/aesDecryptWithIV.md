@@ -4,7 +4,7 @@
 
 > **aesDecryptWithIV**(`buffer`, `key`, `IV`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/crypto.ts:91](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L91)
+Defined in: [baileys/src/Utils/crypto.ts:92](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L92)
 
 decrypt AES 256 CBC
 

@@ -2,7 +2,7 @@
 
 > Interface NewsletterCreateResponse in the Baileys API.
 
-Defined in: [src/Types/Mex.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L41)
+Defined in: [baileys/src/Types/Mex.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L41)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/Mex.ts:41](https://github.com/WhiskeySockets/Baileys/blob
 
 > **id**: `string`
 
-Defined in: [src/Types/Mex.ts:42](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L42)
+Defined in: [baileys/src/Types/Mex.ts:42](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L42)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/Mex.ts:42](https://github.com/WhiskeySockets/Baileys/blob
 
 > **state**: `object`
 
-Defined in: [src/Types/Mex.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L43)
+Defined in: [baileys/src/Types/Mex.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L43)
 
 #### type
 
@@ -30,7 +30,7 @@ Defined in: [src/Types/Mex.ts:43](https://github.com/WhiskeySockets/Baileys/blob
 
 > **thread\_metadata**: `object`
 
-Defined in: [src/Types/Mex.ts:44](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L44)
+Defined in: [baileys/src/Types/Mex.ts:44](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L44)
 
 #### creation\_time
 
@@ -122,7 +122,7 @@ Defined in: [src/Types/Mex.ts:44](https://github.com/WhiskeySockets/Baileys/blob
 
 > **viewer\_metadata**: `object`
 
-Defined in: [src/Types/Mex.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L55)
+Defined in: [baileys/src/Types/Mex.ts:55](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L55)
 
 #### mute
 
@@ -130,4 +130,4 @@ Defined in: [src/Types/Mex.ts:55](https://github.com/WhiskeySockets/Baileys/blob
 
 #### role
 
-> **role**: [`NewsletterViewRole`](/api-reference/type-aliases/NewsletterViewRole)
+> **role**: [`NewsletterViewRole`](https://baileys.wiki/api-reference/type-aliases/NewsletterViewRole)

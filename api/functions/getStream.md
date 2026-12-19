@@ -4,13 +4,13 @@
 
 > **getStream**(`item`, `opts`?): `Promise`\<\{ `stream`: `Readable`; `type`: `"buffer"`; } | \{ `stream`: `Readable`; `type`: `"readable"`; } | \{ `stream`: `Readable`; `type`: `"remote"`; } | \{ `stream`: `ReadStream`; `type`: `"file"`; }>
 
-Defined in: [src/Utils/messages-media.ts:304](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L304)
+Defined in: [baileys/src/Utils/messages-media.ts:304](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L304)
 
 ## Parameters
 
 ### item
 
-[`WAMediaUpload`](/api-reference/type-aliases/WAMediaUpload)
+[`WAMediaUpload`](https://baileys.wiki/api-reference/type-aliases/WAMediaUpload)
 
 ### opts?
 

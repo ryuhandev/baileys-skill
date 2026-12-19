@@ -2,7 +2,7 @@
 
 > Interface WAUrlInfo in the Baileys API.
 
-Defined in: [src/Types/Message.ts:104](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L104)
+Defined in: [baileys/src/Types/Message.ts:104](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L104)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/Message.ts:104](https://github.com/WhiskeySockets/Baileys
 
 > **canonical-url**: `string`
 
-Defined in: [src/Types/Message.ts:105](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L105)
+Defined in: [baileys/src/Types/Message.ts:105](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L105)
 
 ***
 
@@ -18,15 +18,15 @@ Defined in: [src/Types/Message.ts:105](https://github.com/WhiskeySockets/Baileys
 
 > `optional` **description**: `string`
 
-Defined in: [src/Types/Message.ts:108](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L108)
+Defined in: [baileys/src/Types/Message.ts:108](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L108)
 
 ***
 
 ### highQualityThumbnail?
 
-> `optional` **highQualityThumbnail**: [`IImageMessage`](/proto-reference/Message/interfaces/IImageMessage)
+> `optional` **highQualityThumbnail**: `IImageMessage`
 
-Defined in: [src/Types/Message.ts:110](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L110)
+Defined in: [baileys/src/Types/Message.ts:110](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L110)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/Message.ts:110](https://github.com/WhiskeySockets/Baileys
 
 > `optional` **jpegThumbnail**: `Buffer`\<`ArrayBufferLike`>
 
-Defined in: [src/Types/Message.ts:109](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L109)
+Defined in: [baileys/src/Types/Message.ts:109](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L109)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/Types/Message.ts:109](https://github.com/WhiskeySockets/Baileys
 
 > **matched-text**: `string`
 
-Defined in: [src/Types/Message.ts:106](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L106)
+Defined in: [baileys/src/Types/Message.ts:106](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L106)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/Types/Message.ts:106](https://github.com/WhiskeySockets/Baileys
 
 > `optional` **originalThumbnailUrl**: `string`
 
-Defined in: [src/Types/Message.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L111)
+Defined in: [baileys/src/Types/Message.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L111)
 
 ***
 
@@ -58,4 +58,4 @@ Defined in: [src/Types/Message.ts:111](https://github.com/WhiskeySockets/Baileys
 
 > **title**: `string`
 
-Defined in: [src/Types/Message.ts:107](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L107)
+Defined in: [baileys/src/Types/Message.ts:107](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L107)

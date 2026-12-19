@@ -2,9 +2,9 @@
 
 > Function createSignalIdentity in the Baileys API.
 
-> **createSignalIdentity**(`wid`, `accountSignatureKey`): [`SignalIdentity`](/api-reference/type-aliases/SignalIdentity)
+> **createSignalIdentity**(`wid`, `accountSignatureKey`): [`SignalIdentity`](https://baileys.wiki/api-reference/type-aliases/SignalIdentity)
 
-Defined in: [src/Utils/signal.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L37)
+Defined in: [baileys/src/Utils/signal.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L37)
 
 ## Parameters
 
@@ -18,4 +18,4 @@ Defined in: [src/Utils/signal.ts:37](https://github.com/WhiskeySockets/Baileys/b
 
 ## Returns
 
-[`SignalIdentity`](/api-reference/type-aliases/SignalIdentity)
+[`SignalIdentity`](https://baileys.wiki/api-reference/type-aliases/SignalIdentity)

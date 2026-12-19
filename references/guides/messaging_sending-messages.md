@@ -12,9 +12,9 @@ const options: MiscMessageGenerationOptions
 sock.sendMessage(jid, content, options)
 ```
 
-<Info>
-  See the full list of content types in the [AnyMessageContent type alias](https://baileys.wiki/docs/api/type-aliases/AnyMessageContent/) and all available options in the [MiscMessageGenerationOptions type alias](https://baileys.wiki/docs/api/type-aliases/MiscMessageGenerationOptions/).
-</Info>
+> [!NOTE]
+>
+> See the full list of content types in the [AnyMessageContent type alias](https://baileys.wiki/docs/api/type-aliases/AnyMessageContent/) and all available options in the [MiscMessageGenerationOptions type alias](https://baileys.wiki/docs/api/type-aliases/MiscMessageGenerationOptions/).
 
 ## Non-media messages
 
@@ -117,10 +117,10 @@ await sock.sendMessage(
 Pin or unpin a message by passing its `key`. Set `type` to `1` to pin and `0` to unpin. The `time` field controls how long the pin lasts.
 
 | Duration | Seconds |
-| -------- | ------- |
-| 24 hours | 86400   |
-| 7 days   | 604800  |
-| 30 days  | 2592000 |
+| - | - |
+| 24 hours | 86400 |
+| 7 days | 604800 |
+| 30 days | 2592000 |
 
 ```typescript theme={null}
 await sock.sendMessage(
@@ -153,9 +153,53 @@ await sock.sendMessage(
 )
 ```
 
-<Tip>
-  Poll votes are encrypted. To read them, listen for `messages.update` and use `getAggregateVotesInPollMessage`. Set `getMessage` in your socket config to improve poll vote decryption reliability.
-</Tip>
+For an image poll, set `contentType: 'IMAGE'`, supply the digests in `optionImageHashes`, and send each image with a `MEDIA_POLL` association. See the [image poll example](https://baileys.wiki/messaging/media-messages.md#image-poll).
+
+> [!TIP]
+>
+> Poll votes are encrypted with the poll's message secret. Baileys decrypts them and emits them on `messages.update`. See [Poll votes](https://baileys.wiki/messaging/message-addons.md#poll-votes) to count them.
+
+### Event message
+
+Create an event with a name and a start date. Other fields are optional. Set `call` to `'audio'` or `'video'` to attach a call link; Baileys creates it with `sock.createCallLink`.
+
+```typescript theme={null}
+await sock.sendMessage(
+    jid,
+    {
+        event: {
+            name: 'Team sync',
+            description: 'Weekly planning',
+            startDate: new Date('2027-01-10T15:00:00Z'),
+            endDate: new Date('2027-01-10T16:00:00Z'),
+            location: { degreesLatitude: 0, degreesLongitude: 0, name: 'Office' },
+            call: 'video',
+            extraGuestsAllowed: true
+        }
+    }
+)
+```
+
+Responses are encrypted like poll votes. See [Event responses](https://baileys.wiki/messaging/message-addons.md#event-responses).
+
+### Scheduled message
+
+Pass `scheduledTimestamp` to have WhatsApp post the message later. It takes a `Date` or a time in unix seconds, and it must be in the future.
+
+```typescript theme={null}
+const sent = await sock.sendMessage(
+    jid,
+    { text: 'Happy birthday!' },
+    { scheduledTimestamp: new Date('2027-01-01T09:00:00Z') }
+)
+
+// changed your mind
+await sock.unscheduleMessage(jid, sent!.key)
+```
+
+You can schedule text, or one image or video that isn't view once, in individual chats and groups. Anything else is rejected before it is sent, with a 400 error. If the chat already has as many scheduled messages as WhatsApp allows, the server refuses the message and `sendMessage` throws an error with status code 419.
+
+Recipients can't read the message until its time comes. Your copy is kept in [`scheduledMessageCache`](https://baileys.wiki/concepts/socket-config#scheduledmessagecache), and when WhatsApp posts it, Baileys emits it in `messages.upsert`. `unscheduleMessage` only works for messages sent from this socket while that cache still has them. See [scheduled messages](https://baileys.wiki/concepts/events.md#scheduled-messages) for the receiving side.
 
 ## Link previews
 
@@ -181,38 +225,36 @@ await sock.sendMessage(
 Send a protocol message to enable or disable disappearing messages in a chat, or attach `ephemeralExpiration` to any individual message to make only that message disappear.
 
 | Duration | Seconds |
-| -------- | ------- |
-| Remove   | 0       |
-| 24 hours | 86400   |
-| 7 days   | 604800  |
-| 90 days  | 7776000 |
+| - | - |
+| Remove | 0 |
+| 24 hours | 86400 |
+| 7 days | 604800 |
+| 90 days | 7776000 |
 
-<Steps>
-  <Step title="Enable disappearing messages for a chat">
-    ```typescript theme={null}
-    // turn on disappearing messages
-    await sock.sendMessage(
-        jid,
-        // this is 1 week in seconds -- how long you want messages to appear for
-        { disappearingMessagesInChat: WA_DEFAULT_EPHEMERAL }
-    )
-    ```
-  </Step>
+**1. Enable disappearing messages for a chat**
 
-  <Step title="Send a single disappearing message">
-    ```typescript theme={null}
-    // will send as a disappearing message
-    await sock.sendMessage(jid, { text: 'hello' }, { ephemeralExpiration: WA_DEFAULT_EPHEMERAL })
-    ```
-  </Step>
+```typescript theme={null}
+// turn on disappearing messages
+await sock.sendMessage(
+    jid,
+    // this is 1 week in seconds -- how long you want messages to appear for
+    { disappearingMessagesInChat: WA_DEFAULT_EPHEMERAL }
+)
+```
 
-  <Step title="Disable disappearing messages for a chat">
-    ```typescript theme={null}
-    // turn off disappearing messages
-    await sock.sendMessage(
-        jid,
-        { disappearingMessagesInChat: false }
-    )
-    ```
-  </Step>
-</Steps>
+**2. Send a single disappearing message**
+
+```typescript theme={null}
+// will send as a disappearing message
+await sock.sendMessage(jid, { text: 'hello' }, { ephemeralExpiration: WA_DEFAULT_EPHEMERAL })
+```
+
+**3. Disable disappearing messages for a chat**
+
+```typescript theme={null}
+// turn off disappearing messages
+await sock.sendMessage(
+    jid,
+    { disappearingMessagesInChat: false }
+)
+```

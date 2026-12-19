@@ -4,17 +4,17 @@
 
 > **decodeSyncdMutations**(`msgMutations`, `initialState`, `getAppStateSyncKey`, `onMutation`, `validateMacs`): `Promise`\<\{ `hash`: `Buffer`\<`ArrayBuffer`>; `indexValueMap`: \{}; }>
 
-Defined in: [src/Utils/chat-utils.ts:228](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L228)
+Defined in: [baileys/src/Utils/chat-utils.ts:259](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L259)
 
 ## Parameters
 
 ### msgMutations
 
-([`ISyncdMutation`](/proto-reference/interfaces/ISyncdMutation) | [`ISyncdRecord`](/proto-reference/interfaces/ISyncdRecord))\[]
+(`ISyncdMutation` | `ISyncdRecord`)\[]
 
 ### initialState
 
-[`LTHashState`](/api-reference/type-aliases/LTHashState)
+[`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)
 
 ### getAppStateSyncKey
 

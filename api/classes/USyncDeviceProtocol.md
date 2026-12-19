@@ -2,7 +2,7 @@
 
 > Class USyncDeviceProtocol in the Baileys API.
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L22)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:22](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L22)
 
 ## Implements
 
@@ -12,11 +12,11 @@ Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:22](https://github.com
 
 ### new USyncDeviceProtocol()
 
-> **new USyncDeviceProtocol**(): [`USyncDeviceProtocol`](/api-reference/classes/USyncDeviceProtocol)
+> **new USyncDeviceProtocol**(): [`USyncDeviceProtocol`](https://baileys.wiki/api-reference/classes/USyncDeviceProtocol)
 
 #### Returns
 
-[`USyncDeviceProtocol`](/api-reference/classes/USyncDeviceProtocol)
+[`USyncDeviceProtocol`](https://baileys.wiki/api-reference/classes/USyncDeviceProtocol)
 
 ## Properties
 
@@ -24,7 +24,7 @@ Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:22](https://github.com
 
 > **name**: `string` = `'devices'`
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L23)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L23)
 
 The name of the protocol
 
@@ -36,15 +36,15 @@ The name of the protocol
 
 ### getQueryElement()
 
-> **getQueryElement**(): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **getQueryElement**(): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L25)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L25)
 
 Defines what goes inside the query part of a USyncQuery
 
 #### Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Implementation of
 
@@ -54,15 +54,15 @@ Defines what goes inside the query part of a USyncQuery
 
 ### getUserElement()
 
-> **getUserElement**(): `null` | [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **getUserElement**(): `null` | [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:34](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L34)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:34](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L34)
 
 Defines what goes inside the user part of a USyncQuery
 
 #### Returns
 
-`null` | [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+`null` | [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Implementation of
 
@@ -72,9 +72,9 @@ Defines what goes inside the user part of a USyncQuery
 
 ### parser()
 
-> **parser**(`node`): [`ParsedDeviceInfo`](/api-reference/type-aliases/ParsedDeviceInfo)
+> **parser**(`node`): [`ParsedDeviceInfo`](https://baileys.wiki/api-reference/type-aliases/ParsedDeviceInfo)
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L41)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L41)
 
 Parse the result of the query
 
@@ -82,11 +82,11 @@ Parse the result of the query
 
 ##### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Returns
 
-[`ParsedDeviceInfo`](/api-reference/type-aliases/ParsedDeviceInfo)
+[`ParsedDeviceInfo`](https://baileys.wiki/api-reference/type-aliases/ParsedDeviceInfo)
 
 Whatever the protocol is supposed to return
 

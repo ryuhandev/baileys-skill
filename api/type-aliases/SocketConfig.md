@@ -4,7 +4,7 @@
 
 > **SocketConfig**: `object`
 
-Defined in: [src/Types/Socket.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Socket.ts#L33)
+Defined in: [baileys/src/Types/Socket.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L41)
 
 ## Type declaration
 
@@ -30,19 +30,32 @@ verify app state MACs
 
 ### auth
 
-> **auth**: [`AuthenticationState`](/api-reference/type-aliases/AuthenticationState)
+> **auth**: [`AuthenticationState`](https://baileys.wiki/api-reference/type-aliases/AuthenticationState)
 
 provide an auth state object to maintain the auth state
 
+### autoConnect?
+
+> `optional` **autoConnect**: `boolean`
+
+Connect as soon as the socket is created. Defaults to `true`, which is the
+behavior of every release so far.
+
+Set it to `false` to create the socket without connecting and call
+`await sock.connect()` yourself. Such a socket also manages its own
+connection: after a disconnect it stays usable, `connect()` can be called
+again, and it reconnects by itself according to `reconnect`. With `true`, a
+closed socket is destroyed and a new one must be created, as before.
+
 ### browser
 
-> **browser**: [`WABrowserDescription`](/api-reference/type-aliases/WABrowserDescription)
+> **browser**: [`WABrowserDescription`](https://baileys.wiki/api-reference/type-aliases/WABrowserDescription)
 
 override browser config
 
 ### cachedGroupMetadata()
 
-> **cachedGroupMetadata**: (`jid`) => `Promise`\<[`GroupMetadata`](/api-reference/interfaces/GroupMetadata) | `undefined`>
+> **cachedGroupMetadata**: (`jid`) => `Promise`\<[`GroupMetadata`](https://baileys.wiki/api-reference/interfaces/GroupMetadata) | `undefined`>
 
 cached group metadata, use to prevent redundant requests to WA & speed up msg sending
 
@@ -54,11 +67,11 @@ cached group metadata, use to prevent redundant requests to WA & speed up msg se
 
 #### Returns
 
-`Promise`\<[`GroupMetadata`](/api-reference/interfaces/GroupMetadata) | `undefined`>
+`Promise`\<[`GroupMetadata`](https://baileys.wiki/api-reference/interfaces/GroupMetadata) | `undefined`>
 
 ### callOfferCache?
 
-> `optional` **callOfferCache**: [`CacheStore`](/api-reference/type-aliases/CacheStore)
+> `optional` **callOfferCache**: [`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore)
 
 cache to store call offers
 
@@ -76,7 +89,7 @@ alphanumeric country code (USA -> US) for the number used
 
 ### customUploadHosts
 
-> **customUploadHosts**: [`MediaConnInfo`](/api-reference/type-aliases/MediaConnInfo)\[`"hosts"`]
+> **customUploadHosts**: [`MediaConnInfo`](https://baileys.wiki/api-reference/type-aliases/MediaConnInfo)\[`"hosts"`]
 
 custom upload hosts to upload media to
 
@@ -125,7 +138,7 @@ entails uploading the jpegThumbnail to WA
 
 ### getMessage()
 
-> **getMessage**: (`key`) => `Promise`\<[`IMessage`](/proto-reference/interfaces/IMessage) | `undefined`>
+> **getMessage**: (`key`) => `Promise`\<`proto.IMessage` | `undefined`>
 
 fetch a message from your store
 implement this so that messages failed to send
@@ -135,11 +148,11 @@ implement this so that messages failed to send
 
 ##### key
 
-[`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+[`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 #### Returns
 
-`Promise`\<[`IMessage`](/proto-reference/interfaces/IMessage) | `undefined`>
+`Promise`\<`proto.IMessage` | `undefined`>
 
 ### keepAliveIntervalMs
 
@@ -161,13 +174,13 @@ logger
 
 ### makeSignalRepository()
 
-> **makeSignalRepository**: (`auth`, `logger`, `pnToLIDFunc`?) => [`SignalRepositoryWithLIDStore`](/api-reference/interfaces/SignalRepositoryWithLIDStore)
+> **makeSignalRepository**: (`auth`, `logger`, `pnToLIDFunc`?) => [`SignalRepositoryWithLIDStore`](https://baileys.wiki/api-reference/interfaces/SignalRepositoryWithLIDStore)
 
 #### Parameters
 
 ##### auth
 
-[`SignalAuthState`](/api-reference/type-aliases/SignalAuthState)
+[`SignalAuthState`](https://baileys.wiki/api-reference/type-aliases/SignalAuthState)
 
 ##### logger
 
@@ -175,11 +188,11 @@ logger
 
 ##### pnToLIDFunc?
 
-(`jids`) => `Promise`\<[`LIDMapping`](/api-reference/type-aliases/LIDMapping)\[] | `undefined`>
+(`jids`) => `Promise`\<[`LIDMapping`](https://baileys.wiki/api-reference/type-aliases/LIDMapping)\[] | `undefined`>
 
 #### Returns
 
-[`SignalRepositoryWithLIDStore`](/api-reference/interfaces/SignalRepositoryWithLIDStore)
+[`SignalRepositoryWithLIDStore`](https://baileys.wiki/api-reference/interfaces/SignalRepositoryWithLIDStore)
 
 ### markOnlineOnConnect
 
@@ -195,7 +208,7 @@ max retry count
 
 ### mediaCache?
 
-> `optional` **mediaCache**: [`CacheStore`](/api-reference/type-aliases/CacheStore)
+> `optional` **mediaCache**: [`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore)
 
 provide a cache to store media, so does not have to be re-uploaded
 
@@ -211,10 +224,17 @@ This feature has been removed
 
 ### msgRetryCounterCache?
 
-> `optional` **msgRetryCounterCache**: [`CacheStore`](/api-reference/type-aliases/CacheStore)
+> `optional` **msgRetryCounterCache**: [`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore)
 
 map to store the retry counts for failed messages;
 used to determine whether to retry a message or not
+
+### noiseCertificateRoot?
+
+> `optional` **noiseCertificateRoot**: [`NoiseCertificateRoot`](https://baileys.wiki/api-reference/type-aliases/NoiseCertificateRoot)
+
+Root key the server's Noise certificate chain must lead back to.
+Leave unset to trust only WhatsApp's own root. Set it only for a mock or test server.
 
 ### options
 
@@ -224,7 +244,7 @@ options for HTTP fetch requests
 
 ### patchMessageBeforeSending()
 
-> **patchMessageBeforeSending**: (`msg`, `recipientJids`?) => `Promise`\<[`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)> | [`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)
+> **patchMessageBeforeSending**: (`msg`, `recipientJids`?) => `Promise`\<[`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)> | [`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)
 
 Optionally patch the message before sending out
 
@@ -232,7 +252,7 @@ Optionally patch the message before sending out
 
 ##### msg
 
-[`IMessage`](/proto-reference/interfaces/IMessage)
+`proto.IMessage`
 
 ##### recipientJids?
 
@@ -240,11 +260,11 @@ Optionally patch the message before sending out
 
 #### Returns
 
-`Promise`\<[`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)> | [`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](/api-reference/type-aliases/PatchedMessageWithRecipientJID)
+`Promise`\<[`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)> | [`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)\[] | [`PatchedMessageWithRecipientJID`](https://baileys.wiki/api-reference/type-aliases/PatchedMessageWithRecipientJID)
 
 ### placeholderResendCache?
 
-> `optional` **placeholderResendCache**: [`CacheStore`](/api-reference/type-aliases/CacheStore)
+> `optional` **placeholderResendCache**: [`CacheStore`](https://baileys.wiki/api-reference/type-aliases/CacheStore)
 
 cache to track placeholder resends
 
@@ -269,6 +289,16 @@ Initial pushName carried in the registration ClientPayload (used by mock servers
 > `optional` **qrTimeout**: `number`
 
 time to wait for the generation of the next QR in ms
+
+### reconnect?
+
+> `optional` **reconnect**: `boolean` | [`ReconnectPolicy`](https://baileys.wiki/api-reference/type-aliases/ReconnectPolicy)
+
+Reconnect policy for sockets created with `autoConnect: false`. Ignored otherwise.
+
+* `true` or omitted: use `defaultReconnectPolicy`
+* `false`: never reconnect by itself
+* a function: return the delay in ms before the next attempt, or `false` to stop
 
 ### retryRequestDelayMs
 
@@ -304,7 +334,7 @@ manage history processing with this control; by default will sync up everything
 
 ##### msg
 
-[`IHistorySyncNotification`](/proto-reference/Message/interfaces/IHistorySyncNotification)
+`proto.Message.IHistorySyncNotification`
 
 #### Returns
 
@@ -318,19 +348,19 @@ Should Baileys ask the phone for full history, will be received async
 
 ### transactionOpts
 
-> **transactionOpts**: [`TransactionCapabilityOptions`](/api-reference/type-aliases/TransactionCapabilityOptions)
+> **transactionOpts**: [`TransactionCapabilityOptions`](https://baileys.wiki/api-reference/type-aliases/TransactionCapabilityOptions)
 
 transaction capability options for SignalKeyStore
 
 ### userDevicesCache?
 
-> `optional` **userDevicesCache**: [`PossiblyExtendedCacheStore`](/api-reference/type-aliases/PossiblyExtendedCacheStore)
+> `optional` **userDevicesCache**: [`PossiblyExtendedCacheStore`](https://baileys.wiki/api-reference/type-aliases/PossiblyExtendedCacheStore)
 
 provide a cache to store a user's device list
 
 ### version
 
-> **version**: [`WAVersion`](/api-reference/type-aliases/WAVersion)
+> **version**: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion)
 
 version to connect with
 

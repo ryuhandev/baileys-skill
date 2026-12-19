@@ -4,4 +4,4 @@
 
 > `const` **MEDIA\_PATH\_MAP**: `{ [T in MediaType]?: string }`
 
-Defined in: [src/Defaults/index.ts:98](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L98)
+Defined in: [baileys/src/Defaults/index.ts:100](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L100)

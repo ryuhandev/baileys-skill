@@ -2,9 +2,9 @@
 
 > A utility that fetches the latest web version of whatsapp.
 
-> **fetchLatestWaWebVersion**(`options`): `Promise`\<\{ `error`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); }>
+> **fetchLatestWaWebVersion**(`options`): `Promise`\<\{ `error?`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); }>
 
-Defined in: [src/Utils/generics.ts:280](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L280)
+Defined in: [baileys/src/Utils/generics.ts:280](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L280)
 
 A utility that fetches the latest web version of whatsapp.
 Use to ensure your WA connection is always on the latest version
@@ -17,4 +17,4 @@ Use to ensure your WA connection is always on the latest version
 
 ## Returns
 
-`Promise`\<\{ `error`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](/api-reference/type-aliases/WAVersion); }>
+`Promise`\<\{ `error?`: `undefined`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); } | \{ `error`: `unknown`; `isLatest`: `boolean`; `version`: [`WAVersion`](https://baileys.wiki/api-reference/type-aliases/WAVersion); }>

@@ -4,13 +4,13 @@
 
 > **getBinaryNodeChildBuffer**(`node`, `childTag`): `undefined` | `Uint8Array`\<`ArrayBufferLike`> | `Buffer`\<`ArrayBufferLike`>
 
-Defined in: [src/WABinary/generic-utils.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/generic-utils.ts#L43)
+Defined in: [baileys/src/WABinary/generic-utils.ts:43](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L43)
 
 ## Parameters
 
 ### node
 
-`undefined` | [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+`undefined` | [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### childTag
 

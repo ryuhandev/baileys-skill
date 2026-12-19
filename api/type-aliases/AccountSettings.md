@@ -4,13 +4,13 @@
 
 > **AccountSettings**: `object`
 
-Defined in: [src/Types/Auth.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L41)
+Defined in: [baileys/src/Types/Auth.ts:41](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L41)
 
 ## Type declaration
 
 ### defaultDisappearingMode?
 
-> `optional` **defaultDisappearingMode**: `Pick`\<[`IConversation`](/proto-reference/interfaces/IConversation), `"ephemeralExpiration"` | `"ephemeralSettingTimestamp"`>
+> `optional` **defaultDisappearingMode**: `Pick`\<`proto.IConversation`, `"ephemeralExpiration"` | `"ephemeralSettingTimestamp"`>
 
 the default mode to start new conversations with
 

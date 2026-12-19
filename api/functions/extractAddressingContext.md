@@ -4,13 +4,13 @@
 
 > **extractAddressingContext**(`stanza`): `object`
 
-Defined in: [src/Utils/decode-wa-message.ts:106](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/decode-wa-message.ts#L106)
+Defined in: [baileys/src/Utils/decode-wa-message.ts:106](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/decode-wa-message.ts#L106)
 
 ## Parameters
 
 ### stanza
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ## Returns
 

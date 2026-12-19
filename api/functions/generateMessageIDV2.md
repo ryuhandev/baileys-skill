@@ -4,7 +4,7 @@
 
 > **generateMessageIDV2**(`userId`?): `string`
 
-Defined in: [src/Utils/generics.ts:183](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L183)
+Defined in: [baileys/src/Utils/generics.ts:183](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L183)
 
 ## Parameters
 

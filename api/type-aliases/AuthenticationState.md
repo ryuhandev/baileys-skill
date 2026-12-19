@@ -4,14 +4,14 @@
 
 > **AuthenticationState**: `object`
 
-Defined in: [src/Types/Auth.ts:113](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L113)
+Defined in: [baileys/src/Types/Auth.ts:184](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L184)
 
 ## Type declaration
 
 ### creds
 
-> **creds**: [`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)
+> **creds**: [`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)
 
 ### keys
 
-> **keys**: [`SignalKeyStore`](/api-reference/type-aliases/SignalKeyStore)
+> **keys**: [`SignalKeyStore`](https://baileys.wiki/api-reference/type-aliases/SignalKeyStore)

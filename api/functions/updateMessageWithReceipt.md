@@ -4,7 +4,7 @@
 
 > **updateMessageWithReceipt**(`msg`, `receipt`): `void`
 
-Defined in: [src/Utils/messages.ts:880](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L880)
+Defined in: [baileys/src/Utils/messages.ts:880](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L880)
 
 Upserts a receipt in the message
 
@@ -12,11 +12,11 @@ Upserts a receipt in the message
 
 ### msg
 
-`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"userReceipt"`>
+`Pick`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage), `"userReceipt"`>
 
 ### receipt
 
-[`IUserReceipt`](/proto-reference/interfaces/IUserReceipt)
+`IUserReceipt`
 
 ## Returns
 

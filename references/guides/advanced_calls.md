@@ -30,6 +30,6 @@ sock.ev.on('call', async (calls) => {
 })
 ```
 
-<Note>
-  Baileys cannot accept or carry voice/video calls. Rejecting is the only supported action for incoming calls.
-</Note>
+> [!NOTE]
+>
+> Baileys itself cannot accept or carry voice or video calls. Rejecting is the only action it supports for incoming calls. To answer and place calls, use the [`baileys-voip`](https://baileys.wiki/calls/overview) package.

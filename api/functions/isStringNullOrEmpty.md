@@ -4,7 +4,7 @@
 
 > **isStringNullOrEmpty**(`value`): value is undefined | null | ""
 
-Defined in: [src/Utils/generics.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L51)
+Defined in: [baileys/src/Utils/generics.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L51)
 
 ## Parameters
 

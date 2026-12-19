@@ -4,13 +4,13 @@
 
 > **encodeBinaryNode**(`node`, `opts`, `buffer`): `Buffer`
 
-Defined in: [src/WABinary/encode.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/encode.ts#L5)
+Defined in: [baileys/src/WABinary/encode.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/encode.ts#L5)
 
 ## Parameters
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### opts
 

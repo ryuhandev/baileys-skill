@@ -4,14 +4,14 @@
 
 > **OrderDetails**: `object`
 
-Defined in: [src/Types/Product.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L71)
+Defined in: [baileys/src/Types/Product.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L71)
 
 ## Type declaration
 
 ### price
 
-> **price**: [`OrderPrice`](/api-reference/type-aliases/OrderPrice)
+> **price**: [`OrderPrice`](https://baileys.wiki/api-reference/type-aliases/OrderPrice)
 
 ### products
 
-> **products**: [`OrderProduct`](/api-reference/type-aliases/OrderProduct)\[]
+> **products**: [`OrderProduct`](https://baileys.wiki/api-reference/type-aliases/OrderProduct)\[]

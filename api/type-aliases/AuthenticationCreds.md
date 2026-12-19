@@ -2,19 +2,19 @@
 
 > Type Alias AuthenticationCreds in the Baileys API.
 
-> **AuthenticationCreds**: [`SignalCreds`](/api-reference/type-aliases/SignalCreds) & `object`
+> **AuthenticationCreds**: [`SignalCreds`](https://baileys.wiki/api-reference/type-aliases/SignalCreds) & `object`
 
-Defined in: [src/Types/Auth.ts:48](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L48)
+Defined in: [baileys/src/Types/Auth.ts:48](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L48)
 
 ## Type declaration
 
 ### account?
 
-> `optional` **account**: [`IADVSignedDeviceIdentity`](/proto-reference/interfaces/IADVSignedDeviceIdentity)
+> `optional` **account**: `proto.IADVSignedDeviceIdentity`
 
 ### accountSettings
 
-> **accountSettings**: [`AccountSettings`](/api-reference/type-aliases/AccountSettings)
+> **accountSettings**: [`AccountSettings`](https://baileys.wiki/api-reference/type-aliases/AccountSettings)
 
 ### accountSyncCounter
 
@@ -44,7 +44,7 @@ number of times history & app state has been synced
 
 ### me?
 
-> `optional` **me**: [`Contact`](/api-reference/interfaces/Contact)
+> `optional` **me**: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)
 
 ### myAppStateKeyId?
 
@@ -56,7 +56,7 @@ number of times history & app state has been synced
 
 ### noiseKey
 
-> `readonly` **noiseKey**: [`KeyPair`](/api-reference/type-aliases/KeyPair)
+> `readonly` **noiseKey**: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### pairingCode
 
@@ -64,7 +64,7 @@ number of times history & app state has been synced
 
 ### pairingEphemeralKeyPair
 
-> `readonly` **pairingEphemeralKeyPair**: [`KeyPair`](/api-reference/type-aliases/KeyPair)
+> `readonly` **pairingEphemeralKeyPair**: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### platform?
 
@@ -72,7 +72,7 @@ number of times history & app state has been synced
 
 ### processedHistoryMessages
 
-> **processedHistoryMessages**: [`MinimalMessage`](/api-reference/type-aliases/MinimalMessage)\[]
+> **processedHistoryMessages**: [`MinimalMessage`](https://baileys.wiki/api-reference/type-aliases/MinimalMessage)\[]
 
 ### registered
 
@@ -84,4 +84,4 @@ number of times history & app state has been synced
 
 ### signalIdentities?
 
-> `optional` **signalIdentities**: [`SignalIdentity`](/api-reference/type-aliases/SignalIdentity)\[]
+> `optional` **signalIdentities**: [`SignalIdentity`](https://baileys.wiki/api-reference/type-aliases/SignalIdentity)\[]

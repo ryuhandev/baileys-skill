@@ -4,7 +4,7 @@
 
 > **downloadMediaMessage**\<`Type`>(`message`, `type`, `options`, `ctx`?): `Promise`\<`Type` *extends* `"buffer"` ? `Buffer`\<`ArrayBufferLike`> : `Transform`>
 
-Defined in: [src/Utils/messages.ts:1047](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L1047)
+Defined in: [baileys/src/Utils/messages.ts:1047](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1047)
 
 Downloads the given message. Throws an error if it's not a media message
 
@@ -16,7 +16,7 @@ Downloads the given message. Throws an error if it's not a media message
 
 ### message
 
-[`WAMessage`](/api-reference/type-aliases/WAMessage)
+[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 ### type
 
@@ -24,7 +24,7 @@ Downloads the given message. Throws an error if it's not a media message
 
 ### options
 
-[`MediaDownloadOptions`](/api-reference/type-aliases/MediaDownloadOptions)
+[`MediaDownloadOptions`](https://baileys.wiki/api-reference/type-aliases/MediaDownloadOptions)
 
 ### ctx?
 

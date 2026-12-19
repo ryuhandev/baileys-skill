@@ -4,4 +4,4 @@
 
 > `const` **NOISE\_WA\_HEADER**: `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Defaults/index.ts:34](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L34)
+Defined in: [baileys/src/Defaults/index.ts:36](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L36)

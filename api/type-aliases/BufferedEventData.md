@@ -4,7 +4,7 @@
 
 > **BufferedEventData**: `object`
 
-Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L146)
+Defined in: [baileys/src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L146)
 
 ## Type declaration
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`jid`: `string`]: `Partial`\<[`IConversation`](/proto-reference/interfaces/IConversation) & `object` & `object`>
+\[`jid`: `string`]: `Partial`\<`IConversation` & `object` & `object`>
 
 ### chatUpserts
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`jid`: `string`]: [`Chat`](/api-reference/type-aliases/Chat)
+\[`jid`: `string`]: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)
 
 ### contactUpdates
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`jid`: `string`]: `Partial`\<[`Contact`](/api-reference/interfaces/Contact)>
+\[`jid`: `string`]: `Partial`\<[`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)>
 
 ### contactUpserts
 
@@ -42,7 +42,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`jid`: `string`]: [`Contact`](/api-reference/interfaces/Contact)
+\[`jid`: `string`]: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)
 
 ### groupUpdates
 
@@ -50,7 +50,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`jid`: `string`]: `Partial`\<[`GroupMetadata`](/api-reference/interfaces/GroupMetadata)>
+\[`jid`: `string`]: `Partial`\<[`GroupMetadata`](https://baileys.wiki/api-reference/interfaces/GroupMetadata)>
 
 ### historySets
 
@@ -62,7 +62,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 ##### Index Signature
 
-\[`jid`: `string`]: [`Chat`](/api-reference/type-aliases/Chat)
+\[`jid`: `string`]: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)
 
 #### historySets.chunkOrder?
 
@@ -74,7 +74,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 ##### Index Signature
 
-\[`jid`: `string`]: [`Contact`](/api-reference/interfaces/Contact)
+\[`jid`: `string`]: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)
 
 #### historySets.empty
 
@@ -90,11 +90,11 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 ##### Index Signature
 
-\[`uqId`: `string`]: [`WAMessage`](/api-reference/type-aliases/WAMessage)
+\[`uqId`: `string`]: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 #### historySets.pastParticipants?
 
-> `optional` **pastParticipants**: [`IPastParticipants`](/proto-reference/interfaces/IPastParticipants)\[]
+> `optional` **pastParticipants**: `proto.IPastParticipants`\[]
 
 #### historySets.peerDataRequestSessionId?
 
@@ -106,7 +106,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### historySets.syncType?
 
-> `optional` **syncType**: [`HistorySyncType`](/proto-reference/HistorySync/enumerations/HistorySyncType)
+> `optional` **syncType**: `proto.HistorySync.HistorySyncType`
 
 ### messageDeletes
 
@@ -114,7 +114,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`key`: `string`]: [`WAMessageKey`](/api-reference/type-aliases/WAMessageKey)
+\[`key`: `string`]: [`WAMessageKey`](https://baileys.wiki/api-reference/type-aliases/WAMessageKey)
 
 ### messageReactions
 
@@ -138,7 +138,7 @@ Defined in: [src/Types/Events.ts:146](https://github.com/WhiskeySockets/Baileys/
 
 #### Index Signature
 
-\[`key`: `string`]: [`WAMessageUpdate`](/api-reference/type-aliases/WAMessageUpdate)
+\[`key`: `string`]: [`WAMessageUpdate`](https://baileys.wiki/api-reference/type-aliases/WAMessageUpdate)
 
 ### messageUpserts
 

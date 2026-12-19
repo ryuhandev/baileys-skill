@@ -4,7 +4,7 @@
 
 > **isJidBot**(`jid`): `undefined` | `boolean` | `""`
 
-Defined in: [src/WABinary/jid-utils.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L111)
+Defined in: [baileys/src/WABinary/jid-utils.ts:111](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L111)
 
 ## Parameters
 

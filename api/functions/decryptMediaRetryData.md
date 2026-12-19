@@ -2,9 +2,9 @@
 
 > Function decryptMediaRetryData in the Baileys API.
 
-> **decryptMediaRetryData**(`__namedParameters`, `mediaKey`, `msgId`): [`MediaRetryNotification`](/proto-reference/classes/MediaRetryNotification)
+> **decryptMediaRetryData**(`__namedParameters`, `mediaKey`, `msgId`): `MediaRetryNotification`
 
-Defined in: [src/Utils/messages-media.ts:983](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L983)
+Defined in: [baileys/src/Utils/messages-media.ts:1124](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L1124)
 
 ## Parameters
 
@@ -28,4 +28,4 @@ Defined in: [src/Utils/messages-media.ts:983](https://github.com/WhiskeySockets/
 
 ## Returns
 
-[`MediaRetryNotification`](/proto-reference/classes/MediaRetryNotification)
+`MediaRetryNotification`

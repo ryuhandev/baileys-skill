@@ -2,15 +2,15 @@
 
 > Function xmppPreKey in the Baileys API.
 
-> **xmppPreKey**(`pair`, `id`): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **xmppPreKey**(`pair`, `id`): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/Utils/signal.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L81)
+Defined in: [baileys/src/Utils/signal.ts:81](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L81)
 
 ## Parameters
 
 ### pair
 
-[`KeyPair`](/api-reference/type-aliases/KeyPair)
+[`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### id
 
@@ -18,4 +18,4 @@ Defined in: [src/Utils/signal.ts:81](https://github.com/WhiskeySockets/Baileys/b
 
 ## Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)

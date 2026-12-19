@@ -4,4 +4,4 @@
 
 > **WAReadReceiptsValue**: `"all"` | `"none"`
 
-Defined in: [src/Types/Chat.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L17)
+Defined in: [baileys/src/Types/Chat.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L17)

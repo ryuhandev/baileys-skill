@@ -4,7 +4,7 @@
 
 > **decodeMessageNode**(`stanza`, `meId`, `meLid`): `object`
 
-Defined in: [src/Utils/decode-wa-message.ts:141](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/decode-wa-message.ts#L141)
+Defined in: [baileys/src/Utils/decode-wa-message.ts:176](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/decode-wa-message.ts#L176)
 
 Decode the received node as a message.
 
@@ -12,7 +12,7 @@ Decode the received node as a message.
 
 ### stanza
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ### meId
 
@@ -32,7 +32,7 @@ Decode the received node as a message.
 
 ### fullMessage
 
-> **fullMessage**: [`WAMessage`](/api-reference/type-aliases/WAMessage)
+> **fullMessage**: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)
 
 ### sender
 

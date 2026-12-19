@@ -4,7 +4,7 @@
 
 > **MessageRelayOptions**: `MinimalRelayOptions` & `object`
 
-Defined in: [src/Types/Message.ts:315](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L315)
+Defined in: [baileys/src/Types/Message.ts:315](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L315)
 
 ## Type declaration
 
@@ -20,7 +20,7 @@ additional attributes to add to the WA binary node
 
 ### additionalNodes?
 
-> `optional` **additionalNodes**: [`BinaryNode`](/api-reference/type-aliases/BinaryNode)\[]
+> `optional` **additionalNodes**: [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)\[]
 
 ### participant?
 

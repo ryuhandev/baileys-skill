@@ -4,6 +4,6 @@
 
 > **WAPrivacyValue**: `"all"` | `"contacts"` | `"contact_blacklist"` | `"none"`
 
-Defined in: [src/Types/Chat.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L11)
+Defined in: [baileys/src/Types/Chat.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L11)
 
 privacy settings in WhatsApp Web

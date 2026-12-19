@@ -2,16 +2,16 @@
 
 > Function getCompanionWebClientType in the Baileys API.
 
-> **getCompanionWebClientType**(`__namedParameters`): [`CompanionWebClientType`](/api-reference/enumerations/CompanionWebClientType)
+> **getCompanionWebClientType**(`__namedParameters`): [`CompanionWebClientType`](https://baileys.wiki/api-reference/enumerations/CompanionWebClientType)
 
-Defined in: [src/Utils/companion-reg-client-utils.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/companion-reg-client-utils.ts#L25)
+Defined in: [baileys/src/Utils/companion-reg-client-utils.ts:25](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L25)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`WABrowserDescription`](/api-reference/type-aliases/WABrowserDescription)
+[`WABrowserDescription`](https://baileys.wiki/api-reference/type-aliases/WABrowserDescription)
 
 ## Returns
 
-[`CompanionWebClientType`](/api-reference/enumerations/CompanionWebClientType)
+[`CompanionWebClientType`](https://baileys.wiki/api-reference/enumerations/CompanionWebClientType)

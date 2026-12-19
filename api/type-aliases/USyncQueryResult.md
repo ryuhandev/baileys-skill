@@ -4,14 +4,14 @@
 
 > **USyncQueryResult**: `object`
 
-Defined in: [src/WAUSync/USyncQuery.ts:16](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/USyncQuery.ts#L16)
+Defined in: [baileys/src/WAUSync/USyncQuery.ts:16](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L16)
 
 ## Type declaration
 
 ### list
 
-> **list**: [`USyncQueryResultList`](/api-reference/type-aliases/USyncQueryResultList)\[]
+> **list**: [`USyncQueryResultList`](https://baileys.wiki/api-reference/type-aliases/USyncQueryResultList)\[]
 
 ### sideList
 
-> **sideList**: [`USyncQueryResultList`](/api-reference/type-aliases/USyncQueryResultList)\[]
+> **sideList**: [`USyncQueryResultList`](https://baileys.wiki/api-reference/type-aliases/USyncQueryResultList)\[]

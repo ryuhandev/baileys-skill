@@ -2,9 +2,9 @@
 
 > Function prepareDisappearingMessageSettingContent in the Baileys API.
 
-> **prepareDisappearingMessageSettingContent**(`ephemeralExpiration`?): [`Message`](/proto-reference/classes/Message)
+> **prepareDisappearingMessageSettingContent**(`ephemeralExpiration`?): `Message`
 
-Defined in: [src/Utils/messages.ts:327](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L327)
+Defined in: [baileys/src/Utils/messages.ts:327](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L327)
 
 ## Parameters
 
@@ -14,4 +14,4 @@ Defined in: [src/Utils/messages.ts:327](https://github.com/WhiskeySockets/Bailey
 
 ## Returns
 
-[`Message`](/proto-reference/classes/Message)
+`Message`

@@ -2,9 +2,9 @@
 
 > Type Alias FullJid in the Baileys API.
 
-> **FullJid**: [`JidWithDevice`](/api-reference/type-aliases/JidWithDevice) & `object`
+> **FullJid**: [`JidWithDevice`](https://baileys.wiki/api-reference/type-aliases/JidWithDevice) & `object`
 
-Defined in: [src/WABinary/jid-utils.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L32)
+Defined in: [baileys/src/WABinary/jid-utils.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L32)
 
 ## Type declaration
 
@@ -14,4 +14,4 @@ Defined in: [src/WABinary/jid-utils.ts:32](https://github.com/WhiskeySockets/Bai
 
 ### server
 
-> **server**: [`JidServer`](/api-reference/type-aliases/JidServer)
+> **server**: [`JidServer`](https://baileys.wiki/api-reference/type-aliases/JidServer)

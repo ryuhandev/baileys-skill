@@ -4,7 +4,7 @@
 
 > **ChatMutation**: `object`
 
-Defined in: [src/Types/Chat.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L47)
+Defined in: [baileys/src/Types/Chat.ts:47](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L47)
 
 ## Type declaration
 
@@ -14,4 +14,4 @@ Defined in: [src/Types/Chat.ts:47](https://github.com/WhiskeySockets/Baileys/blo
 
 ### syncAction
 
-> **syncAction**: [`ISyncActionData`](/proto-reference/interfaces/ISyncActionData)
+> **syncAction**: `proto.ISyncActionData`

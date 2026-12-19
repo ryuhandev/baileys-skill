@@ -4,7 +4,7 @@
 
 > **delay**(`ms`): `Promise`\<`void`>
 
-Defined in: [src/Utils/generics.ts:126](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L126)
+Defined in: [baileys/src/Utils/generics.ts:126](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L126)
 
 ## Parameters
 

@@ -2,7 +2,7 @@
 
 > Class USyncContactProtocol in the Baileys API.
 
-Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncContactProtocol.ts#L5)
+Defined in: [baileys/src/WAUSync/Protocols/USyncContactProtocol.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L5)
 
 ## Implements
 
@@ -12,11 +12,11 @@ Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:5](https://github.com
 
 ### new USyncContactProtocol()
 
-> **new USyncContactProtocol**(): [`USyncContactProtocol`](/api-reference/classes/USyncContactProtocol)
+> **new USyncContactProtocol**(): [`USyncContactProtocol`](https://baileys.wiki/api-reference/classes/USyncContactProtocol)
 
 #### Returns
 
-[`USyncContactProtocol`](/api-reference/classes/USyncContactProtocol)
+[`USyncContactProtocol`](https://baileys.wiki/api-reference/classes/USyncContactProtocol)
 
 ## Properties
 
@@ -24,7 +24,7 @@ Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:5](https://github.com
 
 > **name**: `string` = `'contact'`
 
-Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncContactProtocol.ts#L6)
+Defined in: [baileys/src/WAUSync/Protocols/USyncContactProtocol.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L6)
 
 The name of the protocol
 
@@ -36,15 +36,15 @@ The name of the protocol
 
 ### getQueryElement()
 
-> **getQueryElement**(): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **getQueryElement**(): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncContactProtocol.ts#L8)
+Defined in: [baileys/src/WAUSync/Protocols/USyncContactProtocol.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L8)
 
 Defines what goes inside the query part of a USyncQuery
 
 #### Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Implementation of
 
@@ -54,9 +54,9 @@ Defines what goes inside the query part of a USyncQuery
 
 ### getUserElement()
 
-> **getUserElement**(`user`): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **getUserElement**(`user`): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncContactProtocol.ts#L15)
+Defined in: [baileys/src/WAUSync/Protocols/USyncContactProtocol.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L15)
 
 Defines what goes inside the user part of a USyncQuery
 
@@ -64,11 +64,11 @@ Defines what goes inside the user part of a USyncQuery
 
 ##### user
 
-[`USyncUser`](/api-reference/classes/USyncUser)
+[`USyncUser`](https://baileys.wiki/api-reference/classes/USyncUser)
 
 #### Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Implementation of
 
@@ -80,7 +80,7 @@ Defines what goes inside the user part of a USyncQuery
 
 > **parser**(`node`): `boolean`
 
-Defined in: [src/WAUSync/Protocols/USyncContactProtocol.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncContactProtocol.ts#L50)
+Defined in: [baileys/src/WAUSync/Protocols/USyncContactProtocol.ts:50](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L50)
 
 Parse the result of the query
 
@@ -88,7 +88,7 @@ Parse the result of the query
 
 ##### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Returns
 

@@ -4,7 +4,7 @@
 
 > **DeviceListData**: `object`
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L11)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L11)
 
 ## Type declaration
 

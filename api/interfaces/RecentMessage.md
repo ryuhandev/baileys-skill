@@ -2,15 +2,15 @@
 
 > Interface RecentMessage in the Baileys API.
 
-Defined in: [src/Utils/message-retry-manager.ts:18](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L18)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:18](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L18)
 
 ## Properties
 
 ### message
 
-> **message**: [`IMessage`](/proto-reference/interfaces/IMessage)
+> **message**: `IMessage`
 
-Defined in: [src/Utils/message-retry-manager.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L19)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L19)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [src/Utils/message-retry-manager.ts:19](https://github.com/WhiskeySo
 
 > **timestamp**: `number`
 
-Defined in: [src/Utils/message-retry-manager.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L20)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:20](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L20)

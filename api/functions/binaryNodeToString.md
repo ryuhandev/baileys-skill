@@ -4,13 +4,13 @@
 
 > **binaryNodeToString**(`node`, `i`): `string`
 
-Defined in: [src/WABinary/generic-utils.ts:114](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/generic-utils.ts#L114)
+Defined in: [baileys/src/WABinary/generic-utils.ts:114](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L114)
 
 ## Parameters
 
 ### node
 
-`undefined` | `string` | [`BinaryNode`](/api-reference/type-aliases/BinaryNode) | `Uint8Array`\<`ArrayBufferLike`> | [`BinaryNode`](/api-reference/type-aliases/BinaryNode)\[]
+`undefined` | `string` | [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode) | `Uint8Array`\<`ArrayBufferLike`> | [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)\[]
 
 ### i
 

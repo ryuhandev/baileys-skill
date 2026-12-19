@@ -4,4 +4,4 @@
 
 > **MessageReceiptType**: `"read"` | `"read-self"` | `"hist_sync"` | `"peer_msg"` | `"sender"` | `"inactive"` | `"played"` | `undefined`
 
-Defined in: [src/Types/Message.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L87)
+Defined in: [baileys/src/Types/Message.ts:87](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L87)

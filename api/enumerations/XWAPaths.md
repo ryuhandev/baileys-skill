@@ -2,7 +2,7 @@
 
 > Enumeration XWAPaths in the Baileys API.
 
-Defined in: [src/Types/Mex.ts:1](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L1)
+Defined in: [baileys/src/Types/Mex.ts:1](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L1)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/Mex.ts:1](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_fetch\_account\_reachout\_timelock**: `"xwa2_fetch_account_reachout_timelock"`
 
-Defined in: [src/Types/Mex.ts:16](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L16)
+Defined in: [baileys/src/Types/Mex.ts:16](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L16)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/Types/Mex.ts:16](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_message\_capping\_info**: `"xwa2_message_capping_info"`
 
-Defined in: [src/Types/Mex.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L17)
+Defined in: [baileys/src/Types/Mex.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L17)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/Types/Mex.ts:17](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_admin\_count**: `"xwa2_newsletter_admin"`
 
-Defined in: [src/Types/Mex.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L6)
+Defined in: [baileys/src/Types/Mex.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L6)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/Types/Mex.ts:6](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_change\_owner**: `"xwa2_newsletter_change_owner"`
 
-Defined in: [src/Types/Mex.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L13)
+Defined in: [baileys/src/Types/Mex.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L13)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/Types/Mex.ts:13](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_create**: `"xwa2_newsletter_create"`
 
-Defined in: [src/Types/Mex.ts:2](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L2)
+Defined in: [baileys/src/Types/Mex.ts:2](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L2)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/Types/Mex.ts:2](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_delete\_v2**: `"xwa2_newsletter_delete_v2"`
 
-Defined in: [src/Types/Mex.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L15)
+Defined in: [baileys/src/Types/Mex.ts:15](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L15)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/Types/Mex.ts:15](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_demote**: `"xwa2_newsletter_demote"`
 
-Defined in: [src/Types/Mex.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L14)
+Defined in: [baileys/src/Types/Mex.ts:14](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L14)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/Types/Mex.ts:14](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_follow**: `"xwa2_newsletter_follow"`
 
-Defined in: [src/Types/Mex.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L9)
+Defined in: [baileys/src/Types/Mex.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L9)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/Types/Mex.ts:9](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_join\_v2**: `"xwa2_newsletter_join_v2"`
 
-Defined in: [src/Types/Mex.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L11)
+Defined in: [baileys/src/Types/Mex.ts:11](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L11)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/Types/Mex.ts:11](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_leave\_v2**: `"xwa2_newsletter_leave_v2"`
 
-Defined in: [src/Types/Mex.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L12)
+Defined in: [baileys/src/Types/Mex.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L12)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/Types/Mex.ts:12](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_metadata**: `"xwa2_newsletter"`
 
-Defined in: [src/Types/Mex.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L5)
+Defined in: [baileys/src/Types/Mex.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L5)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/Types/Mex.ts:5](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_mute\_v2**: `"xwa2_newsletter_mute_v2"`
 
-Defined in: [src/Types/Mex.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L7)
+Defined in: [baileys/src/Types/Mex.ts:7](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L7)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/Types/Mex.ts:7](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_subscribers**: `"xwa2_newsletter_subscribers"`
 
-Defined in: [src/Types/Mex.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L3)
+Defined in: [baileys/src/Types/Mex.ts:3](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L3)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/Types/Mex.ts:3](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_unfollow**: `"xwa2_newsletter_unfollow"`
 
-Defined in: [src/Types/Mex.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L10)
+Defined in: [baileys/src/Types/Mex.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L10)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [src/Types/Mex.ts:10](https://github.com/WhiskeySockets/Baileys/blob
 
 > **xwa2\_newsletter\_unmute\_v2**: `"xwa2_newsletter_unmute_v2"`
 
-Defined in: [src/Types/Mex.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L8)
+Defined in: [baileys/src/Types/Mex.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L8)
 
 ***
 
@@ -130,4 +130,4 @@ Defined in: [src/Types/Mex.ts:8](https://github.com/WhiskeySockets/Baileys/blob/
 
 > **xwa2\_newsletter\_view**: `"xwa2_newsletter_view"`
 
-Defined in: [src/Types/Mex.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Mex.ts#L4)
+Defined in: [baileys/src/Types/Mex.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L4)

@@ -4,4 +4,4 @@
 
 > `const` **FLAG\_GLOBAL**: `0` = `0`
 
-Defined in: [src/WAM/constants.ts:22855](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/constants.ts#L22855)
+Defined in: [baileys/src/WAM/constants.ts:22855](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/constants.ts#L22855)

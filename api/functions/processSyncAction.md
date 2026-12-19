@@ -4,25 +4,25 @@
 
 > **processSyncAction**(`syncAction`, `ev`, `me`, `initialSyncOpts`?, `logger`?): `void`
 
-Defined in: [src/Utils/chat-utils.ts:823](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L823)
+Defined in: [baileys/src/Utils/chat-utils.ts:878](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L878)
 
 ## Parameters
 
 ### syncAction
 
-[`ChatMutation`](/api-reference/type-aliases/ChatMutation)
+[`ChatMutation`](https://baileys.wiki/api-reference/type-aliases/ChatMutation)
 
 ### ev
 
-[`BaileysEventEmitter`](/api-reference/interfaces/BaileysEventEmitter)
+[`BaileysEventEmitter`](https://baileys.wiki/api-reference/interfaces/BaileysEventEmitter)
 
 ### me
 
-[`Contact`](/api-reference/interfaces/Contact)
+[`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)
 
 ### initialSyncOpts?
 
-[`InitialAppStateSyncOptions`](/api-reference/type-aliases/InitialAppStateSyncOptions)
+[`InitialAppStateSyncOptions`](https://baileys.wiki/api-reference/type-aliases/InitialAppStateSyncOptions)
 
 ### logger?
 

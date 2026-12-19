@@ -4,13 +4,13 @@
 
 > **bindWaitForConnectionUpdate**(`ev`): (`check`, `timeoutMs`?) => `Promise`\<`void`>
 
-Defined in: [src/Utils/generics.ts:233](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L233)
+Defined in: [baileys/src/Utils/generics.ts:233](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L233)
 
 ## Parameters
 
 ### ev
 
-[`BaileysEventEmitter`](/api-reference/interfaces/BaileysEventEmitter)
+[`BaileysEventEmitter`](https://baileys.wiki/api-reference/interfaces/BaileysEventEmitter)
 
 ## Returns
 

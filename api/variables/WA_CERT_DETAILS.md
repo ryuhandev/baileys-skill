@@ -4,7 +4,7 @@
 
 > `const` **WA\_CERT\_DETAILS**: `object`
 
-Defined in: [src/Defaults/index.ts:38](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L38)
+Defined in: [baileys/src/Defaults/index.ts:40](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L40)
 
 ## Type declaration
 

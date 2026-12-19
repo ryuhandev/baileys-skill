@@ -4,7 +4,7 @@
 
 > **KeyIndexData**: `object`
 
-Defined in: [src/WAUSync/Protocols/USyncDeviceProtocol.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L5)
+Defined in: [baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L5)
 
 ## Type declaration
 

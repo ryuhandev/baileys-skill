@@ -4,7 +4,7 @@
 
 > **getAggregateVotesInPollMessage**(`msg`, `meId`?): `VoteAggregation`\[]
 
-Defined in: [src/Utils/messages.ts:936](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L936)
+Defined in: [baileys/src/Utils/messages.ts:936](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L936)
 
 Aggregates all poll updates in a poll.
 
@@ -12,7 +12,7 @@ Aggregates all poll updates in a poll.
 
 ### msg
 
-`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"message"` | `"pollUpdates"`>
+`Pick`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage), `"message"` | `"pollUpdates"`>
 
 the poll creation message
 

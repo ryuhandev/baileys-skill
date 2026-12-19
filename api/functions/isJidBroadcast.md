@@ -4,7 +4,7 @@
 
 > **isJidBroadcast**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:97](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L97)
+Defined in: [baileys/src/WABinary/jid-utils.ts:97](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L97)
 
 is the jid a broadcast
 

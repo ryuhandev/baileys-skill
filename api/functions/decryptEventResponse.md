@@ -2,9 +2,9 @@
 
 > Decrypt an event response
 
-> **decryptEventResponse**(`response`, `ctx`): [`EventResponseMessage`](/proto-reference/Message/classes/EventResponseMessage)
+> **decryptEventResponse**(`response`, `ctx`): `EventResponseMessage`
 
-Defined in: [src/Utils/process-message.ts:269](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/process-message.ts#L269)
+Defined in: [baileys/src/Utils/process-message.ts:311](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/process-message.ts#L311)
 
 Decrypt an event response
 
@@ -12,7 +12,7 @@ Decrypt an event response
 
 ### response
 
-[`IPollEncValue`](/proto-reference/Message/interfaces/IPollEncValue)
+`IPollEncValue`
 
 encrypted event response
 
@@ -24,6 +24,10 @@ additional info about the event required for decryption
 
 ## Returns
 
-[`EventResponseMessage`](/proto-reference/Message/classes/EventResponseMessage)
+`EventResponseMessage`
 
 event response message
+
+## Note
+
+responses are decrypted on receive now; `decryptMessageAddon` also tries every LID/PN form

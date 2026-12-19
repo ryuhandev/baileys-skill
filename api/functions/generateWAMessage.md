@@ -2,9 +2,9 @@
 
 > Function generateWAMessage in the Baileys API.
 
-> **generateWAMessage**(`jid`, `content`, `options`): `Promise`\<[`WAMessage`](/api-reference/type-aliases/WAMessage)>
+> **generateWAMessage**(`jid`, `content`, `options`): `Promise`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)>
 
-Defined in: [src/Utils/messages.ts:766](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L766)
+Defined in: [baileys/src/Utils/messages.ts:766](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L766)
 
 ## Parameters
 
@@ -14,12 +14,12 @@ Defined in: [src/Utils/messages.ts:766](https://github.com/WhiskeySockets/Bailey
 
 ### content
 
-[`AnyMessageContent`](/api-reference/type-aliases/AnyMessageContent)
+[`AnyMessageContent`](https://baileys.wiki/api-reference/type-aliases/AnyMessageContent)
 
 ### options
 
-[`MessageGenerationOptions`](/api-reference/type-aliases/MessageGenerationOptions)
+[`MessageGenerationOptions`](https://baileys.wiki/api-reference/type-aliases/MessageGenerationOptions)
 
 ## Returns
 
-`Promise`\<[`WAMessage`](/api-reference/type-aliases/WAMessage)>
+`Promise`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)>

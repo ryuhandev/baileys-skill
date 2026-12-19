@@ -4,13 +4,13 @@
 
 > **encryptedStream**(`media`, `mediaType`, `__namedParameters`): `Promise`\<\{ `encFilePath`: `string`; `fileEncSha256`: `NonSharedBuffer`; `fileLength`: `number`; `fileSha256`: `NonSharedBuffer`; `mac`: `Buffer`\<`ArrayBuffer`>; `mediaKey`: `NonSharedBuffer`; `originalFilePath`: `undefined` | `string`; }>
 
-Defined in: [src/Utils/messages-media.ts:385](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L385)
+Defined in: [baileys/src/Utils/messages-media.ts:424](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L424)
 
 ## Parameters
 
 ### media
 
-[`WAMediaUpload`](/api-reference/type-aliases/WAMediaUpload)
+[`WAMediaUpload`](https://baileys.wiki/api-reference/type-aliases/WAMediaUpload)
 
 ### mediaType
 

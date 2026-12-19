@@ -4,4 +4,4 @@
 
 > `const` **STORIES\_JID**: `"status@broadcast"` = `'status@broadcast'`
 
-Defined in: [src/WABinary/jid-utils.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L5)
+Defined in: [baileys/src/WABinary/jid-utils.ts:5](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L5)

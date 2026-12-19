@@ -4,7 +4,7 @@
 
 > **SignalCreds**: `object`
 
-Defined in: [src/Types/Auth.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L35)
+Defined in: [baileys/src/Types/Auth.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L35)
 
 ## Type declaration
 
@@ -14,8 +14,8 @@ Defined in: [src/Types/Auth.ts:35](https://github.com/WhiskeySockets/Baileys/blo
 
 ### signedIdentityKey
 
-> `readonly` **signedIdentityKey**: [`KeyPair`](/api-reference/type-aliases/KeyPair)
+> `readonly` **signedIdentityKey**: [`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 ### signedPreKey
 
-> `readonly` **signedPreKey**: [`SignedKeyPair`](/api-reference/type-aliases/SignedKeyPair)
+> `readonly` **signedPreKey**: [`SignedKeyPair`](https://baileys.wiki/api-reference/type-aliases/SignedKeyPair)

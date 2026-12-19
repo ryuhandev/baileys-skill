@@ -4,13 +4,13 @@
 
 > **ConnectionState**: `object`
 
-Defined in: [src/Types/State.ts:17](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L17)
+Defined in: [baileys/src/Types/State.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L32)
 
 ## Type declaration
 
 ### connection
 
-> **connection**: [`WAConnectionState`](/api-reference/type-aliases/WAConnectionState)
+> **connection**: [`WAConnectionState`](https://baileys.wiki/api-reference/type-aliases/WAConnectionState)
 
 connection is now open, connecting or closed
 
@@ -41,6 +41,12 @@ the error that caused the connection to close
 
 > **error**: `Boom` | `Error` | `undefined`
 
+#### lastDisconnect.initiatedBy?
+
+> `optional` **initiatedBy**: [`DisconnectInitiator`](https://baileys.wiki/api-reference/type-aliases/DisconnectInitiator)
+
+Who ended the connection. Set by sockets created with `autoConnect: false` and by `disconnect()`.
+
 ### legacy?
 
 > `optional` **legacy**: `object`
@@ -53,7 +59,7 @@ legacy connection options
 
 #### legacy.user?
 
-> `optional` **user**: [`Contact`](/api-reference/interfaces/Contact)
+> `optional` **user**: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)
 
 ### qr?
 
@@ -63,7 +69,7 @@ the current QR code
 
 ### reachoutTimeLock?
 
-> `optional` **reachoutTimeLock**: [`ReachoutTimelockState`](/api-reference/type-aliases/ReachoutTimelockState)
+> `optional` **reachoutTimeLock**: [`ReachoutTimelockState`](https://baileys.wiki/api-reference/type-aliases/ReachoutTimelockState)
 
 When you are in this state, WhatsApp prevents outgoing messages and calls.
 

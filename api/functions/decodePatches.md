@@ -2,9 +2,9 @@
 
 > Function decodePatches in the Baileys API.
 
-> **decodePatches**(`name`, `syncds`, `initial`, `getAppStateSyncKey`, `options`, `minimumVersionNumber`?, `logger`?, `validateMacs`?): `Promise`\<\{ `mutationMap`: [`ChatMutationMap`](/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](/api-reference/type-aliases/LTHashState); }>
+> **decodePatches**(`name`, `syncds`, `initial`, `getAppStateSyncKey`, `options`, `minimumVersionNumber`?, `logger`?, `validateMacs`?, `host`?): `Promise`\<\{ `mutationMap`: [`ChatMutationMap`](https://baileys.wiki/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState); }>
 
-Defined in: [src/Utils/chat-utils.ts:479](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L479)
+Defined in: [baileys/src/Utils/chat-utils.ts:530](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L530)
 
 ## Parameters
 
@@ -14,11 +14,11 @@ Defined in: [src/Utils/chat-utils.ts:479](https://github.com/WhiskeySockets/Bail
 
 ### syncds
 
-[`ISyncdPatch`](/proto-reference/interfaces/ISyncdPatch)\[]
+`ISyncdPatch`\[]
 
 ### initial
 
-[`LTHashState`](/api-reference/type-aliases/LTHashState)
+[`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)
 
 ### getAppStateSyncKey
 
@@ -40,6 +40,10 @@ Defined in: [src/Utils/chat-utils.ts:479](https://github.com/WhiskeySockets/Bail
 
 `boolean` = `true`
 
+### host?
+
+`string`
+
 ## Returns
 
-`Promise`\<\{ `mutationMap`: [`ChatMutationMap`](/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](/api-reference/type-aliases/LTHashState); }>
+`Promise`\<\{ `mutationMap`: [`ChatMutationMap`](https://baileys.wiki/api-reference/type-aliases/ChatMutationMap); `state`: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState); }>

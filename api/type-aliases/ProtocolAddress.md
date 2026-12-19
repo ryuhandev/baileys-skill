@@ -4,7 +4,7 @@
 
 > **ProtocolAddress**: `object`
 
-Defined in: [src/Types/Auth.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L13)
+Defined in: [baileys/src/Types/Auth.ts:13](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L13)
 
 ## Type declaration
 

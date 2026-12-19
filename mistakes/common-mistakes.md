@@ -8,18 +8,25 @@ Format: ❌ mistake → ✅ correct → source.
    ✅ `sock.ev.on('creds.update', saveCreds)` always; keys rotate on any send/receive
    and unsaved updates ⇒ later decryption failures / surprise logouts.
    (session-management, socket-config)
-2. ❌ Using `useMultiFileAuthState` in production at scale.
-   ✅ DB-backed `AuthenticationState`; file store is officially "not recommended for
-   production". (session-management)
+2. ❌ Using `useMultiFileAuthState` in production at scale (deprecated in v7.1.0).
+   ✅ Use `useSqliteAuthState` (or a DB-backed `AuthenticationState`); migrate with
+   `migrateAuthState({ from: source.state, to: destination.state })` and await
+   `destination.saveCreds()` on the destination adapter.
+   (https://baileys.wiki/api-reference/functions/useMultiFileAuthState.md, https://baileys.wiki/api-reference/functions/migrateAuthState.md, https://baileys.wiki/migration/v7-1-0.md)
 3. ❌ JSON-serializing creds/keys with plain `JSON.stringify/parse`.
    ✅ `BufferJSON.replacer` / `BufferJSON.reviver` — otherwise Buffer fields corrupt.
    (session-management, v7 migration)
-4. ❌ Custom key store missing v7 key types.
-   ✅ Must support `lid-mapping`, `device-list`, `tctoken` (plus the classic ones) in
-   `SignalDataTypeMap`. (v7 migration)
-5. ❌ Reconnecting forever on 401.
-   ✅ `DisconnectReason.loggedOut` ⇒ delete auth state and re-authenticate; retry loops
-   can't fix a revoked session. (troubleshooting)
+4. ❌ Custom key store missing v7 / v7.2.0 key types or migration list support.
+   ✅ Must support `lid-mapping`, `device-list`, `tctoken`, and `message-secret`
+   (v7.2.0+) in `SignalDataTypeMap`. For `migrateAuthState`, the source store must
+   implement `list(type)`; destination `listIds(type)` is optional, but without it
+   `skipExisting` cannot skip existing entries for that type and a retry can
+   overwrite them (`lib/Types/Auth.d.ts:148`, `lib/Utils/migrate-auth-state.d.ts:24`,
+   https://baileys.wiki/api-reference/functions/migrateAuthState.md).
+5. ❌ Reconnecting forever on terminal disconnect codes (401, 403, 411, 440).
+   ✅ Stop on `loggedOut` (401), `forbidden` (403), `multideviceMismatch` (411), and
+   `connectionReplaced` (440); delete auth state and re-pair on 401.
+   (https://baileys.wiki/authentication/session-management.md)
 6. ❌ Treating the post-QR disconnect as an error.
    ✅ `restartRequired` (515) right after scanning is expected — reconnect. (qr-code, faq)
 7. ❌ Setting `printQRInTerminal: true`.
@@ -67,9 +74,15 @@ Format: ❌ mistake → ✅ correct → source.
     ✅ Also `extendedTextMessage.text`, media captions; content may be wrapped
     (ephemeral/viewOnce) — use `getContentType` / `extractMessageContent` /
     `normalizeMessageContent`. (messaging API)
-22. ❌ Skipping the `getMessage` SocketConfig callback.
-    ✅ Without it message retries AND poll-vote decryption silently fail
-    ("this message can take a while"). (socket-config, data-store, faq)
+22. ❌ Skipping `getMessage` or indexing it without `fromMe`.
+    ✅ Wire `getMessage` for retry resends and as fallback whenever the stored
+    `messageSecret` is missing (not only pre-7.2.0 messages — e.g. missing recent
+    messages or deleted/unreadable records). Index by
+    `${remoteJid}:${id}:${fromMe ? 'me' : 'them'}` and do not drop `fromMe: false`.
+    Since v7.2.0, Baileys decrypts edits, poll votes, and event responses before
+    emitting `messages.update`; reactions go to `messages.reaction` and decrypted
+    comments go to `messages.upsert`.
+    (https://baileys.wiki/concepts/socket-config.md#getmessage, https://baileys.wiki/concepts/events.md, https://baileys.wiki/messaging/message-addons.md)
 23. ❌ Sending `.gif` files.
     ✅ mp4 + `gifPlayback: true`. (media-messages)
 24. ❌ Sending un-transcoded audio and expecting playback everywhere.

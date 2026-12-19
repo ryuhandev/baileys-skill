@@ -2,7 +2,7 @@
 
 > Interface BaileysEventEmitter in the Baileys API.
 
-Defined in: [src/Types/Events.ts:174](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L174)
+Defined in: [baileys/src/Types/Events.ts:174](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L174)
 
 ## Methods
 
@@ -10,11 +10,11 @@ Defined in: [src/Types/Events.ts:174](https://github.com/WhiskeySockets/Baileys/
 
 > **emit**\<`T`>(`event`, `arg`): `boolean`
 
-Defined in: [src/Types/Events.ts:178](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L178)
+Defined in: [baileys/src/Types/Events.ts:178](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L178)
 
 #### Type Parameters
 
-• **T** *extends* keyof [`BaileysEventMap`](/api-reference/type-aliases/BaileysEventMap)
+• **T** *extends* keyof [`BaileysEventMap`](https://baileys.wiki/api-reference/type-aliases/BaileysEventMap)
 
 #### Parameters
 
@@ -24,7 +24,7 @@ Defined in: [src/Types/Events.ts:178](https://github.com/WhiskeySockets/Baileys/
 
 ##### arg
 
-[`BaileysEventMap`](/api-reference/type-aliases/BaileysEventMap)\[`T`]
+[`BaileysEventMap`](https://baileys.wiki/api-reference/type-aliases/BaileysEventMap)\[`T`]
 
 #### Returns
 
@@ -36,11 +36,11 @@ Defined in: [src/Types/Events.ts:178](https://github.com/WhiskeySockets/Baileys/
 
 > **off**\<`T`>(`event`, `listener`): `void`
 
-Defined in: [src/Types/Events.ts:176](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L176)
+Defined in: [baileys/src/Types/Events.ts:176](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L176)
 
 #### Type Parameters
 
-• **T** *extends* keyof [`BaileysEventMap`](/api-reference/type-aliases/BaileysEventMap)
+• **T** *extends* keyof [`BaileysEventMap`](https://baileys.wiki/api-reference/type-aliases/BaileysEventMap)
 
 #### Parameters
 
@@ -62,11 +62,11 @@ Defined in: [src/Types/Events.ts:176](https://github.com/WhiskeySockets/Baileys/
 
 > **on**\<`T`>(`event`, `listener`): `void`
 
-Defined in: [src/Types/Events.ts:175](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L175)
+Defined in: [baileys/src/Types/Events.ts:175](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L175)
 
 #### Type Parameters
 
-• **T** *extends* keyof [`BaileysEventMap`](/api-reference/type-aliases/BaileysEventMap)
+• **T** *extends* keyof [`BaileysEventMap`](https://baileys.wiki/api-reference/type-aliases/BaileysEventMap)
 
 #### Parameters
 
@@ -88,11 +88,11 @@ Defined in: [src/Types/Events.ts:175](https://github.com/WhiskeySockets/Baileys/
 
 > **removeAllListeners**\<`T`>(`event`): `void`
 
-Defined in: [src/Types/Events.ts:177](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Events.ts#L177)
+Defined in: [baileys/src/Types/Events.ts:177](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L177)
 
 #### Type Parameters
 
-• **T** *extends* keyof [`BaileysEventMap`](/api-reference/type-aliases/BaileysEventMap)
+• **T** *extends* keyof [`BaileysEventMap`](https://baileys.wiki/api-reference/type-aliases/BaileysEventMap)
 
 #### Parameters
 

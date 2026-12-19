@@ -2,16 +2,16 @@
 
 > Function xmppSignedPreKey in the Baileys API.
 
-> **xmppSignedPreKey**(`key`): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **xmppSignedPreKey**(`key`): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/Utils/signal.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L71)
+Defined in: [baileys/src/Utils/signal.ts:71](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L71)
 
 ## Parameters
 
 ### key
 
-[`SignedKeyPair`](/api-reference/type-aliases/SignedKeyPair)
+[`SignedKeyPair`](https://baileys.wiki/api-reference/type-aliases/SignedKeyPair)
 
 ## Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)

@@ -4,7 +4,7 @@
 
 > **jidEncode**(`user`, `server`, `device`?, `agent`?): `string`
 
-Defined in: [src/WABinary/jid-utils.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L51)
+Defined in: [baileys/src/WABinary/jid-utils.ts:51](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L51)
 
 ## Parameters
 
@@ -14,7 +14,7 @@ Defined in: [src/WABinary/jid-utils.ts:51](https://github.com/WhiskeySockets/Bai
 
 ### server
 
-[`JidServer`](/api-reference/type-aliases/JidServer)
+[`JidServer`](https://baileys.wiki/api-reference/type-aliases/JidServer)
 
 ### device?
 

@@ -2,15 +2,15 @@
 
 > Function downloadAndProcessHistorySyncNotification in the Baileys API.
 
-> **downloadAndProcessHistorySyncNotification**(`msg`, `options`, `logger`?): `Promise`\<\{ `chats`: [`Chat`](/api-reference/type-aliases/Chat)\[]; `contacts`: [`Contact`](/api-reference/interfaces/Contact)\[]; `lidPnMappings`: [`LIDMapping`](/api-reference/type-aliases/LIDMapping)\[]; `messages`: [`WAMessage`](/api-reference/type-aliases/WAMessage)\[]; `pastParticipants`: `undefined` | `null` | [`IPastParticipants`](/proto-reference/interfaces/IPastParticipants)\[]; `progress`: `undefined` | `null` | `number`; `syncType`: `undefined` | `null` | [`HistorySyncType`](/proto-reference/HistorySync/enumerations/HistorySyncType); }>
+> **downloadAndProcessHistorySyncNotification**(`msg`, `options`, `logger`?, `host`?): `Promise`\<\{ `chats`: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)\[]; `contacts`: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)\[]; `lidPnMappings`: [`LIDMapping`](https://baileys.wiki/api-reference/type-aliases/LIDMapping)\[]; `messages`: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)\[]; `pastParticipants`: `undefined` | `null` | `IPastParticipants`\[]; `progress`: `undefined` | `null` | `number`; `syncType`: `undefined` | `null` | `HistorySyncType`; }>
 
-Defined in: [src/Utils/history.ts:142](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/history.ts#L142)
+Defined in: [baileys/src/Utils/history.ts:146](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L146)
 
 ## Parameters
 
 ### msg
 
-[`IHistorySyncNotification`](/proto-reference/Message/interfaces/IHistorySyncNotification)
+`IHistorySyncNotification`
 
 ### options
 
@@ -20,6 +20,10 @@ Defined in: [src/Utils/history.ts:142](https://github.com/WhiskeySockets/Baileys
 
 `ILogger`
 
+### host?
+
+`string`
+
 ## Returns
 
-`Promise`\<\{ `chats`: [`Chat`](/api-reference/type-aliases/Chat)\[]; `contacts`: [`Contact`](/api-reference/interfaces/Contact)\[]; `lidPnMappings`: [`LIDMapping`](/api-reference/type-aliases/LIDMapping)\[]; `messages`: [`WAMessage`](/api-reference/type-aliases/WAMessage)\[]; `pastParticipants`: `undefined` | `null` | [`IPastParticipants`](/proto-reference/interfaces/IPastParticipants)\[]; `progress`: `undefined` | `null` | `number`; `syncType`: `undefined` | `null` | [`HistorySyncType`](/proto-reference/HistorySync/enumerations/HistorySyncType); }>
+`Promise`\<\{ `chats`: [`Chat`](https://baileys.wiki/api-reference/type-aliases/Chat)\[]; `contacts`: [`Contact`](https://baileys.wiki/api-reference/interfaces/Contact)\[]; `lidPnMappings`: [`LIDMapping`](https://baileys.wiki/api-reference/type-aliases/LIDMapping)\[]; `messages`: [`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage)\[]; `pastParticipants`: `undefined` | `null` | `IPastParticipants`\[]; `progress`: `undefined` | `null` | `number`; `syncType`: `undefined` | `null` | `HistorySyncType`; }>

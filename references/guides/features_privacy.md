@@ -17,7 +17,7 @@ Pass `true` to force a fresh fetch from WhatsApp.
 
 ```typescript theme={null}
 const privacySettings = await sock.fetchPrivacySettings(true)
-console.log('privacy settings: ' + privacySettings)
+console.log('privacy settings:', privacySettings)
 ```
 
 ## Fetch your block list
@@ -29,6 +29,17 @@ const response = await sock.fetchBlocklist()
 console.log(response)
 ```
 
+Baileys fetches the block list when the socket connects, unless you set `fireInitQueries: false`. When you block or unblock someone, here or on another device, Baileys emits `blocklist.update` with one JID per event:
+
+```typescript theme={null}
+sock.ev.on('blocklist.update', ({ blocklist, type }) => {
+  // type is 'add' (blocked) or 'remove' (unblocked)
+  console.log(type, blocklist)
+})
+```
+
+`fetchBlocklist` emits `blocklist.set` with the full list. Baileys also calls it when the connection opens.
+
 ## Update last seen privacy
 
 Controls who can see the last time you were active on WhatsApp.
@@ -38,12 +49,12 @@ const value = 'all' // 'contacts' | 'contact_blacklist' | 'none'
 await sock.updateLastSeenPrivacy(value)
 ```
 
-| Value                 | Who can see your last seen  |
-| --------------------- | --------------------------- |
-| `'all'`               | Everyone                    |
-| `'contacts'`          | Your contacts only          |
-| `'contact_blacklist'` | Everyone except a blacklist |
-| `'none'`              | Nobody                      |
+| Value | Who can see your last seen |
+| - | - |
+| `'all'` | Everyone |
+| `'contacts'` | Your contacts only |
+| `'contact_blacklist'` | Your contacts except people you exclude |
+| `'none'` | Nobody |
 
 ## Update online privacy
 
@@ -54,9 +65,9 @@ const value = 'all' // 'match_last_seen'
 await sock.updateOnlinePrivacy(value)
 ```
 
-| Value               | Who can see your online status          |
-| ------------------- | --------------------------------------- |
-| `'all'`             | Everyone                                |
+| Value | Who can see your online status |
+| - | - |
+| `'all'` | Everyone |
 | `'match_last_seen'` | Same audience as your last seen setting |
 
 ## Update profile picture privacy
@@ -68,28 +79,28 @@ const value = 'all' // 'contacts' | 'contact_blacklist' | 'none'
 await sock.updateProfilePicturePrivacy(value)
 ```
 
-| Value                 | Who can see your profile picture |
-| --------------------- | -------------------------------- |
-| `'all'`               | Everyone                         |
-| `'contacts'`          | Your contacts only               |
-| `'contact_blacklist'` | Everyone except a blacklist      |
-| `'none'`              | Nobody                           |
+| Value | Who can see your profile picture |
+| - | - |
+| `'all'` | Everyone |
+| `'contacts'` | Your contacts only |
+| `'contact_blacklist'` | Your contacts except people you exclude |
+| `'none'` | Nobody |
 
-## Update status privacy
+## Update about privacy
 
-Controls who can see your WhatsApp Status (Stories) updates.
+Controls who can see your About text. `updateStatusPrivacy` sets the `status` privacy category, which is the About text, not Status updates.
 
 ```typescript theme={null}
 const value = 'all' // 'contacts' | 'contact_blacklist' | 'none'
 await sock.updateStatusPrivacy(value)
 ```
 
-| Value                 | Who can see your status updates |
-| --------------------- | ------------------------------- |
-| `'all'`               | Everyone                        |
-| `'contacts'`          | Your contacts only              |
-| `'contact_blacklist'` | Everyone except a blacklist     |
-| `'none'`              | Nobody                          |
+| Value | Who can see your About text |
+| - | - |
+| `'all'` | Everyone |
+| `'contacts'` | Your contacts only |
+| `'contact_blacklist'` | Your contacts except people you exclude |
+| `'none'` | Nobody |
 
 ## Update read receipts privacy
 
@@ -100,14 +111,14 @@ const value = 'all' // 'none'
 await sock.updateReadReceiptsPrivacy(value)
 ```
 
-| Value    | Behavior                       |
-| -------- | ------------------------------ |
-| `'all'`  | Send read receipts to everyone |
-| `'none'` | Disable read receipts          |
+| Value | Behavior |
+| - | - |
+| `'all'` | Send read receipts to everyone |
+| `'none'` | Disable read receipts |
 
-<Note>
-  When you disable read receipts, you also stop receiving them from others.
-</Note>
+> [!NOTE]
+>
+> When you disable read receipts, you also stop receiving them from others.
 
 ## Update groups add privacy
 
@@ -118,11 +129,11 @@ const value = 'all' // 'contacts' | 'contact_blacklist'
 await sock.updateGroupsAddPrivacy(value)
 ```
 
-| Value                 | Who can add you to groups   |
-| --------------------- | --------------------------- |
-| `'all'`               | Anyone                      |
-| `'contacts'`          | Your contacts only          |
-| `'contact_blacklist'` | Everyone except a blacklist |
+| Value | Who can add you to groups |
+| - | - |
+| `'all'` | Anyone |
+| `'contacts'` | Your contacts only |
+| `'contact_blacklist'` | Your contacts except people you exclude |
 
 ## Update default disappearing message mode
 
@@ -133,13 +144,37 @@ const ephemeral = 86400
 await sock.updateDefaultDisappearingMode(ephemeral)
 ```
 
-| Duration | Seconds   |
-| -------- | --------- |
-| Off      | `0`       |
-| 24 hours | `86400`   |
-| 7 days   | `604800`  |
-| 90 days  | `7776000` |
+| Duration | Seconds |
+| - | - |
+| Off | `0` |
+| 24 hours | `86400` |
+| 7 days | `604800` |
+| 90 days | `7776000` |
 
-<Tip>
-  This default applies to new chats only. It does not retroactively change existing conversations.
-</Tip>
+> [!TIP]
+>
+> This default applies to new chats only. It does not retroactively change existing conversations.
+
+## Update who can message you
+
+```typescript theme={null}
+await sock.updateMessagesPrivacy('contacts') // or 'all'
+```
+
+## Update who can call you
+
+```typescript theme={null}
+await sock.updateCallPrivacy('known') // or 'all'
+```
+
+`'known'` limits calls to people you know. `'all'` allows everyone.
+
+## Disable link previews
+
+`updateDisableLinkPreviewsPrivacy` turns off the link previews WhatsApp generates on your devices. It is an app state setting and does not change link previews that Baileys generates when you send a message.
+
+```typescript theme={null}
+await sock.updateDisableLinkPreviewsPrivacy(true)
+```
+
+Changes made on another device arrive as `settings.update` with `setting: 'disableLinkPreviews'`.

@@ -4,13 +4,13 @@
 
 > **downloadContentFromMessage**(`__namedParameters`, `type`, `opts`): `Promise`\<`Transform`>
 
-Defined in: [src/Utils/messages-media.ts:531](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L531)
+Defined in: [baileys/src/Utils/messages-media.ts:620](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L620)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`DownloadableMessage`](/api-reference/type-aliases/DownloadableMessage)
+[`DownloadableMessage`](https://baileys.wiki/api-reference/type-aliases/DownloadableMessage)
 
 ### type
 
@@ -18,7 +18,7 @@ Defined in: [src/Utils/messages-media.ts:531](https://github.com/WhiskeySockets/
 
 ### opts
 
-[`MediaDownloadOptions`](/api-reference/type-aliases/MediaDownloadOptions) = `{}`
+[`MediaDownloadOptions`](https://baileys.wiki/api-reference/type-aliases/MediaDownloadOptions) = `{}`
 
 ## Returns
 

@@ -4,7 +4,7 @@
 
 > **derivePairingCodeKey**(`pairingCode`, `salt`): `Promise`\<`Buffer`\<`ArrayBufferLike`>>
 
-Defined in: [src/Utils/crypto.ts:122](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L122)
+Defined in: [baileys/src/Utils/crypto.ts:123](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L123)
 
 ## Parameters
 

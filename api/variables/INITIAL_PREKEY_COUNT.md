@@ -4,4 +4,4 @@
 
 > `const` **INITIAL\_PREKEY\_COUNT**: `812` = `812`
 
-Defined in: [src/Defaults/index.ts:142](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L142)
+Defined in: [baileys/src/Defaults/index.ts:144](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L144)

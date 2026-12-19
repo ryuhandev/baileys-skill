@@ -4,15 +4,21 @@
 
 > **makeNoiseHandler**(`__namedParameters`): `object`
 
-Defined in: [src/Utils/noise-handler.ts:52](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/noise-handler.ts#L52)
+Defined in: [baileys/src/Utils/noise-handler.ts:113](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L113)
 
 ## Parameters
 
 ### \_\_namedParameters
 
+#### certificateRoot?
+
+[`NoiseCertificateRoot`](https://baileys.wiki/api-reference/type-aliases/NoiseCertificateRoot)
+
+overrides WhatsApp's root for the server certificate check; only for test servers
+
 #### keyPair
 
-[`KeyPair`](/api-reference/type-aliases/KeyPair)
+[`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 #### logger
 
@@ -46,17 +52,20 @@ Defined in: [src/Utils/noise-handler.ts:52](https://github.com/WhiskeySockets/Ba
 
 ### decodeFrame()
 
-> **decodeFrame**: (`newData`, `onFrame`) => `Promise`\<`void`>
+> **decodeFrame**: (`data`, `onFrame`) => `Promise`\<`void`>
 
 #### Parameters
 
-##### newData
+##### data
 
 `Uint8Array`\<`ArrayBufferLike`> | `Buffer`\<`ArrayBufferLike`>
 
 ##### onFrame
 
-(`buff`) => `void`
+`OnNoiseFrame`
+
+Callback with the signature `(frame: Uint8Array | BinaryNode) => void`.
+It receives raw bytes during the handshake and a decoded [BinaryNode](https://baileys.wiki/api-reference/type-aliases/BinaryNode.md) in transport mode.
 
 #### Returns
 
@@ -64,17 +73,17 @@ Defined in: [src/Utils/noise-handler.ts:52](https://github.com/WhiskeySockets/Ba
 
 ### decrypt()
 
-> **decrypt**: (`ciphertext`) => `Uint8Array`
+> **decrypt**: (`data`) => `Uint8Array`\<`ArrayBufferLike`>
 
 #### Parameters
 
-##### ciphertext
+##### data
 
 `Uint8Array`
 
 #### Returns
 
-`Uint8Array`
+`Uint8Array`\<`ArrayBufferLike`>
 
 ### encodeFrame()
 
@@ -92,17 +101,17 @@ Defined in: [src/Utils/noise-handler.ts:52](https://github.com/WhiskeySockets/Ba
 
 ### encrypt()
 
-> **encrypt**: (`plaintext`) => `Uint8Array`
+> **encrypt**: (`data`) => `Uint8Array`\<`ArrayBufferLike`>
 
 #### Parameters
 
-##### plaintext
+##### data
 
 `Uint8Array`
 
 #### Returns
 
-`Uint8Array`
+`Uint8Array`\<`ArrayBufferLike`>
 
 ### finishInit()
 
@@ -134,11 +143,11 @@ Defined in: [src/Utils/noise-handler.ts:52](https://github.com/WhiskeySockets/Ba
 
 ##### \_\_namedParameters
 
-[`HandshakeMessage`](/proto-reference/classes/HandshakeMessage)
+`HandshakeMessage`
 
 ##### noiseKey
 
-[`KeyPair`](/api-reference/type-aliases/KeyPair)
+[`KeyPair`](https://baileys.wiki/api-reference/type-aliases/KeyPair)
 
 #### Returns
 

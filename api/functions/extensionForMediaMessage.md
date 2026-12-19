@@ -4,13 +4,13 @@
 
 > **extensionForMediaMessage**(`message`): `string`
 
-Defined in: [src/Utils/messages-media.ts:655](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L655)
+Defined in: [baileys/src/Utils/messages-media.ts:796](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L796)
 
 ## Parameters
 
 ### message
 
-[`IMessage`](/proto-reference/interfaces/IMessage)
+`IMessage`
 
 ## Returns
 

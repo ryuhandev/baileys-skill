@@ -4,4 +4,4 @@
 
 > `const` **UNAUTHORIZED\_CODES**: `number`\[]
 
-Defined in: [src/Defaults/index.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L9)
+Defined in: [baileys/src/Defaults/index.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L10)

@@ -4,7 +4,7 @@
 
 > **CurveKeyPair**: `object`
 
-Defined in: [src/Types/index.ts:68](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/index.ts#L68)
+Defined in: [baileys/src/Types/index.ts:68](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L68)
 
 ## Type declaration
 

@@ -4,7 +4,7 @@
 
 > **SignalKeyStore**: `object`
 
-Defined in: [src/Types/Auth.ts:91](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Auth.ts#L91)
+Defined in: [baileys/src/Types/Auth.ts:100](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L100)
 
 ## Type declaration
 
@@ -20,7 +20,7 @@ clear all the data in the store
 
 #### Type Parameters
 
-• **T** *extends* keyof [`SignalDataTypeMap`](/api-reference/type-aliases/SignalDataTypeMap)
+• **T** *extends* keyof [`SignalDataTypeMap`](https://baileys.wiki/api-reference/type-aliases/SignalDataTypeMap)
 
 #### Parameters
 
@@ -36,13 +36,53 @@ clear all the data in the store
 
 `Awaitable`\<\{}>
 
+### list()?
+
+Enumerate every (id, value) pair for a type. Optional so existing user-implemented
+stores keep compiling; required by `migrateAuthState` and bulk operations. Adapters
+should stream rather than buffer the whole result set into memory.
+
+#### Type Parameters
+
+• **T** *extends* keyof [`SignalDataTypeMap`](https://baileys.wiki/api-reference/type-aliases/SignalDataTypeMap)
+
+#### Parameters
+
+##### type
+
+`T`
+
+#### Returns
+
+`AsyncIterable`\<readonly \[`string`, [`SignalDataTypeMap`](https://baileys.wiki/api-reference/type-aliases/SignalDataTypeMap)\[`T`]]>
+
+### listIds()?
+
+Ids-only fast path for enumeration. Optional. Adapters that can satisfy this
+without reading values (e.g. SQL `SELECT id`) should implement it; callers that
+need values can still fall back to `list`.
+
+#### Type Parameters
+
+• **T** *extends* keyof [`SignalDataTypeMap`](https://baileys.wiki/api-reference/type-aliases/SignalDataTypeMap)
+
+#### Parameters
+
+##### type
+
+`T`
+
+#### Returns
+
+`AsyncIterable`\<`string`>
+
 ### set()
 
 #### Parameters
 
 ##### data
 
-[`SignalDataSet`](/api-reference/type-aliases/SignalDataSet)
+[`SignalDataSet`](https://baileys.wiki/api-reference/type-aliases/SignalDataSet)
 
 #### Returns
 

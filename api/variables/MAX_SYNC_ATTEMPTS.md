@@ -4,4 +4,4 @@
 
 > `const` **MAX\_SYNC\_ATTEMPTS**: `2` = `2`
 
-Defined in: [src/Utils/chat-utils.ts:143](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L143)
+Defined in: [baileys/src/Utils/chat-utils.ts:171](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L171)

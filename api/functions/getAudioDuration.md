@@ -4,7 +4,7 @@
 
 > **getAudioDuration**(`buffer`): `Promise`\<`undefined` | `number`>
 
-Defined in: [src/Utils/messages-media.ts:224](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages-media.ts#L224)
+Defined in: [baileys/src/Utils/messages-media.ts:224](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages-media.ts#L224)
 
 ## Parameters
 

@@ -4,13 +4,13 @@
 
 > **GetCatalogOptions**: `object`
 
-Defined in: [src/Types/Product.ts:78](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Product.ts#L78)
+Defined in: [baileys/src/Types/Product.ts:78](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L78)
 
 ## Type declaration
 
 ### cursor?
 
-> `optional` **cursor**: [`CatalogCursor`](/api-reference/type-aliases/CatalogCursor)
+> `optional` **cursor**: [`CatalogCursor`](https://baileys.wiki/api-reference/type-aliases/CatalogCursor)
 
 cursor to start from
 

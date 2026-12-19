@@ -4,7 +4,7 @@
 
 > **updateMessageWithReaction**(`msg`, `reaction`): `void`
 
-Defined in: [src/Utils/messages.ts:891](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/messages.ts#L891)
+Defined in: [baileys/src/Utils/messages.ts:891](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L891)
 
 Update the message with a new reaction
 
@@ -12,11 +12,11 @@ Update the message with a new reaction
 
 ### msg
 
-`Pick`\<[`WAMessage`](/api-reference/type-aliases/WAMessage), `"reactions"`>
+`Pick`\<[`WAMessage`](https://baileys.wiki/api-reference/type-aliases/WAMessage), `"reactions"`>
 
 ### reaction
 
-[`IReaction`](/proto-reference/interfaces/IReaction)
+`IReaction`
 
 ## Returns
 

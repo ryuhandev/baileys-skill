@@ -4,7 +4,9 @@ One file per exported symbol, mirrored verbatim from https://baileys.wiki/api-re
 
 | Symbol | Summary |
 | --- | --- |
+| [AuthFileCorruptError](./AuthFileCorruptError.md) | Error thrown by useMultiFileAuthState when a JSON file on disk is |
 | [BinaryInfo](./BinaryInfo.md) | Class BinaryInfo in the Baileys API. |
+| [LTHashMismatchError](./LTHashMismatchError.md) | Thrown when a patch's local and server LTHash MACs differ. |
 | [MessageRetryManager](./MessageRetryManager.md) | Class MessageRetryManager in the Baileys API. |
 | [USyncContactProtocol](./USyncContactProtocol.md) | Class USyncContactProtocol in the Baileys API. |
 | [USyncDeviceProtocol](./USyncDeviceProtocol.md) | Class USyncDeviceProtocol in the Baileys API. |

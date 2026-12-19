@@ -4,6 +4,6 @@
 
 > `const` **STATUS\_EXPIRY\_SECONDS**: `number`
 
-Defined in: [src/Defaults/index.ts:26](https://github.com/WhiskeySockets/Baileys/blob/master/src/Defaults/index.ts#L26)
+Defined in: [baileys/src/Defaults/index.ts:27](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L27)
 
 Status messages older than 24 hours are considered expired

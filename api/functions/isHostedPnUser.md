@@ -4,7 +4,7 @@
 
 > **isHostedPnUser**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:105](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L105)
+Defined in: [baileys/src/WABinary/jid-utils.ts:105](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L105)
 
 is the jid a hosted PN
 

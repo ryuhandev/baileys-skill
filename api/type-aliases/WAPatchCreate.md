@@ -4,7 +4,7 @@
 
 > **WAPatchCreate**: `object`
 
-Defined in: [src/Types/Chat.ts:52](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L52)
+Defined in: [baileys/src/Types/Chat.ts:52](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L52)
 
 ## Type declaration
 
@@ -18,12 +18,12 @@ Defined in: [src/Types/Chat.ts:52](https://github.com/WhiskeySockets/Baileys/blo
 
 ### operation
 
-> **operation**: [`SyncdOperation`](/proto-reference/SyncdMutation/enumerations/SyncdOperation)
+> **operation**: `proto.SyncdMutation.SyncdOperation`
 
 ### syncAction
 
-> **syncAction**: [`ISyncActionValue`](/proto-reference/interfaces/ISyncActionValue)
+> **syncAction**: `proto.ISyncActionValue`
 
 ### type
 
-> **type**: [`WAPatchName`](/api-reference/type-aliases/WAPatchName)
+> **type**: [`WAPatchName`](https://baileys.wiki/api-reference/type-aliases/WAPatchName)

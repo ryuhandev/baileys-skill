@@ -4,7 +4,7 @@
 
 > **promiseTimeout**\<`T`>(`ms`, `promise`): `Promise`\<`T`>
 
-Defined in: [src/Utils/generics.ts:151](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/generics.ts#L151)
+Defined in: [baileys/src/Utils/generics.ts:151](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L151)
 
 ## Type Parameters
 

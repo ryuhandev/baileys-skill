@@ -4,7 +4,7 @@
 
 > **aesDecryptGCM**(`ciphertext`, `key`, `iv`, `additionalData`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/crypto.ts:63](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L63)
+Defined in: [baileys/src/Utils/crypto.ts:64](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L64)
 
 decrypt AES 256 GCM;
 where the auth tag is suffixed to the ciphertext

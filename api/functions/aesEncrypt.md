@@ -4,7 +4,7 @@
 
 > **aesEncrypt**(`buffer`, `key`): `Buffer`\<`ArrayBuffer`>
 
-Defined in: [src/Utils/crypto.ts:97](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/crypto.ts#L97)
+Defined in: [baileys/src/Utils/crypto.ts:98](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/crypto.ts#L98)
 
 ## Parameters
 

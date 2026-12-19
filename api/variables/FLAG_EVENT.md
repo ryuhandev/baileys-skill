@@ -4,4 +4,4 @@
 
 > `const` **FLAG\_EVENT**: `1` = `1`
 
-Defined in: [src/WAM/constants.ts:22856](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAM/constants.ts#L22856)
+Defined in: [baileys/src/WAM/constants.ts:22856](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAM/constants.ts#L22856)

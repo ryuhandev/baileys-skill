@@ -2,7 +2,7 @@
 
 > Enumeration SyncState in the Baileys API.
 
-Defined in: [src/Types/State.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L4)
+Defined in: [baileys/src/Types/State.ts:4](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L4)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [src/Types/State.ts:4](https://github.com/WhiskeySockets/Baileys/blo
 
 > **AwaitingInitialSync**: `1`
 
-Defined in: [src/Types/State.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L8)
+Defined in: [baileys/src/Types/State.ts:8](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L8)
 
 Pending notifications received. Buffering events until we decide whether to sync or not.
 
@@ -20,7 +20,7 @@ Pending notifications received. Buffering events until we decide whether to sync
 
 > **Connecting**: `0`
 
-Defined in: [src/Types/State.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L6)
+Defined in: [baileys/src/Types/State.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L6)
 
 The socket is connecting, but we haven't received pending notifications yet.
 
@@ -30,7 +30,7 @@ The socket is connecting, but we haven't received pending notifications yet.
 
 > **Online**: `3`
 
-Defined in: [src/Types/State.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L12)
+Defined in: [baileys/src/Types/State.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L12)
 
 Initial sync is complete, or was skipped. The socket is fully operational and events are processed in real-time.
 
@@ -40,6 +40,6 @@ Initial sync is complete, or was skipped. The socket is fully operational and ev
 
 > **Syncing**: `2`
 
-Defined in: [src/Types/State.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/State.ts#L10)
+Defined in: [baileys/src/Types/State.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L10)
 
 The initial app state sync (history, etc.) is in progress. Buffering continues.

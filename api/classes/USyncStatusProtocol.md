@@ -2,7 +2,7 @@
 
 > Class USyncStatusProtocol in the Baileys API.
 
-Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncStatusProtocol.ts#L9)
+Defined in: [baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L9)
 
 ## Implements
 
@@ -12,11 +12,11 @@ Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:9](https://github.com/
 
 ### new USyncStatusProtocol()
 
-> **new USyncStatusProtocol**(): [`USyncStatusProtocol`](/api-reference/classes/USyncStatusProtocol)
+> **new USyncStatusProtocol**(): [`USyncStatusProtocol`](https://baileys.wiki/api-reference/classes/USyncStatusProtocol)
 
 #### Returns
 
-[`USyncStatusProtocol`](/api-reference/classes/USyncStatusProtocol)
+[`USyncStatusProtocol`](https://baileys.wiki/api-reference/classes/USyncStatusProtocol)
 
 ## Properties
 
@@ -24,7 +24,7 @@ Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:9](https://github.com/
 
 > **name**: `string` = `'status'`
 
-Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncStatusProtocol.ts#L10)
+Defined in: [baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts:10](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L10)
 
 The name of the protocol
 
@@ -36,15 +36,15 @@ The name of the protocol
 
 ### getQueryElement()
 
-> **getQueryElement**(): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+> **getQueryElement**(): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
-Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncStatusProtocol.ts#L12)
+Defined in: [baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts:12](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L12)
 
 Defines what goes inside the query part of a USyncQuery
 
 #### Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Implementation of
 
@@ -56,7 +56,7 @@ Defines what goes inside the query part of a USyncQuery
 
 > **getUserElement**(): `null`
 
-Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncStatusProtocol.ts#L19)
+Defined in: [baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts:19](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L19)
 
 Defines what goes inside the user part of a USyncQuery
 
@@ -72,9 +72,9 @@ Defines what goes inside the user part of a USyncQuery
 
 ### parser()
 
-> **parser**(`node`): `undefined` | [`StatusData`](/api-reference/type-aliases/StatusData)
+> **parser**(`node`): `undefined` | [`StatusData`](https://baileys.wiki/api-reference/type-aliases/StatusData)
 
-Defined in: [src/WAUSync/Protocols/USyncStatusProtocol.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/src/WAUSync/Protocols/USyncStatusProtocol.ts#L23)
+Defined in: [baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L23)
 
 Parse the result of the query
 
@@ -82,11 +82,11 @@ Parse the result of the query
 
 ##### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 #### Returns
 
-`undefined` | [`StatusData`](/api-reference/type-aliases/StatusData)
+`undefined` | [`StatusData`](https://baileys.wiki/api-reference/type-aliases/StatusData)
 
 Whatever the protocol is supposed to return
 

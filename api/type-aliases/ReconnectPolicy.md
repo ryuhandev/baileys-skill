@@ -1,0 +1,19 @@
+# ReconnectPolicy
+
+> Returns the delay in ms before reconnecting, or false to stay disconnected.
+
+> **ReconnectPolicy**: (`context`) => `number` | `false`
+
+Defined in: [baileys/src/Types/Socket.ts:200](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L200)
+
+Returns the delay in ms before reconnecting, or `false` to stay disconnected.
+
+## Parameters
+
+### context
+
+[`ReconnectContext`](https://baileys.wiki/api-reference/type-aliases/ReconnectContext)
+
+## Returns
+
+`number` | `false`

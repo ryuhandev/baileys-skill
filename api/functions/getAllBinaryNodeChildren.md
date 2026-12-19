@@ -2,16 +2,16 @@
 
 > Function getAllBinaryNodeChildren in the Baileys API.
 
-> **getAllBinaryNodeChildren**(`__namedParameters`): [`BinaryNode`](/api-reference/type-aliases/BinaryNode)\[]
+> **getAllBinaryNodeChildren**(`__namedParameters`): [`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)\[]
 
-Defined in: [src/WABinary/generic-utils.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/generic-utils.ts#L35)
+Defined in: [baileys/src/WABinary/generic-utils.ts:35](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L35)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ## Returns
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)\[]
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)\[]

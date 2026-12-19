@@ -4,7 +4,7 @@
 
 > **isJidMetaAI**(`jid`): `undefined` | `boolean`
 
-Defined in: [src/WABinary/jid-utils.ts:91](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L91)
+Defined in: [baileys/src/WABinary/jid-utils.ts:91](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L91)
 
 is the jid Meta AI
 

@@ -9,7 +9,7 @@ SOURCES:
 ## Entry point
 
 ```typescript
-import makeWASocket from '@whiskeysockets/baileys'
+import makeWASocket from 'baileys'
 const sock = makeWASocket(config /* UserFacingSocketConfig */)
 ```
 `UserFacingSocketConfig = Partial<SocketConfig> & { auth: AuthenticationState }` —
@@ -30,7 +30,7 @@ Guide-documented defaults are given where the official docs state them; otherwis
 | `markOnlineOnConnect` | `boolean` (default **true**) | true ⇒ phone stops receiving push notifications while socket is online. Set false for background bots. |
 | `syncFullHistory` | `boolean` (default **true** per guide) | Request full history on first connect (delivered via `messaging-history.set`). Heavy on large accounts. |
 | `shouldSyncHistoryMessage` | `(msg) => boolean` | Return false to skip history sync entirely. |
-| `getMessage` | `(key: WAMessageKey) => Promise<proto.IMessage \| undefined>` | CRITICAL. Used for (1) message retry re-encryption, (2) poll vote decryption. Without it both silently fail. |
+| `getMessage` | `(key: WAMessageKey) => Promise<proto.IMessage \| undefined>` | Callback for (1) retry resends when a sent message misses `recentMessageCache`, and (2) message-secret fallback when no stored `message-secret` record exists (e.g. pre-7.2.0, deleted, or unreadable records). Key by `remoteJid`, `id`, and `fromMe`, and do not drop `fromMe: false`. |
 | `cachedGroupMetadata` | `(jid) => Promise<GroupMetadata \| undefined>` | Group sends need participant lists for sender-key sessions; cache to avoid a network hit per message (rate-limit/ban risk without it). |
 | `msgRetryCounterCache` | `CacheStore` (optional) | Counts per-message retry attempts, prevents infinite retry loops. Keep it OUTSIDE your startSock function so counts survive restarts. |
 | `maxMsgRetryCount` | `number` (default **5**) | Max resend retries before giving up. |
@@ -53,7 +53,8 @@ Guide-documented defaults are given where the official docs state them; otherwis
 | `userDevicesCache?` | `CacheStore` | Cache of user device lists. |
 | `placeholderResendCache?` | `CacheStore` | Cache for placeholder resend requests. |
 | `customUploadHosts` | `MediaConnInfo['hosts']` | Override media upload hosts. |
-| `waWebSocketUrl` | `string \| URL` | WS endpoint override. |
+| `waWebSocketUrl` | `string \| URL` | WS endpoint override. Change it only for a mock server. |
+| `noiseCertificateRoot` | `NoiseCertificateRoot` | Root key the server's Noise certificate must chain to. Set it only for a mock or test server (https://baileys.wiki/concepts/socket-config.md). |
 | `agent?` | (HTTP agent) | Proxy/agent for the WS connection. |
 | `fetchAgent?` | (HTTP agent) | Agent for HTTP fetches. |
 | `options` | `RequestInit` | Extra fetch options. |
@@ -142,8 +143,8 @@ spelling), `getCatalog`, `getCollections`, `getOrderDetails`, `productCreate`,
 ```typescript
 import makeWASocket, {
   Browsers, CacheStore, makeCacheableSignalKeyStore, useMultiFileAuthState,
-  isJidBroadcast, fetchLatestBaileysVersion, proto,
-} from '@whiskeysockets/baileys'
+  isJidBroadcast, fetchLatestBaileysVersion, proto, type WAMessageKey,
+} from 'baileys'
 import NodeCache from '@cacheable/node-cache'
 import P from 'pino'
 
@@ -151,6 +152,7 @@ const logger = P({ level: 'silent' })
 const msgRetryCounterCache = new NodeCache() as CacheStore
 const groupCache = new NodeCache({ stdTTL: 5 * 60, useClones: false })
 const messageStore = new Map<string, proto.IMessage>()
+const storeKey = (key: WAMessageKey) => `${key.remoteJid}:${key.id}:${key.fromMe ? 'me' : 'them'}`
 
 async function startSock() {
   const { state, saveCreds } = await useMultiFileAuthState('baileys_auth_info')
@@ -167,7 +169,7 @@ async function startSock() {
     msgRetryCounterCache,
     maxMsgRetryCount: 5,
     shouldIgnoreJid: (jid) => isJidBroadcast(jid),
-    getMessage: async (key) => messageStore.get(`${key.remoteJid}:${key.id}`),
+    getMessage: async (key) => messageStore.get(storeKey(key)),
     cachedGroupMetadata: async (jid) => groupCache.get(jid),
   })
 
@@ -175,7 +177,7 @@ async function startSock() {
   sock.ev.on('messages.upsert', ({ messages }) => {
     for (const msg of messages) {
       if (msg.key.id && msg.message)
-        messageStore.set(`${msg.key.remoteJid}:${msg.key.id}`, msg.message)
+        messageStore.set(storeKey(msg.key), msg.message)
     }
   })
   sock.ev.on('groups.update', async ([event]) => {
@@ -187,5 +189,38 @@ async function startSock() {
   return sock
 }
 ```
+
+## Connection lifecycle (v7.1.0+, autoConnect / reconnect)
+
+SOURCES (section):
+- https://baileys.wiki/concepts/connection.md
+- https://baileys.wiki/api-reference/functions/defaultReconnectPolicy.md
+- `lib/Types/Socket.d.ts:79-91,247`, `lib/Socket/socket.d.ts:38-39`, `lib/Socket/Client/websocket.d.ts:5,9`, `lib/Types/State.d.ts:16-29` (`baileys@7.2.4`)
+
+- `autoConnect?: boolean` (default `true`): with `autoConnect: true`, the socket
+  connects on creation and is destroyed on close. With `autoConnect: false`, the
+  socket starts `'idle'`, you call `await sock.connect()`, and after a disconnect the
+  socket stays usable and reconnects according to `reconnect`.
+- `sock.connect(): Promise<void>` opens/logs in; `sock.disconnect(error?: Error): Promise<void>`
+  closes without destroying (when `autoConnect: false`); `sock.destroy(error?)` closes
+  and releases caches/listeners permanently; `sock.end(error)` closes and destroys.
+- `sock.status` / `sock.getStatus()` report `SocketStatus`:
+  `'idle' | 'connecting' | 'open' | 'closing' | 'reconnecting' | 'closed' | 'destroyed'`.
+- `reconnect?: boolean | ReconnectPolicy` (only with `autoConnect: false`; ignored with
+  a warning when `autoConnect: true`). `ReconnectPolicy` is
+  `(context: ReconnectContext) => number | false`.
+- `defaultReconnectPolicy`: reconnects immediately on `restartRequired` (515); stops on
+  `loggedOut` (401), `forbidden` (403), `multideviceMismatch` (411),
+  `connectionReplaced` (440), `disconnect()`, `logout()`, or when not paired yet;
+  otherwise backs off 1 s, 2 s, 4 s ... up to 30 s plus up to 250 ms jitter.
+- WebSocket client exposes `get isOpen(): boolean` and `connect(): void`
+  (`lib/Socket/Client/websocket.d.ts:5,9`, abstract at `lib/Socket/Client/types.d.ts:7,18`).
+- Account limits (https://baileys.wiki/concepts/connection.md):
+  `fetchAccountReachoutTimelock()` and `fetchNewChatMessageCap()`.
+- Keep-alive (v7.2.3+, https://baileys.wiki/release-notes/v7-2-3.md): if a ping fails
+  or gets no answer within `keepAliveIntervalMs + 5 s`, the connection closes with
+  `DisconnectReason.connectionLost` (408).
+- Media proxy (v7.2.3+, https://baileys.wiki/release-notes/v7-2-3.md): `fetchAgent`
+  applies to media downloads, history sync, and app state downloads as well as uploads.
 
 Related: authentication.md, events.md, errors.md, data-store.md.

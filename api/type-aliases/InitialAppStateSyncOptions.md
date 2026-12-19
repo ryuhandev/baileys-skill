@@ -4,10 +4,10 @@
 
 > **InitialAppStateSyncOptions**: `object`
 
-Defined in: [src/Types/Chat.ts:137](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Chat.ts#L137)
+Defined in: [baileys/src/Types/Chat.ts:137](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L137)
 
 ## Type declaration
 
 ### accountSettings
 
-> **accountSettings**: [`AccountSettings`](/api-reference/type-aliases/AccountSettings)
+> **accountSettings**: [`AccountSettings`](https://baileys.wiki/api-reference/type-aliases/AccountSettings)

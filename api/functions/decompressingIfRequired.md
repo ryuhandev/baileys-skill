@@ -4,7 +4,7 @@
 
 > **decompressingIfRequired**(`buffer`): `Promise`\<`Buffer`\<`ArrayBufferLike`>>
 
-Defined in: [src/WABinary/decode.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/decode.ts#L9)
+Defined in: [baileys/src/WABinary/decode.ts:9](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L9)
 
 ## Parameters
 

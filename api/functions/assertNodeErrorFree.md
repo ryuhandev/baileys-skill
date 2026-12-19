@@ -4,13 +4,13 @@
 
 > **assertNodeErrorFree**(`node`): `void`
 
-Defined in: [src/WABinary/generic-utils.ts:66](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/generic-utils.ts#L66)
+Defined in: [baileys/src/WABinary/generic-utils.ts:66](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L66)
 
 ## Parameters
 
 ### node
 
-[`BinaryNode`](/api-reference/type-aliases/BinaryNode)
+[`BinaryNode`](https://baileys.wiki/api-reference/type-aliases/BinaryNode)
 
 ## Returns
 

@@ -2,7 +2,7 @@
 
 > Interface SessionRecreateHistory in the Baileys API.
 
-Defined in: [src/Utils/message-retry-manager.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/message-retry-manager.ts#L23)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:23](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L23)
 
 ## Indexable
 

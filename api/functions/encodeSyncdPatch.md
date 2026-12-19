@@ -2,15 +2,15 @@
 
 > Function encodeSyncdPatch in the Baileys API.
 
-> **encodeSyncdPatch**(`__namedParameters`, `myAppStateKeyId`, `state`, `getAppStateSyncKey`): `Promise`\<\{ `patch`: [`ISyncdPatch`](/proto-reference/interfaces/ISyncdPatch); `state`: [`LTHashState`](/api-reference/type-aliases/LTHashState); }>
+> **encodeSyncdPatch**(`__namedParameters`, `myAppStateKeyId`, `state`, `getAppStateSyncKey`): `Promise`\<\{ `patch`: `ISyncdPatch`; `state`: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState); }>
 
-Defined in: [src/Utils/chat-utils.ts:163](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/chat-utils.ts#L163)
+Defined in: [baileys/src/Utils/chat-utils.ts:191](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-utils.ts#L191)
 
 ## Parameters
 
 ### \_\_namedParameters
 
-[`WAPatchCreate`](/api-reference/type-aliases/WAPatchCreate)
+[`WAPatchCreate`](https://baileys.wiki/api-reference/type-aliases/WAPatchCreate)
 
 ### myAppStateKeyId
 
@@ -18,7 +18,7 @@ Defined in: [src/Utils/chat-utils.ts:163](https://github.com/WhiskeySockets/Bail
 
 ### state
 
-[`LTHashState`](/api-reference/type-aliases/LTHashState)
+[`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState)
 
 ### getAppStateSyncKey
 
@@ -26,4 +26,4 @@ Defined in: [src/Utils/chat-utils.ts:163](https://github.com/WhiskeySockets/Bail
 
 ## Returns
 
-`Promise`\<\{ `patch`: [`ISyncdPatch`](/proto-reference/interfaces/ISyncdPatch); `state`: [`LTHashState`](/api-reference/type-aliases/LTHashState); }>
+`Promise`\<\{ `patch`: `ISyncdPatch`; `state`: [`LTHashState`](https://baileys.wiki/api-reference/type-aliases/LTHashState); }>

@@ -2,9 +2,9 @@
 
 > get the next N keys for upload or processing
 
-> **getNextPreKeys**(`__namedParameters`, `count`): `Promise`\<\{ `preKeys`: \{}; `update`: `Partial`\<[`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)>; }>
+> **getNextPreKeys**(`__namedParameters`, `count`): `Promise`\<\{ `preKeys`: \{}; `update`: `Partial`\<[`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)>; }>
 
-Defined in: [src/Utils/signal.ts:225](https://github.com/WhiskeySockets/Baileys/blob/master/src/Utils/signal.ts#L225)
+Defined in: [baileys/src/Utils/signal.ts:232](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L232)
 
 get the next N keys for upload or processing
 
@@ -12,7 +12,7 @@ get the next N keys for upload or processing
 
 ### \_\_namedParameters
 
-[`AuthenticationState`](/api-reference/type-aliases/AuthenticationState)
+[`AuthenticationState`](https://baileys.wiki/api-reference/type-aliases/AuthenticationState)
 
 ### count
 
@@ -22,4 +22,4 @@ number of pre-keys to get or generate
 
 ## Returns
 
-`Promise`\<\{ `preKeys`: \{}; `update`: `Partial`\<[`AuthenticationCreds`](/api-reference/type-aliases/AuthenticationCreds)>; }>
+`Promise`\<\{ `preKeys`: \{}; `update`: `Partial`\<[`AuthenticationCreds`](https://baileys.wiki/api-reference/type-aliases/AuthenticationCreds)>; }>

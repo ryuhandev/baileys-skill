@@ -2,9 +2,9 @@
 
 > Type Alias PatchedMessageWithRecipientJID in the Baileys API.
 
-> **PatchedMessageWithRecipientJID**: [`IMessage`](/proto-reference/interfaces/IMessage) & `object`
+> **PatchedMessageWithRecipientJID**: `proto.IMessage` & `object`
 
-Defined in: [src/Types/Socket.ts:31](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Socket.ts#L31)
+Defined in: [baileys/src/Types/Socket.ts:32](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L32)
 
 ## Type declaration
 

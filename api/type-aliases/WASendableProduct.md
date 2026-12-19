@@ -2,12 +2,12 @@
 
 > Type Alias WASendableProduct in the Baileys API.
 
-> **WASendableProduct**: `Omit`\<[`IProductSnapshot`](/proto-reference/Message/ProductMessage/interfaces/IProductSnapshot), `"productImage"`> & `object`
+> **WASendableProduct**: `Omit`\<`proto.Message.ProductMessage.IProductSnapshot`, `"productImage"`> & `object`
 
-Defined in: [src/Types/Message.ts:228](https://github.com/WhiskeySockets/Baileys/blob/master/src/Types/Message.ts#L228)
+Defined in: [baileys/src/Types/Message.ts:228](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L228)
 
 ## Type declaration
 
 ### productImage
 
-> **productImage**: [`WAMediaUpload`](/api-reference/type-aliases/WAMediaUpload)
+> **productImage**: [`WAMediaUpload`](https://baileys.wiki/api-reference/type-aliases/WAMediaUpload)

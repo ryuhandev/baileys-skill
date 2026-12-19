@@ -4,4 +4,4 @@
 
 > `const` **META\_AI\_JID**: `"13135550002@c.us"` = `'13135550002@c.us'`
 
-Defined in: [src/WABinary/jid-utils.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L6)
+Defined in: [baileys/src/WABinary/jid-utils.ts:6](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L6)

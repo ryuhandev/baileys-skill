@@ -2,9 +2,9 @@
 
 > Function getServerFromDomainType in the Baileys API.
 
-> **getServerFromDomainType**(`initialServer`, `domainType`?): [`JidServer`](/api-reference/type-aliases/JidServer)
+> **getServerFromDomainType**(`initialServer`, `domainType`?): [`JidServer`](https://baileys.wiki/api-reference/type-aliases/JidServer)
 
-Defined in: [src/WABinary/jid-utils.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/src/WABinary/jid-utils.ts#L37)
+Defined in: [baileys/src/WABinary/jid-utils.ts:37](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L37)
 
 ## Parameters
 
@@ -14,8 +14,8 @@ Defined in: [src/WABinary/jid-utils.ts:37](https://github.com/WhiskeySockets/Bai
 
 ### domainType?
 
-[`WAJIDDomains`](/api-reference/enumerations/WAJIDDomains)
+[`WAJIDDomains`](https://baileys.wiki/api-reference/enumerations/WAJIDDomains)
 
 ## Returns
 
-[`JidServer`](/api-reference/type-aliases/JidServer)
+[`JidServer`](https://baileys.wiki/api-reference/type-aliases/JidServer)
